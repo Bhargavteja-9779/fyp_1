@@ -1,0 +1,10 @@
+[project]
+name = "amrrev"
+version = "0.1.0"
+description = "Real-time reliability of European AMR surveillance (EARS-Net release revisions)"
+requires-python = ">=3.10"
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools.packages.find]
+where = ["src"]

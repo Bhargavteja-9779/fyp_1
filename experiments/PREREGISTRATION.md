@@ -54,3 +54,4 @@ Aggregated, public, country-level surveillance data; no individual data; no orga
 
 ## Deviations
 (none yet)
+- 2026-12-01 (before any A4 result was computed) D1: prediction intervals for **all** models are taken from empirical development-residual quantiles (split-conformal, per model × regime, in pp), instead of model-native intervals for M3–M7, so that interval coverage and weighted interval score (80% and 95% central intervals + point forecast) are comparable across models. D2: hyperparameters are selected separately within each regime by development MAE of that regime (the pre-registration did not specify the regime). D3: M5 ARIMA order selected by AIC among (0,1,0)+drift, (1,1,0)+drift, (0,1,1)+drift, (1,0,0)+mean, (0,1,0) without drift, for speed. D4: series require ≥ 3 years of history with n ≥ 10 ending at the origin year; history starts 2005.

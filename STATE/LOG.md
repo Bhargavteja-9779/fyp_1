@@ -9,3 +9,4 @@
 - 2026-12-01T16:35:40Z P3: 17 directions scored (literature/candidates.md); kill test on top 3; selected #1 (real-time reliability / revisions of EARS-Net). Pushed topic to state.json immediately (E.2b.3).
 - 2026-12-01T16:56:37Z P4: scripts/get_data.py downloaded 17 EARS-Net releases from ECDC atlas API; DATASETS.md written; feasibility probe (counts only).
 - 2026-12-01T16:58:10Z P5: PREREGISTRATION v1 written (before any outcome computed).
+- 2026-12-01T17:03:37Z P6: package src/amrrev (vintages, revisions, trends, forecast, bootstrap), run_all.py with --release lock, 11 unit tests pass; quick mode 1m41s CPU.
