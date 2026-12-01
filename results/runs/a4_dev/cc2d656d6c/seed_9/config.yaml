@@ -1,0 +1,7 @@
+exp: a4_dev
+lr: 0.03
+mode: full
+model: M7_gbm
+n_estimators: 300
+num_leaves: 15
+regime: R3
