@@ -1,13 +1,14 @@
 {
-  "phase": "P1_guidelines",
-  "step": "1.0_author_guidelines",
+  "phase": "P2_landscape",
+  "step": "2.0_landscape_search",
   "status": "in_progress",
   "completed_steps": [
     "0.1",
     "0.2",
-    "0.3"
+    "0.3",
+    "1.0"
   ],
-  "next_action": "Extract Frontiers in Public Health author guidelines (D.6) to journal_selection/author_guidelines.md incl. AI policy, data/code policy, reporting checklists",
+  "next_action": "Run E.1 landscape searches (scripts/lit_search.py; Europe PMC slow -> add PubMed fallback), probe open datasets (ECDC atlas, ESAC-Net, OWID/GRAM), then E.2 candidates",
   "target_journal": "Frontiers in Public Health",
   "publisher": "Frontiers Media SA",
   "topic": null,
