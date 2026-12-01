@@ -9,5 +9,5 @@ data/interim/
 .env
 *.key
 .ipynb_checkpoints/
-results/runs/*/*/seed_*/predictions.csv.gz
+results/runs/a4_dev/*/seed_*/predictions.csv.gz
 !results/runs/a4_release/**/predictions.csv.gz

@@ -1,6 +1,6 @@
 {
-  "phase": "P4_literature",
-  "step": "4.1_literature_matrix",
+  "phase": "P6_experiments",
+  "step": "6.1_a4_forecasting",
   "status": "in_progress",
   "completed_steps": [
     "0.1",
@@ -8,9 +8,11 @@
     "0.3",
     "1.0",
     "2.0",
-    "3.0"
+    "3.0",
+    "5.0",
+    "6.0a"
   ],
-  "next_action": "Feasibility probe of archived releases (cell counts only), build literature matrix >=40 papers (subagent), novelty map",
+  "next_action": "Wait for A4 dev (results/a4_dev_full.log), then release run with reason; collect literature/benchmark subagent outputs; run E.6 gate; expect novelty iteration (H1 null) -> candidate upgrade: detectability/power of EU 2030 target monitoring from EARS-Net counts",
   "target_journal": "Frontiers in Public Health",
   "publisher": "Frontiers Media SA",
   "topic": "Real-time reliability of European AMR surveillance: revisions of EARS-Net country estimates between annual releases, their mechanisms, and consequences for trend flags and forecast evaluation",
