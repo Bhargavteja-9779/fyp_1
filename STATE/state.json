@@ -1,18 +1,22 @@
 {
-  "phase": "P2_landscape",
-  "step": "2.0_landscape_search",
+  "phase": "P4_literature",
+  "step": "4.1_literature_matrix",
   "status": "in_progress",
   "completed_steps": [
     "0.1",
     "0.2",
     "0.3",
-    "1.0"
+    "1.0",
+    "2.0",
+    "3.0"
   ],
-  "next_action": "Run E.1 landscape searches (scripts/lit_search.py; Europe PMC slow -> add PubMed fallback), probe open datasets (ECDC atlas, ESAC-Net, OWID/GRAM), then E.2 candidates",
+  "next_action": "Feasibility probe of archived releases (cell counts only), build literature matrix >=40 papers (subagent), novelty map",
   "target_journal": "Frontiers in Public Health",
   "publisher": "Frontiers Media SA",
-  "topic": null,
-  "datasets": [],
+  "topic": "Real-time reliability of European AMR surveillance: revisions of EARS-Net country estimates between annual releases, their mechanisms, and consequences for trend flags and forecast evaluation",
+  "datasets": [
+    "ECDC Surveillance Atlas EARS-Net (current + archived annual releases 2014-2025)"
+  ],
   "review_round": 0,
   "open_fatal": 0,
   "open_major": 0,
