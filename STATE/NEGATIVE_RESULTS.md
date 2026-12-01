@@ -1,0 +1,2 @@
+# NEGATIVE RESULTS / REJECTED IDEAS
+(none yet)
