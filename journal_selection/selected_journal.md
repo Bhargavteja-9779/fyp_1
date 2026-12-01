@@ -1,0 +1,19 @@
+# Selected journal
+- TARGET JOURNAL: Frontiers in Public Health
+- PUBLISHER: Frontiers Media SA (not MDPI)
+- SECTION: Infectious Diseases: Epidemiology and Prevention (alternative: Public Health Policy / Health Economics, depending on final framing)
+- ISSN: 2296-2565 (electronic only)
+- JCR CATEGORY: Public, Environmental & Occupational Health (SCIE and SSCI editions)
+- QUARTILE: Q1 (best JIF percentile 83.1%, public JCR mirror; publisher JIF agrees) - official JCR rank to be confirmed by a human
+- JIF (year): 4.1 (JCR 2026 release, JIF year 2025, as displayed by publisher)
+- MEASURED MEDIAN SUBMISSION->ACCEPTANCE: 68 d (n=194, IQR 47-104) all research-like articles, last 12 months; AMR-topic subset 71 d (n=143, IQR 49-114), last 24 months
+- % <= 60 d: 41.8% (all); 39.2% (AMR subset)
+- % <= 90 d: 66.5% (all); 62.9% (AMR subset)
+- APC: CHF 3,150 (A-type article; fully OA, CC-BY). Not unusually high for Q1 OA journals; noted for human.
+- ARTICLE TYPE: Original Research
+- WORD LIMIT: 12,000 words (Original Research)
+- KEY AUTHOR GUIDELINES: see author_guidelines.md (P1)
+- REQUIRED REPORTING GUIDELINES: EQUATOR guideline appropriate to design (to be confirmed in P1: STROBE/RECORD for observational routinely collected data, TRIPOD+AI for prediction, CHEERS 2022 for economic evaluations)
+- KEY REJECTION RISKS: (1) routine 'trend description' analyses of surveillance data are common in this journal, so a purely descriptive study would be seen as incremental; (2) ecological fallacy / confounding in consumption-resistance links; (3) Frontiers interactive review demands reproducibility and clear public-health implications; (4) reputational perception of Frontiers among some readers (not a rejection risk).
+- UNVERIFIABLE ITEMS: official JCR rank n/N and quartile label (no JCR access); WoS hold status beyond absence of news; timeline sample covers published papers only.
+- FALLBACK: International Journal of Infectious Diseases (AMR-subset median 68.5 d; overall 93 d; quartile unverified).

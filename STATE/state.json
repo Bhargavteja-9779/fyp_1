@@ -1,14 +1,15 @@
 {
-  "phase": "P0_journal",
-  "step": "0.3_jcr_verification_scoring",
+  "phase": "P1_guidelines",
+  "step": "1.0_author_guidelines",
   "status": "in_progress",
   "completed_steps": [
     "0.1",
-    "0.2"
+    "0.2",
+    "0.3"
   ],
-  "next_action": "Verify JCR 2025 quartiles (subagent running), score survivors (D.4), write journal_comparison/verification/selected_journal, tag journal-selected",
-  "target_journal": null,
-  "publisher": null,
+  "next_action": "Extract Frontiers in Public Health author guidelines (D.6) to journal_selection/author_guidelines.md incl. AI policy, data/code policy, reporting checklists",
+  "target_journal": "Frontiers in Public Health",
+  "publisher": "Frontiers Media SA",
   "topic": null,
   "datasets": [],
   "review_round": 0,
