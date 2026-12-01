@@ -1,0 +1,11 @@
+# DATASETS
+## D1 EARS-Net via ECDC Surveillance Atlas of Infectious Diseases — current and archived annual releases
+- Source: European Centre for Disease Prevention and Control (ECDC), Surveillance Atlas, health topic "Antimicrobial resistance" (healthTopicId 4); REST endpoints `GetDatasets`, `GetPopulationsForHealthTopicAndDataset`, `GetIndicatorMeasuresForHealthTopicDatasetAndPopulation`, `post/GetMeasureResultsForTimePeriodAndGeoLevel` at https://atlas.ecdc.europa.eu/public/AtlasService/rest/ (accessed 2026-12-01).
+- Licence/terms: ECDC data reuse permitted with acknowledgement of the source (ECDC legal notice/copyright policy). Human to confirm wording for the Data Availability statement (AUTHOR_VERIFICATION_CHECKLIST).
+- Versions: 17 dataset codes (see releases.csv): 2014.AMR.YEARLY … 2025.AMR.YEARLY.SDW9 and CURRENT.AMR.YEARLY; some years have two versions (e.g. 2018 V1/V2, 2021 V1/V2).
+- Content: country-level (geoLevel 2) annual counts of tested, R, I, S isolates and %R (older releases also %I+R) for invasive isolates (blood/CSF) of E. coli, K. pneumoniae, P. aeruginosa, Acinetobacter spp., S. aureus, S. pneumoniae, E. faecalis, E. faecium; plus data-quality measures (completeness of age and sex).
+- Size (feasibility probe 2026-12-01): 30 countries, 2000–2025, 31 pathogen–drug groups with %R; 18,380 country-year-group cells with %R in any release, 17,524 in ≥2 releases.
+- Testing method/breakpoints: national laboratories report interpreted S/I/R by local clinical breakpoints (predominantly EUCAST; some CLSI historically); EUCAST redefined 'I' as 'susceptible, increased exposure' from 2019; breakpoint table versions vary by lab and year and are not in the aggregated data.
+- Sampling design: passive laboratory-based surveillance of invasive isolates; first isolate per patient per pathogen per year (EARS-Net protocol); laboratory/hospital participation and population coverage vary by country and year.
+- Known biases: variable coverage and blood-culturing rates across countries; changing lab participation over time; late reporting and retrospective corrections (object of this study); breakpoint/definition changes.
+- Prior benchmark protocol: none for revisions; ECDC trend tests (Chi-square for trend over last 4–5 years, restricted to labs reporting consistently) in annual reports.

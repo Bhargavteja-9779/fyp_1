@@ -10,3 +10,5 @@ Alternatives (weighted D.4 score): Front Public Health 4.35; Front Microbiol 3.4
 ## 2026-12-01T16:35:40Z D-005 Topic: real-time reliability of EARS-Net (revisions between annual releases) and decision consequences
 Alternatives: #3 2030-target attainment (indicator not reconstructable from open atlas data), #13 testing-intensity bias (weak identification; kept as mechanism), #6 synthetic control of policies, #2 forecasting (partly done; folded in as vintage-aware evaluation). Reason: highest weighted score 4.55; no prior AMR revision study found; open data; low compute; strong journal fit. E.2b: N=1 -> position 1; siblings have not chosen.
 ## 2026-12-01T16:35:40Z D-006 Europe PMC timeouts -> added PubMed E-utilities logger (scripts/pm_search.py). Remote tag pushes refused (HTTP 403 from git proxy) -> tags kept locally and listed in STATE/tags.md.
+## 2026-12-01T16:56:37Z D-007 Feasibility probe (transparency note)
+Before pre-registration, counted cells only (no revision magnitudes or directions computed): 17,524 country-year-group %R cells present in >=2 releases. Purpose: confirm the study is feasible. No outcome statistic was inspected.
