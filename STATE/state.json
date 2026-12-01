@@ -10,7 +10,10 @@
     "2.0",
     "3.0",
     "5.0",
-    "6.0a"
+    "6.0a",
+    "4.1",
+    "4.2",
+    "4.3"
   ],
   "next_action": "Wait for A4 dev (results/a4_dev_full.log), then release run with reason; collect literature/benchmark subagent outputs; run E.6 gate; expect novelty iteration (H1 null) -> candidate upgrade: detectability/power of EU 2030 target monitoring from EARS-Net counts",
   "target_journal": "Frontiers in Public Health",
