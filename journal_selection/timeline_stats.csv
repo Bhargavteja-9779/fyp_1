@@ -1,0 +1,47 @@
+journal,nlm_ta,pubmed_count_12m,fetched,n_with_dates,n_all_types,median_all_types,median,q1,q3,p10,p90,share_le60,share_le90,median_acc_to_pubmed,measurable,sampled_utc
+Journal of Antimicrobial Chemotherapy,J Antimicrob Chemother,458,200,168,169,145.0,144.5,89.0,180.25,61.4,224.60000000000002,0.101,0.262,21.0,True,2026-12-01
+JAC-Antimicrobial Resistance,JAC Antimicrob Resist,233,200,154,156,101.0,101.0,78.0,132.0,50.0,162.0,0.136,0.396,25.0,True,2026-12-01
+Antimicrobial Resistance & Infection Control,Antimicrob Resist Infect Control,135,135,132,135,146.0,149.0,109.0,217.25,76.1,269.40000000000003,0.038,0.205,16.0,True,2026-12-01
+Clinical Microbiology and Infection,Clin Microbiol Infect,297,200,140,198,98.5,115.5,85.0,155.25,59.9,225.50000000000006,0.107,0.286,8.0,True,2026-12-01
+International Journal of Antimicrobial Agents,Int J Antimicrob Agents,293,200,197,200,135.5,136.0,98.0,186.0,79.6,242.0,0.036,0.162,7.0,True,2026-12-01
+Journal of Global Antimicrobial Resistance,J Glob Antimicrob Resist,241,200,198,200,122.0,122.5,87.25,167.5,63.7,235.4000000000001,0.086,0.263,8.0,True,2026-12-01
+Antimicrobial Agents and Chemotherapy,Antimicrob Agents Chemother,474,200,0,0,,,,,,,,,,False,2026-12-01
+Journal of Infection,J Infect,159,159,157,159,101.0,101.0,74.0,133.0,48.2,215.20000000000002,0.172,0.427,5.0,True,2026-12-01
+The Lancet Microbe,Lancet Microbe,202,200,123,173,194.0,239.0,182.5,304.5,139.6,364.6,0.057,0.081,100.0,True,2026-12-01
+The Lancet Infectious Diseases,Lancet Infect Dis,286,200,93,150,56.5,87.0,60.0,115.0,40.2,144.6,0.258,0.538,56.5,True,2026-12-01
+eClinicalMedicine,EClinicalMedicine,538,200,195,198,133.5,134.0,100.5,171.5,76.4,211.79999999999998,0.056,0.185,30.0,True,2026-12-01
+Clinical Infectious Diseases,Clin Infect Dis,953,200,76,161,79.0,109.0,82.75,153.75,61.0,198.5,0.092,0.276,25.0,True,2026-12-01
+Open Forum Infectious Diseases,Open Forum Infect Dis,794,200,150,198,111.5,112.5,80.0,145.0,54.7,184.0,0.147,0.32,31.0,True,2026-12-01
+PLOS Medicine,PLoS Med,237,200,155,156,207.0,208.0,169.0,271.0,136.8,358.59999999999997,0.0,0.019,29.5,True,2026-12-01
+BMC Medicine,BMC Med,616,200,198,199,175.0,175.0,139.0,218.0,114.4,261.6,0.0,0.03,24.0,True,2026-12-01
+BMC Infectious Diseases,BMC Infect Dis,1942,200,200,200,128.5,128.5,86.75,221.0,64.9,383.1,0.055,0.27,93.0,True,2026-12-01
+Frontiers in Microbiology,Front Microbiol,2888,200,197,200,60.0,59.0,43.0,83.0,31.0,110.4,0.508,0.807,33.0,True,2026-12-01
+Frontiers in Public Health,Front Public Health,6240,200,194,200,68.0,68.0,47.0,103.75,34.3,143.80000000000007,0.418,0.665,32.5,True,2026-12-01
+Eurosurveillance,Euro Surveill,200,200,0,0,,,,,,,,,,False,2026-12-01
+One Health,One Health,438,200,179,200,142.5,147.0,90.0,196.5,61.8,272.40000000000003,0.095,0.263,16.0,True,2026-12-01
+Journal of Hospital Infection,J Hosp Infect,320,200,183,198,93.0,94.0,68.5,125.0,51.0,190.4000000000001,0.169,0.454,12.0,True,2026-12-01
+Infection Control & Hospital Epidemiology,Infect Control Hosp Epidemiol,257,200,0,0,,,,,,,,,,False,2026-12-01
+npj Antimicrobials and Resistance,NPJ Antimicrob Resist,85,85,66,85,126.0,124.0,105.0,159.25,80.5,217.5,0.015,0.152,20.0,True,2026-12-01
+Scientific Reports,Sci Rep,33599,200,183,193,138.0,135.0,88.5,207.5,63.0,287.00000000000006,0.098,0.262,28.0,True,2026-12-01
+The Lancet Regional Health - Europe,Lancet Reg Health Eur,294,200,146,198,116.5,137.5,102.75,171.0,80.5,210.0,0.014,0.178,27.0,True,2026-12-01
+International Journal of Infectious Diseases,Int J Infect Dis,933,200,188,200,91.5,93.0,74.0,123.5,58.4,154.3,0.117,0.457,2.5,True,2026-12-01
+Journal of Infection and Public Health,J Infect Public Health,264,200,194,200,131.0,130.0,93.25,173.0,74.0,254.80000000000007,0.036,0.237,10.0,True,2026-12-01
+International Journal of Medical Informatics,Int J Med Inform,399,200,195,200,88.5,89.0,57.5,143.0,40.400000000000006,227.0,0.272,0.513,7.0,True,2026-12-01
+BMJ Global Health,BMJ Glob Health,414,200,164,200,222.0,234.0,150.5,358.75,102.6,457.40000000000003,0.024,0.067,28.0,True,2026-12-01
+Communications Medicine,Commun Med (Lond),577,200,187,200,259.0,266.0,197.0,347.5,153.6,470.80000000000007,0.0,0.0,23.0,True,2026-12-01
+Computers in Biology and Medicine,Comput Biol Med,511,200,171,174,112.5,112.0,79.0,197.5,60.0,304.0,0.105,0.333,7.5,True,2026-12-01
+Journal of Biomedical Informatics,J Biomed Inform,153,153,149,153,148.0,148.0,111.0,187.0,82.8,229.60000000000005,0.02,0.141,5.0,True,2026-12-01
+Artificial Intelligence in Medicine,Artif Intell Med,161,161,154,161,262.0,262.0,161.25,375.5,119.3,437.70000000000005,0.0,0.013,9.0,True,2026-12-01
+BMC Medical Informatics and Decision Making,BMC Med Inform Decis Mak,452,200,197,199,187.0,192.0,106.0,360.0,73.6,590.4,0.066,0.188,29.0,True,2026-12-01
+JMIR Public Health and Surveillance,JMIR Public Health Surveill,191,191,180,190,154.5,158.5,113.5,217.25,78.0,270.2,0.039,0.167,43.0,True,2026-12-01
+Journal of Medical Internet Research,J Med Internet Res,1158,200,166,198,146.0,161.5,112.0,217.5,87.0,274.5,0.042,0.133,36.0,True,2026-12-01
+npj Digital Medicine,NPJ Digit Med,884,200,173,200,199.5,200.0,150.0,267.0,116.2,339.0,0.006,0.035,37.0,True,2026-12-01
+The Lancet Digital Health,Lancet Digit Health,87,87,49,87,238.0,368.0,294.0,415.0,165.8,579.2,0.0,0.0,81.0,True,2026-12-01
+eBioMedicine,EBioMedicine,469,200,185,200,192.5,201.0,148.0,264.0,119.80000000000001,333.79999999999995,0.0,0.022,16.0,True,2026-12-01
+Emerging Microbes & Infections,Emerg Microbes Infect,485,200,0,0,,,,,,,,,,False,2026-12-01
+Journal of Microbiology Immunology and Infection,J Microbiol Immunol Infect,130,130,121,130,193.0,193.0,135.0,269.0,102.0,334.0,0.033,0.066,10.0,True,2026-12-01
+Science of the Total Environment,Sci Total Environ,1107,200,98,99,142.0,143.5,92.25,219.5,59.1,299.79999999999995,0.112,0.245,8.0,True,2026-12-01
+Environment International,Environ Int,653,200,197,199,112.0,111.0,89.0,145.0,74.0,197.8,0.03,0.259,7.0,True,2026-12-01
+Infectious Disease Modelling,Infect Dis Model,149,149,138,149,126.0,127.0,83.0,215.5,60.400000000000006,335.3,0.101,0.312,31.0,True,2026-12-01
+Travel Medicine and Infectious Disease,Travel Med Infect Dis,70,70,51,70,113.5,117.0,75.0,173.0,63.0,214.0,0.098,0.333,3.0,True,2026-12-01
+Infectious Diseases of Poverty,Infect Dis Poverty,93,93,92,93,141.0,143.0,107.0,176.75,96.0,222.00000000000006,0.011,0.098,21.0,True,2026-12-01

@@ -1,12 +1,28 @@
 {
-  "phase": "P0_journal", "step": "0.2_timeline_sampling",
-  "status": "in_progress", "completed_steps": ["0.1"],
-  "next_action": "Build journal candidate list (>=15) and sample received/accepted dates from PubMed E-utilities for each (>=40 articles, last 12 months)",
-  "target_journal": null, "publisher": null, "topic": null, "datasets": [],
-  "review_round": 0, "open_fatal": 0, "open_major": 0, "open_moderate": 0,
-  "novelty_iteration": 0, "benchmark_score": null, "benchmark_gate_passed": false,
-  "consecutive_minor_only_rounds": 0, "stall_counter": 0,
+  "phase": "P0_journal",
+  "step": "0.3_jcr_verification_scoring",
+  "status": "in_progress",
+  "completed_steps": [
+    "0.1",
+    "0.2"
+  ],
+  "next_action": "Verify JCR 2025 quartiles (subagent running), score survivors (D.4), write journal_comparison/verification/selected_journal, tag journal-selected",
+  "target_journal": null,
+  "publisher": null,
+  "topic": null,
+  "datasets": [],
+  "review_round": 0,
+  "open_fatal": 0,
+  "open_major": 0,
+  "open_moderate": 0,
+  "novelty_iteration": 0,
+  "benchmark_score": null,
+  "benchmark_gate_passed": false,
+  "consecutive_minor_only_rounds": 0,
+  "stall_counter": 0,
   "human_blockers": [],
-  "session_seq": 1, "working_branch": "claude/zealous-shannon-53s4xk",
-  "last_commit": null, "updated_utc": "2026-12-01T16:14:18Z"
+  "session_seq": 1,
+  "working_branch": "claude/zealous-shannon-53s4xk",
+  "last_commit": null,
+  "updated_utc": "2026-12-01T16:14:18Z"
 }

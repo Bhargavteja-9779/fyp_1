@@ -1,0 +1,6 @@
+pmid,doi,title,received,revised,accepted,days_sub_to_acc,abstract_words
+41161262,10.1016/j.ijmedinf.2025.106157,A deep learning approach to predicting hospitalized patients' SEIRD states using multimodal spatiotemporal data.,2025-07-29,2025-09-25,2025-10-16,79,350
+41086642,10.1016/j.ijmedinf.2025.106143,Machine learning prediction of multidrug-resistant urinary tract infections in brain and spinal cord injury patients: a dual-center validation study.,2025-07-16,2025-10-06,2025-10-07,83,225
+39823968,10.1016/j.ijmedinf.2025.105788,Utilizing artificial intelligence and cellular population data for timely identification of bacteremia in hospitalized patients.,2024-03-22,2024-12-05,2025-01-07,291,292
+39674007,10.1016/j.ijmedinf.2024.105751,A novel approach to antimicrobial resistance: Machine learning predictions for carbapenem-resistant Klebsiella in intensive care units.,2024-07-30,2024-11-12,2024-12-04,127,156
+39405664,10.1016/j.ijmedinf.2024.105653,Hospital antimicrobial stewardship team perceptions and usability of a computerized clinical decision support system.,2024-06-29,2024-10-01,2024-10-11,104,245

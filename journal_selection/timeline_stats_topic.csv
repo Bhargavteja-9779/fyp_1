@@ -1,0 +1,9 @@
+nlm_ta,amr_articles_24m,n_with_dates,median,q1,q3,share_le60,share_le90
+Front Microbiol,726,148,62.0,44.0,86.0,0.493,0.818
+Front Public Health,171,143,71.0,49.0,114.0,0.392,0.629
+Lancet Infect Dis,25,20,69.5,47.0,91.0,0.35,0.7
+Int J Med Inform,5,5,104.0,83.0,127.0,0.0,0.4
+J Hosp Infect,114,102,95.5,80.25,136.5,0.118,0.402
+Int J Infect Dis,143,136,68.5,50.75,90.25,0.353,0.75
+JAC Antimicrob Resist,221,130,101.5,79.25,130.0,0.131,0.385
+J Infect,54,52,101.5,73.0,136.5,0.115,0.423
