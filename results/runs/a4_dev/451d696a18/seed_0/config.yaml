@@ -1,0 +1,6 @@
+exp: a4_dev
+k: 10
+mode: full
+model: M4_ets_damped
+phi: 0.9
+regime: R1

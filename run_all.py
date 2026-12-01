@@ -20,7 +20,7 @@ RES = ROOT / "results"
 DEV_ORIGINS = list(range(2015, 2020))      # targets 2016-2020
 TEST_ORIGINS = list(range(2020, 2023))     # targets 2021-2023 (locked)
 EXT_ORIGINS = [2023, 2024]                 # targets 2024-2025 (external, later period)
-REGIMES = ["R1", "R2", "R3"]
+REGIMES = ["R1", "R3", "R2"]  # R3 reuses R1 predictions; run before R2
 MODELS = list(FC.GRIDS)
 
 def chash(cfg) -> str:
@@ -89,6 +89,26 @@ def run_descriptive(w, mode, which="last", tag="main", b=2000, min_n=10, window=
 def run_forecasts(w, origins, regime, model, cfg, seed):
     return pd.concat([FC.forecast_origin(w, t, regime, model, cfg, seed) for t in origins], ignore_index=True)
 
+def reuse_r1(w, origins, regime, model, cfg, seed, mode, exp="a4_dev", extra=None):
+    """R3 uses the same training data as R1 (release t), so its point forecasts are identical by construction;
+    re-score R1 predictions against the latest-release truth instead of refitting."""
+    full = dict(exp=exp, regime="R1", model=model, mode=mode, **(extra or {}), **cfg)
+    f = run_dir(exp, full, seed) / "predictions.csv.gz"
+    if not f.exists():
+        return None
+    p = pd.read_csv(f)
+    p = p[p["origin"].isin(origins)]
+    latest = int(w["v"].max())
+    out = []
+    for t in sorted(p["origin"].unique()):
+        truth = FC.truth_from(w, latest, t + 1)
+        q = p[p["origin"] == t].copy()
+        q["truth"] = [truth.get((c, g), np.nan) for c, g in zip(q["country"], q["group"])]
+        out.append(q)
+    p = pd.concat(out, ignore_index=True).dropna(subset=["truth"])
+    p["regime"] = "R3"
+    return p[[c for c in p.columns if not c.startswith(("lo", "hi"))]]
+
 def a4_dev(w, mode):
     origins = DEV_ORIGINS if mode == "full" else DEV_ORIGINS[-2:]
     best = {}
@@ -104,7 +124,9 @@ def a4_dev(w, mode):
                     d = run_dir("a4_dev", full, s)
                     if not (d / "DONE").exists():
                         t0 = time.time()
-                        p = run_forecasts(w, origins, regime, model, cfg, s)
+                        p = reuse_r1(w, origins, regime, model, cfg, s, mode) if regime == "R3" else None
+                        if p is None:
+                            p = run_forecasts(w, origins, regime, model, cfg, s)
                         finish(d, full, dict(mae=mae(p), n=len(p), runtime_s=time.time() - t0), p)
                     maes.append(json.loads((d / "metrics.json").read_text())["mae"])
                 scores.append((float(np.mean(maes)), cfg))
