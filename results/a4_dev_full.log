@@ -8,3 +8,16 @@ R1 M7_gbm {'n_estimators': 300, 'lr': 0.03, 'num_leaves': 7} 2.942
 R2 M1_persistence {} 3.098
 R2 M2_mean3 {} 3.126
 R2 M3_lintrend {'k': 6} 3.495
+R1 M1_persistence {} 3.107
+R1 M2_mean3 {} 3.109
+R1 M3_lintrend {'k': 6} 3.481
+R1 M4_ets_damped {'k': 6, 'phi': 0.8} 3.297
+R1 M5_arima {'k': 8} 3.328
+R1 M6_eb_shrink {'k': 5} 3.042
+R1 M7_gbm {'n_estimators': 300, 'lr': 0.03, 'num_leaves': 7} 2.942
+R3 M1_persistence {} 3.108
+R3 M2_mean3 {} 3.113
+R3 M3_lintrend {'k': 6} 3.468
+R3 M4_ets_damped {'k': 6, 'phi': 0.8} 3.289
+R3 M5_arima {'k': 8} 3.312
+R3 M6_eb_shrink {'k': 5} 3.039
