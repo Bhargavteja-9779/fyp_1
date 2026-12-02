@@ -25,7 +25,11 @@ def main():
     for r in csv.DictReader(open(R / "refs.csv")):
         rec = dict(key=r["key"], doi=r["doi"], url=r["url"], checked_utc=dt.datetime.now(dt.UTC).isoformat(timespec="seconds"))
         if r["doi"]:
-            x = S.get(f"https://api.crossref.org/works/{r['doi']}", timeout=60)
+            for k in range(6):
+                x = S.get(f"https://api.crossref.org/works/{r['doi']}", timeout=60)
+                if x.status_code != 429:
+                    break
+                time.sleep(5 * (k + 1))
             if x.status_code == 200:
                 m = x.json()["message"]
                 rec.update(status="verified_crossref", title=(m.get("title") or [""])[0], year=(m.get("issued", {}).get("date-parts") or [[None]])[0][0],
@@ -33,7 +37,7 @@ def main():
                 out[r["key"]] = vancouver(m)
             else:
                 rec.update(status=f"FAILED_crossref_{x.status_code}")
-            time.sleep(0.3)
+            time.sleep(1.0)
         else:
             x = S.get(r["url"], timeout=60, allow_redirects=True)
             rec.update(status="verified_url_200" if x.status_code == 200 else f"FAILED_url_{x.status_code}", title=r["note"])
