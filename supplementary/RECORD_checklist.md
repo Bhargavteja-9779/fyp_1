@@ -4,19 +4,19 @@ Locations refer to sections of the manuscript. Items marked RECORD are the exten
 | Item | Recommendation (abbreviated) | Where addressed |
 |---|---|---|
 | 1 (a,b) | Design in title/abstract; informative abstract | Title; Abstract |
-| RECORD 1.1 | Type of data used | Title ("EARS-Net releases"); Abstract Methods |
-| RECORD 1.2 | Geographic region and time frame | Title (Europe, 2014–2025); Abstract |
+| RECORD 1.1 | Type of data used | Title ("antimicrobial resistance surveillance estimates ... archived annual releases"); Abstract |
+| RECORD 1.2 | Geographic region and time frame | Title ("in Europe", "2014–2025"); Abstract |
 | RECORD 1.3 | Linkage between databases | Not applicable (no linkage) |
 | 2 | Scientific background and rationale | Section 1 |
 | 3 | Objectives | Section 1, final paragraph |
 | 4 | Key elements of study design | Section 2.1 |
 | 5 | Setting, locations, dates | Sections 2.2, 2.7 |
 | 6 | Participants / units | Section 2.3 (cells: country × group × year) |
-| RECORD 6.1 | Methods of population selection (codes/algorithms) | Section 2.3; data/DATASETS.md |
+| RECORD 6.1 | Methods of population selection (codes/algorithms) | Sections 2.2–2.3 |
 | RECORD 6.2 | Validation studies of codes | Not applicable (no coding algorithms) |
 | RECORD 6.3 | Linkage flow diagram | Not applicable; Figure 1 shows data flow |
 | 7 | Variables | Sections 2.3–2.8 |
-| RECORD 7.1 | Codes and algorithms for exposures/outcomes | Section 2.3; code repository (src/amrrev) |
+| RECORD 7.1 | Codes and algorithms for exposures/outcomes | Sections 2.3–2.8; code repository |
 | 8 | Data sources / measurement | Section 2.2 |
 | 9 | Bias | Sections 2.2, 2.8, 4 (limitations) |
 | 10 | Study size | Table 1; Section 3.1 |

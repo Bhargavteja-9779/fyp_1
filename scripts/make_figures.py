@@ -113,20 +113,20 @@ if __name__ == "__main__":
 
 def fig_design():
     from matplotlib.patches import FancyBboxPatch
-    fig, ax = plt.subplots(figsize=(7.2, 2.6)); ax.axis("off"); ax.set_xlim(0, 10); ax.set_ylim(0, 4)
+    fig, ax = plt.subplots(figsize=(7.6, 2.8)); ax.axis("off"); ax.set_xlim(-0.2, 10.3); ax.set_ylim(0.2, 4.0)
     def box(x, y, w, h, txt, col):
         ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.05,rounding_size=0.08", fc=col, ec=INK2, lw=0.6))
         ax.text(x + w / 2, y + h / 2, txt, ha="center", va="center", fontsize=6.8, color=INK, wrap=True)
-    box(0.0, 1.3, 2.35, 1.4, "ECDC Surveillance Atlas\narchived annual releases\nEARS-Net 2014–2025\nFWD-AMR 2019–2021", "#eaf2fc")
+    box(0.0, 1.3, 2.4, 1.4, "ECDC Surveillance Atlas\narchived annual releases\nEARS-Net 2014–2025\nFWD-AMR 2019–2021", "#eaf2fc")
     box(2.75, 1.3, 2.0, 1.4, "Cells: country ×\npathogen–antimicrobial\ngroup × data year\nfirst vs latest release", "#eaf2fc")
     items = [("Revision size and correlates;\nwithdrawn cells", 3.1), ("Real-time trend, map-class\nand ranking decisions", 2.2),
-             ("Forecasts under real-time vs\nrevised data (seven models)", 1.3), ("Replication (food- and waterborne)\nand sampling variation", 0.4)]
+             ("Forecasts under real-time vs\nrevised data (seven models)", 1.3), ("Replication in food- and\nwaterborne stream; sampling", 0.4)]
     for txt, y in items:
-        box(5.3, y, 2.6, 0.75, txt, "#fdf0e8")
+        box(5.2, y, 2.9, 0.75, txt, "#fdf0e8")
     box(8.4, 1.3, 1.5, 1.4, "Locked test\n2021–2023\nExternal\n2024–2025\n(forecasts only)", "#e6f7f2")
     for x0, x1, y in [(2.4, 2.7, 2.0), (4.8, 5.25, 2.0)]:
         ax.annotate("", xy=(x1, y), xytext=(x0, y), arrowprops=dict(arrowstyle="->", color=INK2, lw=0.8))
-    ax.annotate("", xy=(8.35, 1.7), xytext=(7.95, 1.68), arrowprops=dict(arrowstyle="->", color=INK2, lw=0.8))
+    ax.annotate("", xy=(8.35, 1.7), xytext=(8.15, 1.68), arrowprops=dict(arrowstyle="->", color=INK2, lw=0.8))
     save(fig, "fig1_design")
 
 if __name__ == "__main__":

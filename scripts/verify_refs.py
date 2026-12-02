@@ -40,7 +40,11 @@ def main():
                 rec.update(status=f"FAILED_crossref_{x.status_code}")
             time.sleep(1.0)
         else:
-            x = S.get(r["url"], timeout=60, allow_redirects=True)
+            for k in range(6):
+                x = S.get(r["url"], timeout=60, allow_redirects=True)
+                if x.status_code != 429:
+                    break
+                time.sleep(10 * (k + 1))
             rec.update(status="verified_url_200" if x.status_code == 200 else f"FAILED_url_{x.status_code}", title=r["note"])
             out[r["key"]] = f"{r['note']}. Available from: {r['url']} [accessed {dt.date.today():%d %B %Y}]"
         rows.append(rec); print(rec["key"], rec["status"], str(rec.get("title", ""))[:70])

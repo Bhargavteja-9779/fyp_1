@@ -1,5 +1,5 @@
 Analysis,Cells,Median absolute revision (pp),99th percentile absolute revision (pp),"Cells revised > 1 pp, % (95% CI)","Cells revised > 5 pp, % (95% CI)","Mean revision, pp (95% CI)",Trend assessments,"Reclassified, % (95% CI)",Kappa
-"Primary (last version per year, n ≥ 10, 4-year window)",8894,0.00,1.81,1.6 (1.1 to 2.2),0.17 (0.04 to 0.33),-0.022 (-0.038 to -0.007),6578,0.6 (0.3 to 1.0),0.987
+"Primary (last version per year, n ≥ 10, 4-year window) (S4 = column > 2 pp)",8894,0.00,1.81,1.6 (1.1 to 2.2),0.17 (0.04 to 0.33),-0.022 (-0.038 to -0.007),6578,0.6 (0.3 to 1.0),0.987
 S1 first version per year,8894,0.00,1.82,1.7 (1.2 to 2.2),0.17 (0.04 to 0.33),-0.023 (-0.040 to -0.008),6578,0.6 (0.3 to 1.0),0.987
 S3 include n < 10,8894,0.00,1.81,1.6 (1.1 to 2.2),0.17 (0.04 to 0.33),-0.022 (-0.038 to -0.007),6578,0.6 (0.3 to 1.0),0.987
 S5 5-year trend window,8894,0.00,1.81,1.6 (1.1 to 2.2),0.17 (0.04 to 0.33),-0.022 (-0.038 to -0.007),6545,0.6 (0.3 to 0.9),0.989

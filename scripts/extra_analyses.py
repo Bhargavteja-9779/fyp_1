@@ -64,3 +64,50 @@ pm = float(a[(a.split == "test") & (a.regime == "R1") & (a.model == "M1_persiste
 out["max_contrast_pct_of_persistence_mae"] = float(100 * c["diff"].abs().max() / pm)
 (ROOT / "results/extra_r0.json").write_text(json.dumps(out, indent=1, default=float))
 print(json.dumps(out, indent=1, default=float)[:3000])
+
+# ---- verification of R0 (reopened items) ----
+# 7) paired model-minus-persistence MAE (R1) with country-cluster CIs (NEW-01 / R0-08)
+pp = {}
+for sp in ["test", "external"]:
+    base = A[(A.split == sp) & (A.regime == "R1") & (A.model == "M1_persistence")].set_index(["country", "group", "target"])[["ae"]]
+    for md in sorted(A.model.unique()):
+        if md == "M1_persistence":
+            continue
+        j = A[(A.split == sp) & (A.regime == "R1") & (A.model == md)].set_index(["country", "group", "target"])[["ae"]].join(base, rsuffix="_p", how="inner").reset_index()
+        j["diff"] = j.ae - j.ae_p
+        est, lo, hi = cluster_boot(j, lambda x: float(x["diff"].mean()))
+        pp[f"{sp}|{md}"] = dict(n=int(len(j)), diff=est, lo=lo, hi=hi)
+out["model_minus_persistence_R1"] = pp
+# 8) irreducible forecast-error floor from sampling of the target year alone (R0-04)
+tt = A[(A.split == "test") & (A.regime == "R1") & (A.model == "M1_persistence")][["country", "group", "target", "truth"]]
+nn = wl[wl.v == wl.t][["country", "group", "t", "n_tested"]].rename(columns={"t": "target"})
+tt = tt.merge(nn, on=["country", "group", "target"], how="left").dropna()
+p_ = (tt.truth / 100).clip(1e-4, 1 - 1e-4)
+out["target_noise_floor_mae"] = float((100 * np.sqrt(2 / np.pi) * np.sqrt(p_ * (1 - p_) / tt.n_tested)).mean())
+# 9) overdispersion sensitivity for the variance share (R0-04): Pearson dispersion of residuals around per-series linear trend, latest release 2015-2024
+lw2 = wl[(wl.v == wl.v.max()) & wl.t.between(2015, 2024) & (wl.n_tested >= 10) & wl.n_r.notna()]
+phis = []
+for _, g in lw2.groupby(["country", "group"]):
+    if len(g) < 6:
+        continue
+    y = g.n_r / g.n_tested; x = g.t.astype(float)
+    b = np.polyfit(x, y, 1); fit = np.clip(np.polyval(b, x), 1e-3, 1 - 1e-3)
+    phis.append(float((((y - fit) ** 2) / (fit * (1 - fit) / g.n_tested)).sum() / (len(g) - 2)))
+phi = float(np.median(phis))
+out["dispersion_median"] = phi
+out["dispersion_iqr"] = [float(np.percentile(phis, 25)), float(np.percentile(phis, 75))]
+out["noise_variance_share_overdispersed"] = float(min(1.0, phi * out["noise_variance_share"]))
+# 10) frequentist refit of correlates model with country-cluster robust SEs (R0-10)
+import statsmodels.formula.api as smf
+r = rv[rv.t.between(2014, 2024) & rv.pct_r_first.notna() & (rv.n_tested_first >= 10) & rv.delta.notna()].copy()
+r["y"] = (r.delta.abs() > 1).astype(int); r["log_n"] = np.log(r.n_tested_first); r["post2019"] = (r.t >= 2019).astype(int)
+gm = smf.glm("y ~ log_n + post2019 + years_since_first + C(pathogen)", data=r, family=__import__("statsmodels.api").api.families.Binomial()).fit(
+    cov_type="cluster", cov_kwds={"groups": r.country.astype("category").cat.codes})
+ci_ = gm.conf_int()
+out["a2_glm_cluster"] = {k: dict(OR=float(np.exp(gm.params[k])), lo=float(np.exp(ci_.loc[k, 0])), hi=float(np.exp(ci_.loc[k, 1]))) for k in gm.params.index if k != "Intercept"}
+out["a2_glm_converged"] = bool(gm.converged)
+out["corr_post2019_years_since_first"] = float(np.corrcoef(r.post2019, r.years_since_first)[0, 1])
+(ROOT / "results/extra_r0.json").write_text(json.dumps(out, indent=1, default=float))
+print({k: out[k] for k in ["target_noise_floor_mae", "dispersion_median", "dispersion_iqr", "noise_variance_share_overdispersed", "a2_glm_converged", "corr_post2019_years_since_first"]})
+print({k: (round(v["diff"], 3), round(v["lo"], 3), round(v["hi"], 3)) for k, v in pp.items()})
+print({k: (round(v["OR"], 2), round(v["lo"], 2), round(v["hi"], 2)) for k, v in out["a2_glm_cluster"].items()})

@@ -22,3 +22,21 @@ All changes are in the commit tagged review-R0. Numbers come from results/ via s
 | R0-17 MINOR tables | Table headers fixed; captions with abbreviations in DOCX; supplementary numbering S1/S2 consistent. | Tables |
 | R0-18 MINOR 13.7 pp statement | Corrected: median in the lowest quartile, not a threshold for a quarter of cells. | Text |
 | R0-19 MINOR plagiarism | Similarity report (REVIEW/similarity_report.md): 5 shared 8-grams, organisation names only; no preprint. | Report |
+
+## Second response (after independent verification, REVIEW/verification_R00.md)
+| Item | Change |
+|---|---|
+| R0-04 | Overdispersion sensitivity added (median Pearson dispersion around per-series linear trends; variance share reported as a range from the binomial lower bound); target-year sampling floor for forecast MAE reported; "movement" wording replaced by "variance". |
+| R0-06 | Commit hashes and times for protocol v1, amendment registration and results added to Table S1; abstract labels amendment analyses as added after primary results. |
+| R0-07 | Table 4 now has MAE for R1, R2, R3, RMSE for R1 and R2, seed SD; Table 2 labels the > 2 pp column as S4; Table S1 adds model implementation details. |
+| R0-08 / NEW-01 | Paired model-minus-persistence MAE differences with country-clustered CIs added (Methods 2.6, Results 3.4, Table 4); claim now "no model more accurate; several less accurate". Table 4 caption explains paired vs unpaired values. |
+| R0-10 | Frequentist refit (logistic regression, country-clustered SE) added to Table 3 and Results 3.2; collinearity reported (r); text now states the correlates are imprecise and model-dependent. |
+| R0-14 | Misplaced citations removed from the generalisability sentence; citation wording for refs on representativeness adjusted. An ECDC EARS-Net web page could not be machine-verified (HTTP 429) and was therefore not cited. |
+| R0-15 | Figure 1 redrawn (no clipping, plain labels). |
+| R0-16 | Abstract is a single paragraph of 338 words (Frontiers limit 350); run-in headings are not required by the guidelines extracted — justified. |
+| R0-17 | Table captions are in the DOCX; Table 5 labels without pipes; RECORD checklist updated to the new title and sections. |
+| NEW-02 | Stale value removed from manuscript_values.json (the 9,881 figure in extra_r0.json is the count before requiring a published %R and is not used). |
+| NEW-03 | Internal wording removed from Table S1. |
+| NEW-04 | "Not supported" used throughout; evaluative wording removed. |
+| NEW-05 | Discussion states that the older-year difference is consistent with longer exposure to revision. |
+| NEW-06 | RECORD checklist updated. |

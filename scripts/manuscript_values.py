@@ -89,3 +89,22 @@ V.update(test_r3_persist=mae("test", "R3", "M1_persistence"), gbm_seed_sd=f"{A[(
          test_rmse_gbm=f"{A[(A.split == 'test') & (A.regime == 'R1') & (A.model == 'M7_gbm')].rmse.iloc[0]:.2f}")
 V["share_gt2_s4"] = V["gt2"]
 (R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
+
+# ---- values for R0 verification fixes ----
+X = json.load(open(R / "extra_r0.json"))
+mp = X["model_minus_persistence_R1"]
+def d(k): v = mp[k]; return f"{v['diff']:+.2f} pp (95% CI {v['lo']:.2f} to {v['hi']:.2f})"
+V.update(gbm_minus_persist_test=d("test|M7_gbm"), gbm_minus_persist_ext=d("external|M7_gbm"),
+         arima_minus_persist_test=d("test|M5_arima"), lin_minus_persist_test=d("test|M3_lintrend"), ets_minus_persist_test=d("test|M4_ets_damped"),
+         n_worse_than_persist=num(sum(1 for v in mp.values() if v["lo"] > 0)), n_contrasts_persist=num(len(mp)),
+         n_better_than_persist=num(sum(1 for v in mp.values() if v["hi"] < 0)),
+         target_floor=f"{X['target_noise_floor_mae']:.2f}", phi=f"{X['dispersion_median']:.1f}",
+         phi_iqr=f"{X['dispersion_iqr'][0]:.1f} to {X['dispersion_iqr'][1]:.1f}",
+         r_collinear=f"{X['corr_post2019_years_since_first']:.2f}")
+g = X["a2_glm_cluster"]
+def go(k): v = g[k]; return f"{v['OR']:.2f} (95% CI {v['lo']:.2f} to {v['hi']:.2f})"
+V.update(glm_pa=go("C(pathogen)[T.Pseudomonas aeruginosa]"), glm_post2019=go("post2019"), glm_years=go("years_since_first"), glm_logn=go("log_n"))
+pa = {r["pathogen"]: r for r in m["a1a3_main"]["a1_by_pathogen"]}
+V["max_other_pathogen_gt1"] = pct(max(r["share_gt1pp"] for k, r in pa.items() if k != "Pseudomonas aeruginosa"))
+V.pop("o3_union", None)
+(R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
