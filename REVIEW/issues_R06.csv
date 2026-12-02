@@ -1,0 +1,12 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+R06-01,R06,MAJOR,"Recommended binomial CIs/MDC are a trivial transform of published n and p and are too narrow given own dispersion (median 2.1); no comparison with a simple binomial-CI baseline; no empirical alternative",open,,review_R06.md
+R06-02,R06,MAJOR,"Stability (76% identical cells) may reflect Atlas not re-extracting historical years; no per-release re-extraction evidence so 'revision' vs 'not re-pulled' unidentified",open,,review_R06.md
+R06-03,R06,MAJOR,"2030-target framing and multi-year-average advice are untested; 2019 baseline-year revision and target-relevant pairs not reported",open,,review_R06.md
+R06-04,R06,MAJOR,"Withdrawn-cell check not operational (no flag/tool/list); withdrawals (5.3%) excluded from decision agreement analyses; causes undescribed",open,,review_R06.md
+R06-05,R06,MAJOR,"Variance share spans 50% to 'nearly all'; 16.3% distinguishable is a power statement not a noise share; mean-absolute-change approximation unsafe; no GLMM decomposition",open,,review_R06.md
+R06-06,R06,MODERATE,"Absolute 1 pp revision threshold unsuitable for low-prevalence combinations; need relative/prevalence-stratified revision",open,,review_R06.md
+R06-07,R06,MODERATE,"Cells n<10 excluded so small countries needing MDC most are missing; share of suppressed cells and undetectable lines not reported",open,,review_R06.md
+R06-08,R06,MODERATE,"No adoption cost, worked example or MDC lookup by n and p; MDC computed at observed p and assumes equal n",open,,review_R06.md
+R06-09,R06,MODERATE,"'Reliable' used for between-release stability only; decision rules examined are not real national rules; no guideline-threshold crossing analysis",open,,review_R06.md
+R06-10,R06,MODERATE,"Forecasting section of limited practitioner value; COVID-confounded test period; sampling floor (1.35 pp) vs persistence error (3.0 pp) contradicts 'nothing predictable' reading",open,,review_R06.md
+R06-11,R06,MINOR,"Repository DOI placeholder; no reusable recipe for withdrawn-cell diff or CI/MDC calculator",open,,review_R06.md
