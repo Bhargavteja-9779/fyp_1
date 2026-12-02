@@ -15,3 +15,5 @@ The analyses, references and text were produced with the help of an AI assistant
 12. Suggested reviewers in the cover letter: choose people without conflicts.
 13. Read the whole manuscript for clinical/epidemiological accuracy (breakpoint statements about P. aeruginosa and EUCAST 2019/2020 in particular).
 14. Confirm no simultaneous submission elsewhere.
+15. Citations whose support could not be checked from abstracts (manuscript/references/claim_check.csv, verdict UNCHECKABLE: editorials, letters, classic papers, the ECDC Atlas) must be checked against full text, in particular the EUCAST 'susceptible, increased exposure' references used in the Introduction and Discussion.
+16. Generative-AI disclosure: the internal reviews described in the manuscript were simulated by an AI assistant; make sure this is stated in the submission system as Frontiers requires.

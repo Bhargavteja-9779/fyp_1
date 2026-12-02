@@ -4,8 +4,8 @@ Method: shared 8-word sequences between the manuscript (abstract to discussion) 
 | reference | status | shared 8-grams | examples |
 |---|---|---|---|
 | amr2022 | checked | 0 |  |
-| cassini2019 | checked | 1 | the european centre for disease prevention and control |
 | gbd2024 | checked | 0 |  |
+| cassini2019 | checked | 1 | the european centre for disease prevention and control |
 | simonsen2018 | empty abstract | 0 |  |
 | ecdcatlas | no DOI | 0 |  |
 | waterlow2024 | checked | 1 | the european antimicrobial resistance surveillance network ears net |
@@ -21,13 +21,13 @@ Method: shared 8-word sequences between the manuscript (abstract to discussion) 
 | brown2015 | checked | 2 | the european antimicrobial resistance surveillance network ears net; the european committee on antimicrobial susceptibility testing eucast |
 | cusack2019 | empty abstract | 0 |  |
 | karagiannidou2023 | checked | 0 |  |
-| croushore2001 | abstract not in PubMed | 0 |  |
 | tang2025 | checked | 0 |  |
 | niu2026 | checked | 0 |  |
+| croushore2001 | abstract not in PubMed | 0 |  |
 | colson2019 | checked | 1 | the european antimicrobial resistance surveillance network ears net |
 | sergounioti2026 | checked | 0 |  |
-| alvarezuria2018 | checked | 0 |  |
 | jeffrey2020 | abstract not in PubMed | 0 |  |
+| alvarezuria2018 | checked | 0 |  |
 | gagliotti2021 | checked | 1 | the european antimicrobial resistance surveillance network ears net |
 | kalanxhi2021 | checked | 0 |  |
 | armitage1955 | abstract not in PubMed | 0 |  |
