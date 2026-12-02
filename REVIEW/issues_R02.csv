@@ -1,0 +1,8 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+R02-01,R02,MAJOR,"Omits Jeffrey 2020 (naive model best on European annual AMR data); 'persistence unbeaten' presented without precedent",open,,review_R02.md
+R02-02,R02,MAJOR,"'No study' claim rests on unreported search; no strings/dates/grey literature (ECDC documentation) in manuscript",open,,review_R02.md
+R02-03,R02,MAJOR,"Framed as real-time/backfill reliability but is a post-publication stability audit; withdrawn cells (5.3%) excluded from reliability claims",open,,review_R02.md
+R02-04,R02,MODERATE,"Sampling-variation arm ignores Kalanxhi 2021 (clustering breaks binomial CIs) and funnel-plot work; MDC ignores own overdispersion; method novelty overstated",open,,review_R02.md
+R02-05,R02,MODERATE,"Real-time/vintage literature thin (only Croushore & Stark); no news-vs-noise test of revisions; missing reviser/2026 backfill refs",open,,review_R02.md
+R02-06,R02,MINOR,"Refs 38-41 do not support the AMR-specific persistence benchmark statement",open,,review_R02.md
+R02-07,R02,MINOR,"GLASS generalisability statement should say no GLASS revision analysis exists; add data-quality citation",open,,review_R02.md
