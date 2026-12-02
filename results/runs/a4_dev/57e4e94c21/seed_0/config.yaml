@@ -1,0 +1,5 @@
+exp: a4_dev
+k: 10
+mode: full
+model: M5_arima
+regime: R2

@@ -25,3 +25,7 @@ R3 M7_gbm {'n_estimators': 300, 'lr': 0.03, 'num_leaves': 7} 2.937
 R2 M1_persistence {} 3.098
 R2 M2_mean3 {} 3.126
 R2 M3_lintrend {'k': 6} 3.495
+R2 M4_ets_damped {'k': 6, 'phi': 0.8} 3.301
+R2 M5_arima {'k': 8} 3.297
+R2 M6_eb_shrink {'k': 5} 3.048
+R2 M7_gbm {'n_estimators': 300, 'lr': 0.03, 'num_leaves': 15} 2.923

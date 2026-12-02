@@ -1,0 +1,125 @@
+{
+  "R1|M1_persistence": {
+    "cfg": {},
+    "dev_mae": 3.106525566731519
+  },
+  "R1|M2_mean3": {
+    "cfg": {},
+    "dev_mae": 3.1087883804744214
+  },
+  "R1|M3_lintrend": {
+    "cfg": {
+      "k": 6
+    },
+    "dev_mae": 3.481379613202576
+  },
+  "R1|M4_ets_damped": {
+    "cfg": {
+      "k": 6,
+      "phi": 0.8
+    },
+    "dev_mae": 3.2968750414375765
+  },
+  "R1|M5_arima": {
+    "cfg": {
+      "k": 8
+    },
+    "dev_mae": 3.3277096835258586
+  },
+  "R1|M6_eb_shrink": {
+    "cfg": {
+      "k": 5
+    },
+    "dev_mae": 3.0421489937826833
+  },
+  "R1|M7_gbm": {
+    "cfg": {
+      "n_estimators": 300,
+      "lr": 0.03,
+      "num_leaves": 7
+    },
+    "dev_mae": 2.942474307108177
+  },
+  "R3|M1_persistence": {
+    "cfg": {},
+    "dev_mae": 3.1079972327996357
+  },
+  "R3|M2_mean3": {
+    "cfg": {},
+    "dev_mae": 3.1132876646330447
+  },
+  "R3|M3_lintrend": {
+    "cfg": {
+      "k": 6
+    },
+    "dev_mae": 3.4679687800069248
+  },
+  "R3|M4_ets_damped": {
+    "cfg": {
+      "k": 6,
+      "phi": 0.8
+    },
+    "dev_mae": 3.288536403697299
+  },
+  "R3|M5_arima": {
+    "cfg": {
+      "k": 8
+    },
+    "dev_mae": 3.311887654168459
+  },
+  "R3|M6_eb_shrink": {
+    "cfg": {
+      "k": 5
+    },
+    "dev_mae": 3.0393279365861097
+  },
+  "R3|M7_gbm": {
+    "cfg": {
+      "n_estimators": 300,
+      "lr": 0.03,
+      "num_leaves": 7
+    },
+    "dev_mae": 2.936900535950193
+  },
+  "R2|M1_persistence": {
+    "cfg": {},
+    "dev_mae": 3.0981384057894887
+  },
+  "R2|M2_mean3": {
+    "cfg": {},
+    "dev_mae": 3.1257158343163587
+  },
+  "R2|M3_lintrend": {
+    "cfg": {
+      "k": 6
+    },
+    "dev_mae": 3.49510877522551
+  },
+  "R2|M4_ets_damped": {
+    "cfg": {
+      "k": 6,
+      "phi": 0.8
+    },
+    "dev_mae": 3.3006096984375075
+  },
+  "R2|M5_arima": {
+    "cfg": {
+      "k": 8
+    },
+    "dev_mae": 3.297129487105395
+  },
+  "R2|M6_eb_shrink": {
+    "cfg": {
+      "k": 5
+    },
+    "dev_mae": 3.047831450992722
+  },
+  "R2|M7_gbm": {
+    "cfg": {
+      "n_estimators": 300,
+      "lr": 0.03,
+      "num_leaves": 15
+    },
+    "dev_mae": 2.922539490729993
+  }
+}
