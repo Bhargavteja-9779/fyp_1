@@ -15,3 +15,4 @@
 - 2026-12-01T17:13:59Z E.4/E.5: literature matrix 64 rows (subagent, sonnet; DOIs Crossref-verified), prior_art_search.md (36 queries; no AMR revision study), novelty_map.md.
 - 2026-12-02T03:11:55Z P6: A4 development complete (results/a4_selected_full.json). Starting single pre-registered release run (test targets 2021-2023, external 2024-2025).
 - 2026-12-02T08:16:12Z P6: A4 release done (1 test + 1 external access logged). H2 not supported: |MAE(R2)-MAE(R1)| <= 0.013 pp (MAE ~3 pp); rank agreement tau 1.0 (test), 0.81 (external). No model beats persistence materially (test MAE persistence 3.04 vs GBM 3.01). Fixed nothing in models after release; a4_stats p-values now from same bootstrap samples as CIs (identical values).
+- 2026-12-02T08:19:32Z P6: pre-registered S6, S7 and region subgroups run; main re-run reproduced bit-identically; tables 2-4, figures 2-4 generated.

@@ -66,3 +66,26 @@ def fig_flags():
 if __name__ == "__main__":
     fig_revisions(); fig_flags()
     print("figures written")
+
+def fig_forecast():
+    m = json.load(open(ROOT / "results/metrics.json"))
+    a = pd.DataFrame(m["a4"])
+    names = {"M1_persistence": "Persistence", "M2_mean3": "Mean of last 3 y", "M3_lintrend": "Linear trend (logit)",
+             "M4_ets_damped": "Damped ETS", "M5_arima": "ARIMA", "M6_eb_shrink": "EB-shrunk trend", "M7_gbm": "Gradient boosting"}
+    order = list(names)
+    fig, axs = plt.subplots(1, 2, figsize=(7.2, 2.8), sharey=True)
+    for ax, sp, title in zip(axs, ["test", "external"], ["A  Locked test (targets 2021–2023)", "B  External period (targets 2024–2025)"]):
+        for k, (rg, lab, col, off) in enumerate([("R1", "Real-time training and truth (R1)", C[0], -0.15),
+                                                 ("R2", "Latest-release training and truth (R2)", C[1], 0.15)]):
+            d = a[(a.split == sp) & (a.regime == rg)].set_index("model").reindex(order)
+            y = np.arange(len(order)) + off
+            ax.errorbar(d.mae, y, xerr=[d.mae - d.mae_lo, d.mae_hi - d.mae], fmt="o", ms=4, color=col, ecolor=col,
+                        elinewidth=1.2, capsize=0, label=lab)
+        ax.set_yticks(range(len(order)), [names[o] for o in order]); ax.invert_yaxis()
+        ax.set_xlabel("Mean absolute error (percentage points)"); ax.set_title(title, loc="left", fontsize=8, fontweight="bold")
+    h, l = axs[0].get_legend_handles_labels()
+    fig.legend(h, l, frameon=False, fontsize=7, loc="upper center", ncol=2, bbox_to_anchor=(0.55, 1.06))
+    fig.tight_layout(); save(fig, "fig3_forecast_mae")
+
+if __name__ == "__main__":
+    fig_forecast()

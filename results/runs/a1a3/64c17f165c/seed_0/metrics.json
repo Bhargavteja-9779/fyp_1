@@ -1,0 +1,366 @@
+{
+  "a1": {
+    "n_cells": 2501,
+    "n_countries": 30,
+    "n_groups": 8,
+    "median_abs": 0.0,
+    "q1_abs": 0.0,
+    "q3_abs": 0.0,
+    "p90_abs": 9.000004297377018e-09,
+    "p99_abs": 0.5247337200000004,
+    "max_abs": 10.074626868999996,
+    "share_exact_zero": 0.7668932427029188,
+    "share_gt1pp": {
+      "est": 0.004398240703718513,
+      "lo": 0.00039887915113598983,
+      "hi": 0.009831392561728651
+    },
+    "share_gt2pp": {
+      "est": 0.001599360255897641,
+      "lo": 0.0,
+      "hi": 0.0044183400267737575
+    },
+    "share_gt5pp": {
+      "est": 0.00039984006397441024,
+      "lo": 0.0,
+      "hi": 0.0012422746515867865
+    },
+    "mean_delta": {
+      "est": -0.0002860691431427561,
+      "lo": -0.010950986994490845,
+      "hi": 0.008498437091935502
+    },
+    "share_gt1pp_1y": {
+      "est": 0.004801920768307323,
+      "lo": 0.0004022485710893751,
+      "hi": 0.010479790094035055,
+      "n": 2499
+    },
+    "rel_n_median": 0.0,
+    "share_n_changed_gt5pct": 0.044782087165133946,
+    "share_within_1pp": 0.9956017592962815
+  },
+  "o3": {
+    "n_union": 2622,
+    "disappeared": 31,
+    "appeared": 16
+  },
+  "a2_crosstab": {
+    "rev0_nchg0": 2385,
+    "rev0_nchg1": 105,
+    "rev1_nchg0": 4,
+    "rev1_nchg1": 7
+  },
+  "a1_by_pathogen": [
+    {
+      "pathogen": "Acinetobacter spp.",
+      "n": 279,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.010752688172043012,
+      "mean_delta": -0.015681356953405116
+    },
+    {
+      "pathogen": "Enterococcus faecium",
+      "n": 308,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.003246753246753247,
+      "mean_delta": -0.0003386904123376515
+    },
+    {
+      "pathogen": "Escherichia coli",
+      "n": 644,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.003105590062111801,
+      "mean_delta": -0.015504033037267084
+    },
+    {
+      "pathogen": "Klebsiella pneumoniae",
+      "n": 636,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.0015723270440251573,
+      "mean_delta": 0.006579146031446523
+    },
+    {
+      "pathogen": "Pseudomonas aeruginosa",
+      "n": 312,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.0,
+      "mean_delta": 0.0013315809038461778
+    },
+    {
+      "pathogen": "Staphylococcus aureus",
+      "n": 322,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.012422360248447204,
+      "mean_delta": 0.028412308906832284
+    }
+  ],
+  "a1_by_year": [
+    {
+      "t": 2014,
+      "n": 229,
+      "median_abs": 5.000000413701855e-09,
+      "share_gt1pp": 0.013100436681222707,
+      "mean_delta": -0.04629150311353724
+    },
+    {
+      "t": 2015,
+      "n": 231,
+      "median_abs": 5.999993391014868e-09,
+      "share_gt1pp": 0.0,
+      "mean_delta": 0.008912943142857134
+    },
+    {
+      "t": 2016,
+      "n": 231,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.0,
+      "mean_delta": -0.002097069956709974
+    },
+    {
+      "t": 2017,
+      "n": 230,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.004347826086956522,
+      "mean_delta": -0.0018474803478260085
+    },
+    {
+      "t": 2018,
+      "n": 223,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.0,
+      "mean_delta": 0.0016887804035874373
+    },
+    {
+      "t": 2019,
+      "n": 225,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.017777777777777778,
+      "mean_delta": 0.006454837288888927
+    },
+    {
+      "t": 2020,
+      "n": 227,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.0,
+      "mean_delta": -0.005939391277533034
+    },
+    {
+      "t": 2021,
+      "n": 227,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.013215859030837005,
+      "mean_delta": 0.025642029030836955
+    },
+    {
+      "t": 2022,
+      "n": 228,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.0,
+      "mean_delta": 0.004361335219298236
+    },
+    {
+      "t": 2023,
+      "n": 221,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.0,
+      "mean_delta": 0.006790000904977344
+    },
+    {
+      "t": 2024,
+      "n": 229,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.0,
+      "mean_delta": -0.0002648941484716389
+    }
+  ],
+  "a1_by_group": [
+    {
+      "group": "Acinetobacter spp.|Carbapenems",
+      "n": 279,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.010752688172043012,
+      "mean_delta": -0.015681356953405116
+    },
+    {
+      "group": "Enterococcus faecium|Vancomycin",
+      "n": 308,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.003246753246753247,
+      "mean_delta": -0.0003386904123376515
+    },
+    {
+      "group": "Escherichia coli|Fluoroquinolones",
+      "n": 322,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.006211180124223602,
+      "mean_delta": -0.03879333624223602
+    },
+    {
+      "group": "Escherichia coli|Third-generation cephalosporins",
+      "n": 322,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.0,
+      "mean_delta": 0.007785270167701851
+    },
+    {
+      "group": "Klebsiella pneumoniae|Carbapenems",
+      "n": 316,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.0,
+      "mean_delta": 0.0023930584018987218
+    },
+    {
+      "group": "Klebsiella pneumoniae|Third-generation cephalosporins",
+      "n": 320,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.003125,
+      "mean_delta": 0.010712907565624976
+    },
+    {
+      "group": "Pseudomonas aeruginosa|Carbapenems",
+      "n": 312,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.0,
+      "mean_delta": 0.0013315809038461778
+    },
+    {
+      "group": "Staphylococcus aureus|Meticillin (MRSA)",
+      "n": 322,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.012422360248447204,
+      "mean_delta": 0.028412308906832284
+    }
+  ],
+  "a1_by_region": [
+    {
+      "region": "East",
+      "n": 528,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.001893939393939394,
+      "mean_delta": 0.0067098033011363705
+    },
+    {
+      "region": "North",
+      "n": 793,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.0,
+      "mean_delta": 0.0007281490012610445
+    },
+    {
+      "region": "South",
+      "n": 672,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.01488095238095238,
+      "mean_delta": -0.01071176938690481
+    },
+    {
+      "region": "West",
+      "n": 508,
+      "median_abs": 0.0,
+      "share_gt1pp": 0.0,
+      "mean_delta": 0.004650889370078714
+    }
+  ],
+  "a2_model": [
+    {
+      "term": "Intercept",
+      "log_or": -4.406837044867112,
+      "sd": 0.3012907519334201,
+      "OR": 0.012193685479695198,
+      "lo": 0.006755711939624358,
+      "hi": 0.022008926210373182
+    },
+    {
+      "term": "C(pathogen)[T.Enterococcus faecium]",
+      "log_or": -0.7992841873738104,
+      "sd": 0.8575488117382523,
+      "OR": 0.4496507146058421,
+      "lo": 0.08373653826082172,
+      "hi": 2.41454649720267
+    },
+    {
+      "term": "C(pathogen)[T.Escherichia coli]",
+      "log_or": 0.38832811430301994,
+      "sd": 0.6982648529092358,
+      "OR": 1.474513513898406,
+      "lo": 0.375209404299866,
+      "hi": 5.794604500188434
+    },
+    {
+      "term": "C(pathogen)[T.Klebsiella pneumoniae]",
+      "log_or": -0.9071024466386731,
+      "sd": 0.8379999602039893,
+      "OR": 0.40369225084479515,
+      "lo": 0.07811428216392619,
+      "hi": 2.086269359169721
+    },
+    {
+      "term": "C(pathogen)[T.Pseudomonas aeruginosa]",
+      "log_or": -1.9646276331779002,
+      "sd": 1.1813912370939774,
+      "OR": 0.14020808573592017,
+      "lo": 0.013840524143326389,
+      "hi": 1.4203441359704545
+    },
+    {
+      "term": "C(pathogen)[T.Staphylococcus aureus]",
+      "log_or": 1.3924209357331467,
+      "sd": 0.5407677103332609,
+      "OR": 4.024581521828085,
+      "lo": 1.3944725221984189,
+      "hi": 11.61532849733368
+    },
+    {
+      "term": "log_n",
+      "log_or": -0.7127496860905993,
+      "sd": 0.04571820997578647,
+      "OR": 0.49029418715255985,
+      "lo": 0.44827097359435664,
+      "hi": 0.5362568716597708
+    },
+    {
+      "term": "post2019",
+      "log_or": 1.0569163583261088,
+      "sd": 0.4010139364615212,
+      "OR": 2.877484164332953,
+      "lo": 1.3111820293588443,
+      "hi": 6.314847923926866
+    },
+    {
+      "term": "years_since_first",
+      "log_or": 0.12455059570530036,
+      "sd": 0.04307701214741908,
+      "OR": 1.132639325696068,
+      "lo": 1.0409353166259918,
+      "hi": 1.2324222472069126
+    }
+  ],
+  "a3": {
+    "n": 1800,
+    "share_reclassified": {
+      "est": 0.007222222222222222,
+      "lo": 0.002720311223218845,
+      "hi": 0.012610499848759825
+    },
+    "kappa": 0.9864199035464943,
+    "table": {
+      "decreasing": {
+        "decreasing": 315,
+        "increasing": 0,
+        "none": 3
+      },
+      "increasing": {
+        "decreasing": 0,
+        "increasing": 339,
+        "none": 3
+      },
+      "none": {
+        "decreasing": 3,
+        "increasing": 4,
+        "none": 1133
+      }
+    }
+  },
+  "runtime_s": 19.27996587753296
+}

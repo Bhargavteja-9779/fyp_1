@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+"""All tables from results/ only -> tables/*.csv and tables/*.md."""
+import json
+from pathlib import Path
+import pandas as pd
+ROOT = Path(__file__).resolve().parents[1]
+T = ROOT / "tables"; T.mkdir(exist_ok=True)
+m = json.load(open(ROOT / "results/metrics.json")); st = json.load(open(ROOT / "results/statistics.json"))
+def ci(x, k=1, pct=False):
+    f = 100 if pct else 1
+    return f"{f*x['est']:.{k}f} ({f*x['lo']:.{k}f} to {f*x['hi']:.{k}f})"
+def out(df, name):
+    df.to_csv(T / f"{name}.csv", index=False); (T / f"{name}.md").write_text(df.to_markdown(index=False) + "\n")
+
+# Table 2: revision summary, primary and sensitivity analyses
+rows = []
+for tag, lab in [("main", "Primary (last version per year, n ≥ 10, 4-year window)"), ("S1", "S1 first version per year"),
+                 ("S3", "S3 include n < 10"), ("S5", "S5 5-year trend window"),
+                 ("S6", "S6 exclude countries with > 50% change in tested isolates"), ("S7", "S7 eight headline pathogen–drug combinations")]:
+    x = m[f"a1a3_{tag}"]; a = x["a1"]
+    rows.append({"Analysis": lab, "Cells": a["n_cells"], "Median |revision| (pp)": f"{a['median_abs']:.2f}",
+                 "99th pct |revision| (pp)": f"{a['p99_abs']:.2f}",
+                 "Cells revised > 1 pp, % (95% CI)": ci(a["share_gt1pp"], 1, True),
+                 "Cells revised > 5 pp, % (95% CI)": ci(a["share_gt5pp"], 2, True),
+                 "Mean revision, pp (95% CI)": ci(a["mean_delta"], 3),
+                 "Trend assessments": x["a3"]["n"], "Reclassified, % (95% CI)": ci(x["a3"]["share_reclassified"], 1, True),
+                 "Kappa": f"{x['a3']['kappa']:.3f}"})
+s2 = m["a1a3_S2"]["s2_historical"]
+rows.append({"Analysis": "S2 historical data years 2000–2013 (2014 release vs latest)", "Cells": s2["n_cells"],
+             "Median |revision| (pp)": f"{s2['median_abs']:.2f}", "99th pct |revision| (pp)": f"{s2['p99_abs']:.2f}",
+             "Cells revised > 1 pp, % (95% CI)": ci(s2["share_gt1pp"], 1, True),
+             "Cells revised > 5 pp, % (95% CI)": ci(s2["share_gt5pp"], 2, True),
+             "Mean revision, pp (95% CI)": ci(s2["mean_delta"], 3), "Trend assessments": "", "Reclassified, % (95% CI)": "", "Kappa": ""})
+out(pd.DataFrame(rows), "table2_revisions")
+
+# Table 3: A2 mixed model
+a2 = pd.DataFrame(st["a2_model"])
+a2 = a2[a2.term != "Intercept"]
+a2["term"] = a2.term.str.replace(r"C\(pathogen\)\[T\.(.*)\]", r"\1 (vs Acinetobacter spp.)", regex=True) \
+    .replace({"log_n": "log tested isolates in first release (per unit)", "post2019": "Data year ≥ 2019",
+              "years_since_first": "Years since first release (per year)"})
+out(pd.DataFrame({"Term": a2.term, "Odds ratio (95% CrI)": [f"{o:.2f} ({l:.2f} to {h:.2f})" for o, l, h in zip(a2.OR, a2.lo, a2.hi)]}), "table3_revision_correlates")
+
+# Table 4: forecasting
+a = pd.DataFrame(m["a4"]); c = pd.DataFrame(st["a4_contrast_R2_minus_R1"])
+names = {"M1_persistence": "Persistence", "M2_mean3": "Mean of last 3 years", "M3_lintrend": "Linear trend (logit)",
+         "M4_ets_damped": "Damped-trend ETS", "M5_arima": "ARIMA", "M6_eb_shrink": "Empirical-Bayes shrunk trend", "M7_gbm": "Gradient boosting (10 seeds)"}
+rows = []
+for sp in ["test", "external"]:
+    for md in names:
+        r1 = a[(a.split == sp) & (a.regime == "R1") & (a.model == md)].iloc[0]
+        r2 = a[(a.split == sp) & (a.regime == "R2") & (a.model == md)].iloc[0]
+        cc = c[(c.split == sp) & (c.model == md)].iloc[0]
+        rows.append({"Set": "Locked test (2021–2023)" if sp == "test" else "External (2024–2025)", "Model": names[md],
+                     "n": int(r1.n), "MAE R1, pp (95% CI)": f"{r1.mae:.2f} ({r1.mae_lo:.2f} to {r1.mae_hi:.2f})",
+                     "MAE R2, pp (95% CI)": f"{r2.mae:.2f} ({r2.mae_lo:.2f} to {r2.mae_hi:.2f})",
+                     "R2 − R1, pp (95% CI)": f"{cc['diff']:.3f} ({cc.lo:.3f} to {cc.hi:.3f})", "Holm p": f"{cc.p_holm:.3f}",
+                     "WIS R1": f"{r1.wis:.2f}", "80% PI coverage R1": f"{r1.cov80:.2f}", "95% PI coverage R1": f"{r1.cov95:.2f}"})
+out(pd.DataFrame(rows), "table4_forecasting")
+print("tables written")

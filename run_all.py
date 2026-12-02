@@ -11,7 +11,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
-from amrrev.data.vintages import load_tidy, wide_cells, revision_table  # noqa: E402
+from amrrev.data.vintages import load_tidy, wide_cells, revision_table, REGION, HEADLINE  # noqa: E402
 from amrrev.analysis import revisions as RV, trends as TR  # noqa: E402
 from amrrev.models import forecast as FC  # noqa: E402
 from amrrev.statistics.bootstrap import cluster_boot  # noqa: E402
@@ -60,12 +60,21 @@ def run_descriptive(w, mode, which="last", tag="main", b=2000, min_n=10, window=
     if (d / "DONE").exists():
         return json.loads((d / "metrics.json").read_text())
     t0 = time.time()
+    if tag == "S6":  # exclude countries with >50% change in total tested isolates between consecutive years (latest release)
+        lw = w[(w["v"] == w["v"].max()) & w["t"].between(2013, 2024)].groupby(["country", "t"])["n_tested"].sum().unstack()
+        ch = (lw.pct_change(axis=1, fill_method=None).abs() > 0.5).any(axis=1)
+        excluded = sorted(ch[ch].index); w = w[~w["country"].isin(excluded)]
+    if tag == "S7":
+        w = w[w["group"].isin(HEADLINE)]
     rev = revision_table(w)
     r = RV.primary_cells(rev, min_n=min_n)
     m = dict(a1=RV.a1_summary(r, b=b), o3=RV.o3_presence(rev, w), a2_crosstab=RV.a2_crosstab(r))
     m["a1_by_pathogen"] = RV.a1_by(r, "pathogen").to_dict("records")
     m["a1_by_year"] = RV.a1_by(r, "t").to_dict("records")
     m["a1_by_group"] = RV.a1_by(r, "group").to_dict("records")
+    m["a1_by_region"] = RV.a1_by(r.assign(region=r["country"].map(REGION)), "region").to_dict("records")
+    if tag == "S6":
+        m["s6_excluded_countries"] = excluded
     try:
         m["a2_model"] = RV.a2_model(r).to_dict("records")
     except Exception as e:  # report, never hide
@@ -198,6 +207,8 @@ def main():
             run_descriptive(w, a.mode, tag="S2", b=b)
             run_descriptive(w, a.mode, tag="S3", b=b, min_n=0)
             run_descriptive(w, a.mode, tag="S5", b=b, window=5)
+            run_descriptive(w, a.mode, tag="S6", b=b)
+            run_descriptive(w, a.mode, tag="S7", b=b)
     if a.only in (None, "a4_dev"):
         a4_dev(w, a.mode)
     if a.only == "a4_release" or (a.only is None and a.release):

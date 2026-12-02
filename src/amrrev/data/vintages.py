@@ -22,8 +22,20 @@ def choose_releases(codes, which: str = "last") -> dict[int, str]:
         return int(m.group(2)) if m else 0
     return {y: (max(cs, key=order) if which == "last" else min(cs, key=order)) for y, cs in by_year.items()}
 
+REGION = {**{c: "North" for c in ["DK", "EE", "FI", "IS", "IE", "LV", "LT", "NO", "SE", "UK"]},
+          **{c: "West" for c in ["AT", "BE", "FR", "DE", "LI", "LU", "NL"]},
+          **{c: "South" for c in ["CY", "EL", "HR", "IT", "MT", "PT", "SI", "ES"]},
+          **{c: "East" for c in ["BG", "CZ", "HU", "PL", "RO", "SK"]}}  # UN geoscheme (Northern/Western/Southern/Eastern Europe)
+HEADLINE = ["Escherichia coli|Third-generation cephalosporins", "Escherichia coli|Fluoroquinolones",
+            "Klebsiella pneumoniae|Third-generation cephalosporins", "Klebsiella pneumoniae|Carbapenems",
+            "Pseudomonas aeruginosa|Carbapenems", "Acinetobacter spp.|Carbapenems",
+            "Staphylococcus aureus|Meticillin (MRSA)", "Enterococcus faecium|Vancomycin"]
+
 def load_tidy(path: Path = TIDY) -> pd.DataFrame:
-    return pd.read_csv(path)
+    d = pd.read_csv(path, dtype={"country": str}, keep_default_na=False, na_values={"value": ["", "NaN", "nan"]})
+    d = d[d["country"].str.len() == 2].copy()  # drop rows without a country code (7 rows)
+    d["value"] = pd.to_numeric(d["value"], errors="coerce"); d["n"] = pd.to_numeric(d["n"], errors="coerce")
+    return d
 
 def wide_cells(tidy: pd.DataFrame, which: str = "last") -> pd.DataFrame:
     """One row per (release_year, country, group, data year) with R count, tested n, %R."""
