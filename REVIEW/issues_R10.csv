@@ -1,0 +1,11 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+R10-01,R10,MAJOR,Paper overloaded: forecasting and sampling-variance blocks and many post hoc analyses dilute one story; move to supplements and shorten abstract,open,,review_R10.md
+R10-02,R10,MAJOR,Variance-share (36-50%) and "sampling matters more than revision" claim is loosely justified and incommensurable with revision proportions,open,,review_R10.md
+R10-03,R10,MAJOR,Practical value not demonstrated; "stable" framing downplays 5.3% withdrawals incl. S. pneumoniae indicator redefinition,open,,review_R10.md
+R10-04,R10,MODERATE,Self-registered protocol with post hoc amendment and review-stage additions; pre-registered label overused,open,,review_R10.md
+R10-05,R10,MODERATE,Four-point Cochran-Armitage trend analysis is a weak proxy; kappa dominated by no-trend class,open,,review_R10.md
+R10-06,R10,MODERATE,Forecasting R1-R2 null is expected by construction; unequal tuning; persistence-beats-models claim secondary,open,,review_R10.md
+R10-07,R10,MODERATE,Mechanism (EUCAST/re-extraction) speculative and provenance of archive unverified,open,,review_R10.md
+R10-08,R10,MODERATE,Placeholders in back matter; code DOI; AI model version; dense methods; redundant Figure 3 and 4,open,,review_R10.md
+R10-09,R10,MINOR,EARS-Net sampling frame and coverage changes under-described; generalisability,open,,review_R10.md
+R10-10,R10,MINOR,Terminology of revision types and unexplained notation (e.g. "1.6% (5)"); 2025 MDC reference,open,,review_R10.md
