@@ -1,0 +1,15 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+R03-01,R03,MAJOR,Overdispersion argument conflates extra-binomial variation with sampling; "nearly all" claim unsupported,open,,review_R03.md
+R03-02,R03,MAJOR,Variance-share derivation (normal MAE conversion; weighting; no CI) fragile; "at least half" not justified,open,,review_R03.md
+R03-03,R03,MAJOR,1 pp / 10% margin arbitrary and inconsistent with 4.6 pp MDC; add standardised revisions,open,,review_R03.md
+R03-04,R03,MAJOR,Revision rate conditional on survival; withdrawn cells (5.3%) omitted from combined instability (~6.9%),open,,review_R03.md
+R03-05,R03,MAJOR,Correlates model (VB) intervals too narrow; non-robust ORs; exposure and period confounded; separation,open,,review_R03.md
+R03-06,R03,MODERATE,Dependence/effective n; 30 clusters; percentile CIs near zero; no kappa CI or leave-one-country-out,open,,review_R03.md
+R03-07,R03,MODERATE,MDC uses observed p (biased low near 0) and median across heterogeneous cells; 16.3% not compared with 5% null,open,,review_R03.md
+R03-08,R03,MODERATE,Forecast-floor/sampling reasoning contradicted by mean-of-3 being worse than persistence,open,,review_R03.md
+R03-09,R03,MODERATE,H2 follows mechanically from H1; no equivalence margin; recent targets barely revised; Holm family,open,,review_R03.md
+R03-10,R03,MODERATE,Trend flags anti-conservative (phi 2.1); kappa dominated by none-none; overreach to decisions,open,,review_R03.md
+R03-11,R03,MODERATE,Table S1/protocol mismatch (D8-D9 untimestamped; model changes labelled as precision); review-stage analyses unlisted,open,,review_R03.md
+R03-12,R03,MODERATE,Causal/mechanistic language (resubmission; EUCAST; exposure) not supported by aggregate data,open,,review_R03.md
+R03-13,R03,MINOR,Missing A1 quantiles in text; unpaired MAE CIs quoted in Abstract,open,,review_R03.md
+R03-14,R03,MINOR,Bootstrap p-value method/seed policy/29 vs 30 clusters unexplained,open,,review_R03.md
