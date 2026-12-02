@@ -5,3 +5,4 @@
 | prereg-v1 | 36d91d1 | 2026-12-01 |
 | experiments-v1 | 29b7a18 | 2026-12-02 |
 | novelty-v1 | aaf3204 | 2026-12-02 |
+| manuscript-v1 | a1db137 | 2026-12-02 |
