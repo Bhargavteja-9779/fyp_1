@@ -12,3 +12,4 @@ Alternatives: #3 2030-target attainment (indicator not reconstructable from open
 ## 2026-12-01T16:35:40Z D-006 Europe PMC timeouts -> added PubMed E-utilities logger (scripts/pm_search.py). Remote tag pushes refused (HTTP 403 from git proxy) -> tags kept locally and listed in STATE/tags.md.
 ## 2026-12-01T16:56:37Z D-007 Feasibility probe (transparency note)
 Before pre-registration, counted cells only (no revision magnitudes or directions computed): 17,524 country-year-group %R cells present in >=2 releases. Purpose: confirm the study is feasible. No outcome statistic was inspected.
+## 2026-12-02T08:21:06Z D-008 E.6 gate v1 passed (total 38 vs reference median 26.5; independent sonnet scorer) but adopt upgrades U1, U2, U4 (amendment v2) to address reviewer-level weaknesses (null headline, single system, no decision consequences). Rejected: revision-risk predictor (low prevalence, limited use).
