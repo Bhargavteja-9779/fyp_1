@@ -1,6 +1,6 @@
 {
-  "phase": "P6_experiments",
-  "step": "6.2_a4_release",
+  "phase": "P6_benchmark_gate",
+  "step": "6.3_gate_after_experiments_v1",
   "status": "in_progress",
   "completed_steps": [
     "0.1",
@@ -13,9 +13,10 @@
     "6.0a",
     "4.1",
     "4.2",
-    "4.3"
+    "4.3",
+    "6.0"
   ],
-  "next_action": "When release run finishes (results/a4_release_full.log): python scripts/a4_stats.py; collect results/metrics.json + statistics.json; tables; A4 figure; then E.6 gate (fresh subagent scoring) and manuscript",
+  "next_action": "A4 figure + tables (make_tables.py), then draft manuscript v0, then fresh-subagent scoring (benchmark/our_scores.csv) and E.6 gate; if gate fails -> E.6.5 upgrades (pre-register amendment)",
   "target_journal": "Frontiers in Public Health",
   "publisher": "Frontiers Media SA",
   "topic": "Real-time reliability of European AMR surveillance: revisions of EARS-Net country estimates between annual releases, their mechanisms, and consequences for trend flags and forecast evaluation",

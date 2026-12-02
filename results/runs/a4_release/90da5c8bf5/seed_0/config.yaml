@@ -1,0 +1,6 @@
+exp: a4_release
+k: 8
+mode: full
+model: M5_arima
+regime: R3
+split: external

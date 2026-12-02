@@ -1,0 +1,8 @@
+exp: a4_release
+lr: 0.03
+mode: full
+model: M7_gbm
+n_estimators: 300
+num_leaves: 15
+regime: R2
+split: test

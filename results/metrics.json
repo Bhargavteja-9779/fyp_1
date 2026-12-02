@@ -1,0 +1,3323 @@
+{
+  "a1a3_main": {
+    "a1": {
+      "n_cells": 8894,
+      "n_countries": 30,
+      "n_groups": 29,
+      "median_abs": 0.0,
+      "q1_abs": 0.0,
+      "q3_abs": 0.0,
+      "p90_abs": 0.0038089750000000256,
+      "p99_abs": 1.8101729489200042,
+      "max_abs": 12.905150130000003,
+      "share_exact_zero": 0.762648976838318,
+      "share_gt1pp": {
+        "est": 0.016415561052394872,
+        "lo": 0.011348434063322206,
+        "hi": 0.021537610513646034
+      },
+      "share_gt2pp": {
+        "est": 0.008657521924893186,
+        "lo": 0.005205899006476674,
+        "hi": 0.012144038173174389
+      },
+      "share_gt5pp": {
+        "est": 0.0016865302451090623,
+        "lo": 0.0004452583425673629,
+        "hi": 0.0033488104300256746
+      },
+      "mean_delta": {
+        "est": -0.02198561346042277,
+        "lo": -0.038140674773096586,
+        "hi": -0.007047987149762275
+      },
+      "share_gt1pp_1y": {
+        "est": 0.007765023632680621,
+        "lo": 0.0035966138823105586,
+        "hi": 0.013204651216321209,
+        "n": 8886
+      },
+      "rel_n_median": 0.0,
+      "share_n_changed_gt5pct": 0.05711715763436024,
+      "share_within_1pp": 0.9835844389476052
+    },
+    "o3": {
+      "n_union": 9941,
+      "disappeared": 498,
+      "appeared": 58
+    },
+    "a2_crosstab": {
+      "rev0_nchg0": 8334,
+      "rev0_nchg1": 414,
+      "rev1_nchg0": 52,
+      "rev1_nchg1": 94
+    },
+    "a1_by_pathogen": [
+      {
+        "pathogen": "Acinetobacter spp.",
+        "n": 1111,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.017101710171017102,
+        "mean_delta": -0.02101844686408644
+      },
+      {
+        "pathogen": "Enterococcus faecalis",
+        "n": 933,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0021436227224008574,
+        "mean_delta": -0.0027425201200428915
+      },
+      {
+        "pathogen": "Enterococcus faecium",
+        "n": 893,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.008958566629339306,
+        "mean_delta": -0.0018756030179171415
+      },
+      {
+        "pathogen": "Escherichia coli",
+        "n": 1916,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0010438413361169101,
+        "mean_delta": -0.003650323637265125
+      },
+      {
+        "pathogen": "Klebsiella pneumoniae",
+        "n": 1596,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006892230576441102,
+        "mean_delta": -0.0008570312631579292
+      },
+      {
+        "pathogen": "Pseudomonas aeruginosa",
+        "n": 1828,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.05470459518599562,
+        "mean_delta": -0.0929080371083151
+      },
+      {
+        "pathogen": "Staphylococcus aureus",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.012422360248447204,
+        "mean_delta": 0.028412308906832284
+      },
+      {
+        "pathogen": "Streptococcus pneumoniae",
+        "n": 295,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.00370882531186441
+      }
+    ],
+    "a1_by_year": [
+      {
+        "t": 2014,
+        "n": 813,
+        "median_abs": 5.000000413701855e-09,
+        "share_gt1pp": 0.03075030750307503,
+        "mean_delta": -0.05571332103321041
+      },
+      {
+        "t": 2015,
+        "n": 816,
+        "median_abs": 4.99999974756804e-09,
+        "share_gt1pp": 0.02696078431372549,
+        "mean_delta": -0.03915692810906859
+      },
+      {
+        "t": 2016,
+        "n": 821,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.020706455542021926,
+        "mean_delta": -0.03574697612667478
+      },
+      {
+        "t": 2017,
+        "n": 822,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.024330900243309004,
+        "mean_delta": -0.06383956532846714
+      },
+      {
+        "t": 2018,
+        "n": 800,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.01625,
+        "mean_delta": -0.04898938087500003
+      },
+      {
+        "t": 2019,
+        "n": 808,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.023514851485148515,
+        "mean_delta": -0.004759131559405952
+      },
+      {
+        "t": 2020,
+        "n": 799,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.026282853566958697,
+        "mean_delta": -0.015235204180225302
+      },
+      {
+        "t": 2021,
+        "n": 802,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.00997506234413965,
+        "mean_delta": 0.01842128599750623
+      },
+      {
+        "t": 2022,
+        "n": 810,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0014896690370370172
+      },
+      {
+        "t": 2023,
+        "n": 788,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.005822446484771531
+      },
+      {
+        "t": 2024,
+        "n": 815,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.001226993865030675,
+        "mean_delta": -0.0022422732024539992
+      }
+    ],
+    "a1_by_group": [
+      {
+        "group": "Acinetobacter spp.|Aminoglycosides",
+        "n": 277,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.021660649819494584,
+        "mean_delta": -0.008015294025270818
+      },
+      {
+        "group": "Acinetobacter spp.|Carbapenems",
+        "n": 279,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.010752688172043012,
+        "mean_delta": -0.015681356953405116
+      },
+      {
+        "group": "Acinetobacter spp.|Combined resistance (fluoroquinolones, aminoglycosides and carbapenems)",
+        "n": 277,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.01444043321299639,
+        "mean_delta": -0.02525877769314081
+      },
+      {
+        "group": "Acinetobacter spp.|Fluoroquinolones",
+        "n": 278,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.02158273381294964,
+        "mean_delta": -0.03510603600719421
+      },
+      {
+        "group": "Enterococcus faecalis|Aminopenicillins",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": -0.0017862000218750091
+      },
+      {
+        "group": "Enterococcus faecalis|High-level gentamicin",
+        "n": 293,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006825938566552901,
+        "mean_delta": -0.005802754726962501
+      },
+      {
+        "group": "Enterococcus faecalis|Vancomycin",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": -0.0008968129062500073
+      },
+      {
+        "group": "Enterococcus faecium|Aminopenicillins",
+        "n": 306,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.001525106068627373
+      },
+      {
+        "group": "Enterococcus faecium|High-level gentamicin",
+        "n": 279,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.025089605734767026,
+        "mean_delta": -0.0073020763620071216
+      },
+      {
+        "group": "Enterococcus faecium|Vancomycin",
+        "n": 308,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.003246753246753247,
+        "mean_delta": -0.0003386904123376515
+      },
+      {
+        "group": "Escherichia coli|Aminoglycosides",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0012353670372670796
+      },
+      {
+        "group": "Escherichia coli|Aminopenicillins",
+        "n": 312,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.006686485432692366
+      },
+      {
+        "group": "Escherichia coli|Carbapenems",
+        "n": 316,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.001045224500000001
+      },
+      {
+        "group": "Escherichia coli|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0005475608819875904
+      },
+      {
+        "group": "Escherichia coli|Fluoroquinolones",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006211180124223602,
+        "mean_delta": -0.03879333624223602
+      },
+      {
+        "group": "Escherichia coli|Third-generation cephalosporins",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.007785270167701851
+      },
+      {
+        "group": "Klebsiella pneumoniae|Aminoglycosides",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.00625,
+        "mean_delta": 0.013946836334375021
+      },
+      {
+        "group": "Klebsiella pneumoniae|Carbapenems",
+        "n": 316,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0023930584018987218
+      },
+      {
+        "group": "Klebsiella pneumoniae|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.009375,
+        "mean_delta": 0.004945882265624907
+      },
+      {
+        "group": "Klebsiella pneumoniae|Fluoroquinolones",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.015625,
+        "mean_delta": -0.036243214762500066
+      },
+      {
+        "group": "Klebsiella pneumoniae|Third-generation cephalosporins",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.003125,
+        "mean_delta": 0.010712907565624976
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Aminoglycosides",
+        "n": 294,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": -0.0002710578605442354
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Carbapenems",
+        "n": 312,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0013315809038461778
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Ceftazidime",
+        "n": 311,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006430868167202572,
+        "mean_delta": -0.007882117199356888
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",
+        "n": 290,
+        "median_abs": 0.08571790800000001,
+        "share_gt1pp": 0.16896551724137931,
+        "mean_delta": -0.01110367312758626
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Fluoroquinolones",
+        "n": 312,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.00641025641025641,
+        "mean_delta": -0.026329061125000067
+      },
+      {
+        "group": "Pseudomonas aeruginosa|PiperacillinTazobactam",
+        "n": 309,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.15210355987055016,
+        "mean_delta": -0.5057785868543689
+      },
+      {
+        "group": "Staphylococcus aureus|Meticillin (MRSA)",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.012422360248447204,
+        "mean_delta": 0.028412308906832284
+      },
+      {
+        "group": "Streptococcus pneumoniae|Macrolides",
+        "n": 295,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.00370882531186441
+      }
+    ],
+    "a2_model": [
+      {
+        "term": "Intercept",
+        "log_or": -5.466470154091647,
+        "sd": 0.08603756059922181,
+        "OR": 0.004226123425076286,
+        "lo": 0.003570306713033067,
+        "hi": 0.005002404734243655
+      },
+      {
+        "term": "C(pathogen)[T.Enterococcus faecalis]",
+        "log_or": -1.7828171966753261,
+        "sd": 0.6112838872962474,
+        "OR": 0.16816372901930673,
+        "lo": 0.05074543500350123,
+        "hi": 0.557272585321767
+      },
+      {
+        "term": "C(pathogen)[T.Enterococcus faecium]",
+        "log_or": -0.4972450348287244,
+        "sd": 0.34927976538981387,
+        "OR": 0.6082039344038779,
+        "lo": 0.30671589755297923,
+        "hi": 1.2060412543841532
+      },
+      {
+        "term": "C(pathogen)[T.Escherichia coli]",
+        "log_or": -2.047194401031725,
+        "sd": 0.6026573109227688,
+        "OR": 0.12909658923568418,
+        "lo": 0.03962073326487744,
+        "hi": 0.42063657027420037
+      },
+      {
+        "term": "C(pathogen)[T.Klebsiella pneumoniae]",
+        "log_or": -0.4828893729136561,
+        "sd": 0.29867991612802364,
+        "OR": 0.6169980762976274,
+        "lo": 0.3435914377140703,
+        "hi": 1.1079630758196375
+      },
+      {
+        "term": "C(pathogen)[T.Pseudomonas aeruginosa]",
+        "log_or": 1.5341912047032213,
+        "sd": 0.10624802669385543,
+        "OR": 4.637573165346489,
+        "lo": 3.765742573129187,
+        "hi": 5.711246705339791
+      },
+      {
+        "term": "C(pathogen)[T.Staphylococcus aureus]",
+        "log_or": 0.1410456462092695,
+        "sd": 0.4957797515913851,
+        "OR": 1.151477207354743,
+        "lo": 0.43575171148650543,
+        "hi": 3.042787266478789
+      },
+      {
+        "term": "C(pathogen)[T.Streptococcus pneumoniae]",
+        "log_or": -2.4587600095319386,
+        "sd": 1.0829838637288705,
+        "OR": 0.08554095520069702,
+        "lo": 0.010240463646261922,
+        "hi": 0.7145433321584681
+      },
+      {
+        "term": "log_n",
+        "log_or": -0.26851653007776793,
+        "sd": 0.014593782679268835,
+        "OR": 0.7645127852496072,
+        "lo": 0.7429545967577927,
+        "hi": 0.7866965240685572
+      },
+      {
+        "term": "post2019",
+        "log_or": 0.6498327795078807,
+        "sd": 0.14628886045281922,
+        "OR": 1.915220538114141,
+        "lo": 1.4377891381129504,
+        "hi": 2.5511875228299727
+      },
+      {
+        "term": "years_since_first",
+        "log_or": 0.2854742776107004,
+        "sd": 0.010485100770219656,
+        "OR": 1.3303928540604562,
+        "lo": 1.303331241187729,
+        "hi": 1.3580163585445635
+      }
+    ],
+    "a3": {
+      "n": 6578,
+      "share_reclassified": {
+        "est": 0.006232897537245363,
+        "lo": 0.0030467373849068975,
+        "hi": 0.009941663159102512
+      },
+      "kappa": 0.9870579404514965,
+      "table": {
+        "decreasing": {
+          "decreasing": 1174,
+          "increasing": 1,
+          "none": 14
+        },
+        "increasing": {
+          "decreasing": 0,
+          "increasing": 886,
+          "none": 6
+        },
+        "none": {
+          "decreasing": 11,
+          "increasing": 9,
+          "none": 4477
+        }
+      }
+    },
+    "runtime_s": 32.289390087127686
+  },
+  "a1a3_S1": {
+    "a1": {
+      "n_cells": 8894,
+      "n_countries": 30,
+      "n_groups": 29,
+      "median_abs": 0.0,
+      "q1_abs": 0.0,
+      "q3_abs": 0.0,
+      "p90_abs": 0.005740356000000012,
+      "p99_abs": 1.8218442584999877,
+      "max_abs": 12.905150130000003,
+      "share_exact_zero": 0.76242410613897,
+      "share_gt1pp": {
+        "est": 0.016865302451090622,
+        "lo": 0.011763339948262634,
+        "hi": 0.022091999576406365
+      },
+      "share_gt2pp": {
+        "est": 0.008882392624241061,
+        "lo": 0.005419087795689195,
+        "hi": 0.01238754520025568
+      },
+      "share_gt5pp": {
+        "est": 0.0016865302451090623,
+        "lo": 0.0004452583425673629,
+        "hi": 0.0033488104300256746
+      },
+      "mean_delta": {
+        "est": -0.023283019812907594,
+        "lo": -0.04018276345034573,
+        "hi": -0.007677988725656969
+      },
+      "share_gt1pp_1y": {
+        "est": 0.008102633355840648,
+        "lo": 0.003756701476078911,
+        "hi": 0.013611553763205752,
+        "n": 8886
+      },
+      "rel_n_median": 0.0,
+      "share_n_changed_gt5pct": 0.05711715763436024,
+      "share_within_1pp": 0.9831346975489094
+    },
+    "o3": {
+      "n_union": 9970,
+      "disappeared": 528,
+      "appeared": 58
+    },
+    "a2_crosstab": {
+      "rev0_nchg0": 8330,
+      "rev0_nchg1": 414,
+      "rev1_nchg0": 56,
+      "rev1_nchg1": 94
+    },
+    "a1_by_pathogen": [
+      {
+        "pathogen": "Acinetobacter spp.",
+        "n": 1111,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.017101710171017102,
+        "mean_delta": -0.02101844686408644
+      },
+      {
+        "pathogen": "Enterococcus faecalis",
+        "n": 933,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0021436227224008574,
+        "mean_delta": -0.0027425201200428915
+      },
+      {
+        "pathogen": "Enterococcus faecium",
+        "n": 893,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.008958566629339306,
+        "mean_delta": -0.0018756030179171415
+      },
+      {
+        "pathogen": "Escherichia coli",
+        "n": 1916,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0010438413361169101,
+        "mean_delta": -0.004489285574112725
+      },
+      {
+        "pathogen": "Klebsiella pneumoniae",
+        "n": 1596,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.009398496240601503,
+        "mean_delta": -0.0070798890501253525
+      },
+      {
+        "pathogen": "Pseudomonas aeruginosa",
+        "n": 1828,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.05470459518599562,
+        "mean_delta": -0.0929080371083151
+      },
+      {
+        "pathogen": "Staphylococcus aureus",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.012422360248447204,
+        "mean_delta": 0.028412308906832284
+      },
+      {
+        "pathogen": "Streptococcus pneumoniae",
+        "n": 295,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.00370882531186441
+      }
+    ],
+    "a1_by_year": [
+      {
+        "t": 2014,
+        "n": 813,
+        "median_abs": 5.000000413701855e-09,
+        "share_gt1pp": 0.03075030750307503,
+        "mean_delta": -0.05571332103321041
+      },
+      {
+        "t": 2015,
+        "n": 816,
+        "median_abs": 4.999999969612645e-09,
+        "share_gt1pp": 0.031862745098039214,
+        "mean_delta": -0.05329802136764703
+      },
+      {
+        "t": 2016,
+        "n": 821,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.020706455542021926,
+        "mean_delta": -0.03574697612667478
+      },
+      {
+        "t": 2017,
+        "n": 822,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.024330900243309004,
+        "mean_delta": -0.06383956532846714
+      },
+      {
+        "t": 2018,
+        "n": 800,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.01625,
+        "mean_delta": -0.04898938087500003
+      },
+      {
+        "t": 2019,
+        "n": 808,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.023514851485148515,
+        "mean_delta": -0.004759131559405952
+      },
+      {
+        "t": 2020,
+        "n": 799,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.026282853566958697,
+        "mean_delta": -0.015235204180225302
+      },
+      {
+        "t": 2021,
+        "n": 802,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.00997506234413965,
+        "mean_delta": 0.01842128599750623
+      },
+      {
+        "t": 2022,
+        "n": 810,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0014896690370370172
+      },
+      {
+        "t": 2023,
+        "n": 788,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.005822446484771531
+      },
+      {
+        "t": 2024,
+        "n": 815,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.001226993865030675,
+        "mean_delta": -0.0022422732024539992
+      }
+    ],
+    "a1_by_group": [
+      {
+        "group": "Acinetobacter spp.|Aminoglycosides",
+        "n": 277,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.021660649819494584,
+        "mean_delta": -0.008015294025270818
+      },
+      {
+        "group": "Acinetobacter spp.|Carbapenems",
+        "n": 279,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.010752688172043012,
+        "mean_delta": -0.015681356953405116
+      },
+      {
+        "group": "Acinetobacter spp.|Combined resistance (fluoroquinolones, aminoglycosides and carbapenems)",
+        "n": 277,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.01444043321299639,
+        "mean_delta": -0.02525877769314081
+      },
+      {
+        "group": "Acinetobacter spp.|Fluoroquinolones",
+        "n": 278,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.02158273381294964,
+        "mean_delta": -0.03510603600719421
+      },
+      {
+        "group": "Enterococcus faecalis|Aminopenicillins",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": -0.0017862000218750091
+      },
+      {
+        "group": "Enterococcus faecalis|High-level gentamicin",
+        "n": 293,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006825938566552901,
+        "mean_delta": -0.005802754726962501
+      },
+      {
+        "group": "Enterococcus faecalis|Vancomycin",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": -0.0008968129062500073
+      },
+      {
+        "group": "Enterococcus faecium|Aminopenicillins",
+        "n": 306,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.001525106068627373
+      },
+      {
+        "group": "Enterococcus faecium|High-level gentamicin",
+        "n": 279,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.025089605734767026,
+        "mean_delta": -0.0073020763620071216
+      },
+      {
+        "group": "Enterococcus faecium|Vancomycin",
+        "n": 308,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.003246753246753247,
+        "mean_delta": -0.0003386904123376515
+      },
+      {
+        "group": "Escherichia coli|Aminoglycosides",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0012353670372670796
+      },
+      {
+        "group": "Escherichia coli|Aminopenicillins",
+        "n": 312,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.006686485432692366
+      },
+      {
+        "group": "Escherichia coli|Carbapenems",
+        "n": 316,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.001045224500000001
+      },
+      {
+        "group": "Escherichia coli|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.00038566650931678184
+      },
+      {
+        "group": "Escherichia coli|Fluoroquinolones",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006211180124223602,
+        "mean_delta": -0.04362352594099379
+      },
+      {
+        "group": "Escherichia coli|Third-generation cephalosporins",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.007785270167701851
+      },
+      {
+        "group": "Klebsiella pneumoniae|Aminoglycosides",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.00625,
+        "mean_delta": 0.013946836334375021
+      },
+      {
+        "group": "Klebsiella pneumoniae|Carbapenems",
+        "n": 316,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0023930584018987218
+      },
+      {
+        "group": "Klebsiella pneumoniae|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0125,
+        "mean_delta": -0.002456881171875101
+      },
+      {
+        "group": "Klebsiella pneumoniae|Fluoroquinolones",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.025,
+        "mean_delta": -0.05987695453750008
+      },
+      {
+        "group": "Klebsiella pneumoniae|Third-generation cephalosporins",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.003125,
+        "mean_delta": 0.010712907565624976
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Aminoglycosides",
+        "n": 294,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": -0.0002710578605442354
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Carbapenems",
+        "n": 312,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0013315809038461778
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Ceftazidime",
+        "n": 311,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006430868167202572,
+        "mean_delta": -0.007882117199356888
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",
+        "n": 290,
+        "median_abs": 0.08571790800000001,
+        "share_gt1pp": 0.16896551724137931,
+        "mean_delta": -0.01110367312758626
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Fluoroquinolones",
+        "n": 312,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.00641025641025641,
+        "mean_delta": -0.026329061125000067
+      },
+      {
+        "group": "Pseudomonas aeruginosa|PiperacillinTazobactam",
+        "n": 309,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.15210355987055016,
+        "mean_delta": -0.5057785868543689
+      },
+      {
+        "group": "Staphylococcus aureus|Meticillin (MRSA)",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.012422360248447204,
+        "mean_delta": 0.028412308906832284
+      },
+      {
+        "group": "Streptococcus pneumoniae|Macrolides",
+        "n": 295,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.00370882531186441
+      }
+    ],
+    "a2_model": [
+      {
+        "term": "Intercept",
+        "log_or": -5.376935176325781,
+        "sd": 0.08491279848022958,
+        "OR": 0.004621965754823725,
+        "lo": 0.003913339171652465,
+        "hi": 0.005458910281406194
+      },
+      {
+        "term": "C(pathogen)[T.Enterococcus faecalis]",
+        "log_or": -1.758843955819759,
+        "sd": 0.6119999126211874,
+        "OR": 0.17224387029458682,
+        "lo": 0.05190377348790376,
+        "hi": 0.5715952590802017
+      },
+      {
+        "term": "C(pathogen)[T.Enterococcus faecium]",
+        "log_or": -0.4831255504345018,
+        "sd": 0.3494362922852883,
+        "OR": 0.6168523724282674,
+        "lo": 0.31098186409396894,
+        "hi": 1.2235660445311523
+      },
+      {
+        "term": "C(pathogen)[T.Escherichia coli]",
+        "log_or": -1.9873271786275528,
+        "sd": 0.6043262219259521,
+        "OR": 0.1370612766097733,
+        "lo": 0.04192778381475181,
+        "hi": 0.4480511927103388
+      },
+      {
+        "term": "C(pathogen)[T.Klebsiella pneumoniae]",
+        "log_or": -0.12195047363257928,
+        "sd": 0.25847050785664166,
+        "OR": 0.8851922077715383,
+        "lo": 0.5333631957110765,
+        "hi": 1.4691025758813485
+      },
+      {
+        "term": "C(pathogen)[T.Pseudomonas aeruginosa]",
+        "log_or": 1.5591732603658846,
+        "sd": 0.10636731712959147,
+        "OR": 4.754888564878145,
+        "lo": 3.86010088363477,
+        "hi": 5.857091808211959
+      },
+      {
+        "term": "C(pathogen)[T.Staphylococcus aureus]",
+        "log_or": 0.19220996479760713,
+        "sd": 0.4967140968928194,
+        "OR": 1.2119249518300093,
+        "lo": 0.4577877340319746,
+        "hi": 3.2083910941256972
+      },
+      {
+        "term": "C(pathogen)[T.Streptococcus pneumoniae]",
+        "log_or": -2.445028723893116,
+        "sd": 1.0852880704838554,
+        "OR": 0.08672364382527874,
+        "lo": 0.010335266065669405,
+        "hi": 0.7277016721723533
+      },
+      {
+        "term": "log_n",
+        "log_or": -0.2958127082963335,
+        "sd": 0.014397082451571591,
+        "OR": 0.7439267462809092,
+        "lo": 0.7232278292734253,
+        "hi": 0.7652180702007668
+      },
+      {
+        "term": "post2019",
+        "log_or": 0.6373475225939825,
+        "sd": 0.14617506470137984,
+        "OR": 1.8914571722018578,
+        "lo": 1.4202663092848071,
+        "hi": 2.5189714146464537
+      },
+      {
+        "term": "years_since_first",
+        "log_or": 0.2892894249426361,
+        "sd": 0.010288753312619305,
+        "OR": 1.335478193299026,
+        "lo": 1.308816728643468,
+        "hi": 1.3626827696691755
+      }
+    ],
+    "a3": {
+      "n": 6578,
+      "share_reclassified": {
+        "est": 0.006232897537245363,
+        "lo": 0.0030467373849068975,
+        "hi": 0.009941663159102512
+      },
+      "kappa": 0.9870579404514965,
+      "table": {
+        "decreasing": {
+          "decreasing": 1174,
+          "increasing": 1,
+          "none": 14
+        },
+        "increasing": {
+          "decreasing": 0,
+          "increasing": 886,
+          "none": 6
+        },
+        "none": {
+          "decreasing": 11,
+          "increasing": 9,
+          "none": 4477
+        }
+      }
+    },
+    "runtime_s": 32.39429807662964
+  },
+  "a1a3_S2": {
+    "a1": {
+      "n_cells": 8894,
+      "n_countries": 30,
+      "n_groups": 29,
+      "median_abs": 0.0,
+      "q1_abs": 0.0,
+      "q3_abs": 0.0,
+      "p90_abs": 0.0038089750000000256,
+      "p99_abs": 1.8101729489200042,
+      "max_abs": 12.905150130000003,
+      "share_exact_zero": 0.762648976838318,
+      "share_gt1pp": {
+        "est": 0.016415561052394872,
+        "lo": 0.011348434063322206,
+        "hi": 0.021537610513646034
+      },
+      "share_gt2pp": {
+        "est": 0.008657521924893186,
+        "lo": 0.005205899006476674,
+        "hi": 0.012144038173174389
+      },
+      "share_gt5pp": {
+        "est": 0.0016865302451090623,
+        "lo": 0.0004452583425673629,
+        "hi": 0.0033488104300256746
+      },
+      "mean_delta": {
+        "est": -0.02198561346042277,
+        "lo": -0.038140674773096586,
+        "hi": -0.007047987149762275
+      },
+      "share_gt1pp_1y": {
+        "est": 0.007765023632680621,
+        "lo": 0.0035966138823105586,
+        "hi": 0.013204651216321209,
+        "n": 8886
+      },
+      "rel_n_median": 0.0,
+      "share_n_changed_gt5pct": 0.05711715763436024,
+      "share_within_1pp": 0.9835844389476052
+    },
+    "o3": {
+      "n_union": 9941,
+      "disappeared": 498,
+      "appeared": 58
+    },
+    "a2_crosstab": {
+      "rev0_nchg0": 8334,
+      "rev0_nchg1": 414,
+      "rev1_nchg0": 52,
+      "rev1_nchg1": 94
+    },
+    "a1_by_pathogen": [
+      {
+        "pathogen": "Acinetobacter spp.",
+        "n": 1111,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.017101710171017102,
+        "mean_delta": -0.02101844686408644
+      },
+      {
+        "pathogen": "Enterococcus faecalis",
+        "n": 933,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0021436227224008574,
+        "mean_delta": -0.0027425201200428915
+      },
+      {
+        "pathogen": "Enterococcus faecium",
+        "n": 893,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.008958566629339306,
+        "mean_delta": -0.0018756030179171415
+      },
+      {
+        "pathogen": "Escherichia coli",
+        "n": 1916,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0010438413361169101,
+        "mean_delta": -0.003650323637265125
+      },
+      {
+        "pathogen": "Klebsiella pneumoniae",
+        "n": 1596,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006892230576441102,
+        "mean_delta": -0.0008570312631579292
+      },
+      {
+        "pathogen": "Pseudomonas aeruginosa",
+        "n": 1828,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.05470459518599562,
+        "mean_delta": -0.0929080371083151
+      },
+      {
+        "pathogen": "Staphylococcus aureus",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.012422360248447204,
+        "mean_delta": 0.028412308906832284
+      },
+      {
+        "pathogen": "Streptococcus pneumoniae",
+        "n": 295,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.00370882531186441
+      }
+    ],
+    "a1_by_year": [
+      {
+        "t": 2014,
+        "n": 813,
+        "median_abs": 5.000000413701855e-09,
+        "share_gt1pp": 0.03075030750307503,
+        "mean_delta": -0.05571332103321041
+      },
+      {
+        "t": 2015,
+        "n": 816,
+        "median_abs": 4.99999974756804e-09,
+        "share_gt1pp": 0.02696078431372549,
+        "mean_delta": -0.03915692810906859
+      },
+      {
+        "t": 2016,
+        "n": 821,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.020706455542021926,
+        "mean_delta": -0.03574697612667478
+      },
+      {
+        "t": 2017,
+        "n": 822,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.024330900243309004,
+        "mean_delta": -0.06383956532846714
+      },
+      {
+        "t": 2018,
+        "n": 800,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.01625,
+        "mean_delta": -0.04898938087500003
+      },
+      {
+        "t": 2019,
+        "n": 808,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.023514851485148515,
+        "mean_delta": -0.004759131559405952
+      },
+      {
+        "t": 2020,
+        "n": 799,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.026282853566958697,
+        "mean_delta": -0.015235204180225302
+      },
+      {
+        "t": 2021,
+        "n": 802,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.00997506234413965,
+        "mean_delta": 0.01842128599750623
+      },
+      {
+        "t": 2022,
+        "n": 810,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0014896690370370172
+      },
+      {
+        "t": 2023,
+        "n": 788,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.005822446484771531
+      },
+      {
+        "t": 2024,
+        "n": 815,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.001226993865030675,
+        "mean_delta": -0.0022422732024539992
+      }
+    ],
+    "a1_by_group": [
+      {
+        "group": "Acinetobacter spp.|Aminoglycosides",
+        "n": 277,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.021660649819494584,
+        "mean_delta": -0.008015294025270818
+      },
+      {
+        "group": "Acinetobacter spp.|Carbapenems",
+        "n": 279,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.010752688172043012,
+        "mean_delta": -0.015681356953405116
+      },
+      {
+        "group": "Acinetobacter spp.|Combined resistance (fluoroquinolones, aminoglycosides and carbapenems)",
+        "n": 277,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.01444043321299639,
+        "mean_delta": -0.02525877769314081
+      },
+      {
+        "group": "Acinetobacter spp.|Fluoroquinolones",
+        "n": 278,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.02158273381294964,
+        "mean_delta": -0.03510603600719421
+      },
+      {
+        "group": "Enterococcus faecalis|Aminopenicillins",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": -0.0017862000218750091
+      },
+      {
+        "group": "Enterococcus faecalis|High-level gentamicin",
+        "n": 293,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006825938566552901,
+        "mean_delta": -0.005802754726962501
+      },
+      {
+        "group": "Enterococcus faecalis|Vancomycin",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": -0.0008968129062500073
+      },
+      {
+        "group": "Enterococcus faecium|Aminopenicillins",
+        "n": 306,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.001525106068627373
+      },
+      {
+        "group": "Enterococcus faecium|High-level gentamicin",
+        "n": 279,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.025089605734767026,
+        "mean_delta": -0.0073020763620071216
+      },
+      {
+        "group": "Enterococcus faecium|Vancomycin",
+        "n": 308,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.003246753246753247,
+        "mean_delta": -0.0003386904123376515
+      },
+      {
+        "group": "Escherichia coli|Aminoglycosides",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0012353670372670796
+      },
+      {
+        "group": "Escherichia coli|Aminopenicillins",
+        "n": 312,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.006686485432692366
+      },
+      {
+        "group": "Escherichia coli|Carbapenems",
+        "n": 316,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.001045224500000001
+      },
+      {
+        "group": "Escherichia coli|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0005475608819875904
+      },
+      {
+        "group": "Escherichia coli|Fluoroquinolones",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006211180124223602,
+        "mean_delta": -0.03879333624223602
+      },
+      {
+        "group": "Escherichia coli|Third-generation cephalosporins",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.007785270167701851
+      },
+      {
+        "group": "Klebsiella pneumoniae|Aminoglycosides",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.00625,
+        "mean_delta": 0.013946836334375021
+      },
+      {
+        "group": "Klebsiella pneumoniae|Carbapenems",
+        "n": 316,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0023930584018987218
+      },
+      {
+        "group": "Klebsiella pneumoniae|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.009375,
+        "mean_delta": 0.004945882265624907
+      },
+      {
+        "group": "Klebsiella pneumoniae|Fluoroquinolones",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.015625,
+        "mean_delta": -0.036243214762500066
+      },
+      {
+        "group": "Klebsiella pneumoniae|Third-generation cephalosporins",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.003125,
+        "mean_delta": 0.010712907565624976
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Aminoglycosides",
+        "n": 294,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": -0.0002710578605442354
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Carbapenems",
+        "n": 312,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0013315809038461778
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Ceftazidime",
+        "n": 311,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006430868167202572,
+        "mean_delta": -0.007882117199356888
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",
+        "n": 290,
+        "median_abs": 0.08571790800000001,
+        "share_gt1pp": 0.16896551724137931,
+        "mean_delta": -0.01110367312758626
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Fluoroquinolones",
+        "n": 312,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.00641025641025641,
+        "mean_delta": -0.026329061125000067
+      },
+      {
+        "group": "Pseudomonas aeruginosa|PiperacillinTazobactam",
+        "n": 309,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.15210355987055016,
+        "mean_delta": -0.5057785868543689
+      },
+      {
+        "group": "Staphylococcus aureus|Meticillin (MRSA)",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.012422360248447204,
+        "mean_delta": 0.028412308906832284
+      },
+      {
+        "group": "Streptococcus pneumoniae|Macrolides",
+        "n": 295,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.00370882531186441
+      }
+    ],
+    "a2_model": [
+      {
+        "term": "Intercept",
+        "log_or": -5.46647020884456,
+        "sd": 0.08603755746444493,
+        "OR": 0.004226123193683726,
+        "lo": 0.0035703065394849286,
+        "hi": 0.005002404429611844
+      },
+      {
+        "term": "C(pathogen)[T.Enterococcus faecalis]",
+        "log_or": -1.782817104566258,
+        "sd": 0.6112838431049734,
+        "OR": 0.16816374450871183,
+        "lo": 0.050745444072927415,
+        "hi": 0.557272588383518
+      },
+      {
+        "term": "C(pathogen)[T.Enterococcus faecium]",
+        "log_or": -0.49724496425164066,
+        "sd": 0.3492797468662146,
+        "OR": 0.6082039773291394,
+        "lo": 0.3067159303358001,
+        "hi": 1.206041295716188
+      },
+      {
+        "term": "C(pathogen)[T.Escherichia coli]",
+        "log_or": -2.0471944785042853,
+        "sd": 0.6026573813228604,
+        "OR": 0.12909657923424128,
+        "lo": 0.03962072472832435,
+        "hi": 0.42063659572760115
+      },
+      {
+        "term": "C(pathogen)[T.Klebsiella pneumoniae]",
+        "log_or": -0.48288937731030196,
+        "sd": 0.29867991943710365,
+        "OR": 0.6169980735849053,
+        "lo": 0.34359143397495623,
+        "hi": 1.1079630781343397
+      },
+      {
+        "term": "C(pathogen)[T.Pseudomonas aeruginosa]",
+        "log_or": 1.5341912318071422,
+        "sd": 0.10624802389997084,
+        "OR": 4.637573291042907,
+        "lo": 3.765742695816836,
+        "hi": 5.711246828862105
+      },
+      {
+        "term": "C(pathogen)[T.Staphylococcus aureus]",
+        "log_or": 0.14104572088080036,
+        "sd": 0.4957796783865263,
+        "OR": 1.151477293337312,
+        "lo": 0.4357518065470825,
+        "hi": 3.042787057104628
+      },
+      {
+        "term": "C(pathogen)[T.Streptococcus pneumoniae]",
+        "log_or": -2.458760271369892,
+        "sd": 1.0829838073082338,
+        "OR": 0.08554093280283129,
+        "lo": 0.010240462097356013,
+        "hi": 0.7145430660465739
+      },
+      {
+        "term": "log_n",
+        "log_or": -0.26851652421954775,
+        "sd": 0.014593782790716,
+        "OR": 0.7645127897282915,
+        "lo": 0.742954600947896,
+        "hi": 0.7866965288490418
+      },
+      {
+        "term": "post2019",
+        "log_or": 0.6498327625672603,
+        "sd": 0.14628884487168384,
+        "OR": 1.9152205056691172,
+        "lo": 1.4377891576645896,
+        "hi": 2.551187401700496
+      },
+      {
+        "term": "years_since_first",
+        "log_or": 0.2854742786506772,
+        "sd": 0.010485100809565655,
+        "OR": 1.3303928554440339,
+        "lo": 1.3033312424426526,
+        "hi": 1.3580163600615969
+      }
+    ],
+    "s2_historical": {
+      "n_cells": 7200,
+      "n_countries": 30,
+      "n_groups": 29,
+      "median_abs": 4.999996860988176e-09,
+      "q1_abs": 1.0000036354540498e-09,
+      "q3_abs": 7.999999995789153e-09,
+      "p90_abs": 9.999999944776405e-09,
+      "p99_abs": 4.21278235122005,
+      "max_abs": 28.333333333,
+      "share_exact_zero": 0.195,
+      "share_gt1pp": {
+        "est": 0.03263888888888889,
+        "lo": 0.02422228775903425,
+        "hi": 0.0414048843342978
+      },
+      "share_gt2pp": {
+        "est": 0.020416666666666666,
+        "lo": 0.013642342413011465,
+        "hi": 0.02756121587390937
+      },
+      "share_gt5pp": {
+        "est": 0.008194444444444445,
+        "lo": 0.003813506230786025,
+        "hi": 0.013149199503435285
+      },
+      "mean_delta": {
+        "est": -0.08034245676416664,
+        "lo": -0.12674374940129512,
+        "hi": -0.03615806795647881
+      },
+      "share_gt1pp_1y": {
+        "est": 0.0018055555555555555,
+        "lo": 0.00013986897498802263,
+        "hi": 0.004444619950220179,
+        "n": 7200
+      },
+      "rel_n_median": 0.0,
+      "share_n_changed_gt5pct": 0.044444444444444446,
+      "share_within_1pp": 0.9673611111111111
+    },
+    "a3": {
+      "n": 6578,
+      "share_reclassified": {
+        "est": 0.006232897537245363,
+        "lo": 0.0030467373849068975,
+        "hi": 0.009941663159102512
+      },
+      "kappa": 0.9870579404514965,
+      "table": {
+        "decreasing": {
+          "decreasing": 1174,
+          "increasing": 1,
+          "none": 14
+        },
+        "increasing": {
+          "decreasing": 0,
+          "increasing": 886,
+          "none": 6
+        },
+        "none": {
+          "decreasing": 11,
+          "increasing": 9,
+          "none": 4477
+        }
+      }
+    },
+    "runtime_s": 44.612025022506714
+  },
+  "a1a3_S3": {
+    "a1": {
+      "n_cells": 8894,
+      "n_countries": 30,
+      "n_groups": 29,
+      "median_abs": 0.0,
+      "q1_abs": 0.0,
+      "q3_abs": 0.0,
+      "p90_abs": 0.0038089750000000256,
+      "p99_abs": 1.8101729489200042,
+      "max_abs": 12.905150130000003,
+      "share_exact_zero": 0.762648976838318,
+      "share_gt1pp": {
+        "est": 0.016415561052394872,
+        "lo": 0.011348434063322206,
+        "hi": 0.021537610513646034
+      },
+      "share_gt2pp": {
+        "est": 0.008657521924893186,
+        "lo": 0.005205899006476674,
+        "hi": 0.012144038173174389
+      },
+      "share_gt5pp": {
+        "est": 0.0016865302451090623,
+        "lo": 0.0004452583425673629,
+        "hi": 0.0033488104300256746
+      },
+      "mean_delta": {
+        "est": -0.02198561346042277,
+        "lo": -0.038140674773096586,
+        "hi": -0.007047987149762275
+      },
+      "share_gt1pp_1y": {
+        "est": 0.007765023632680621,
+        "lo": 0.0035966138823105586,
+        "hi": 0.013204651216321209,
+        "n": 8886
+      },
+      "rel_n_median": 0.0,
+      "share_n_changed_gt5pct": 0.05711715763436024,
+      "share_within_1pp": 0.9835844389476052
+    },
+    "o3": {
+      "n_union": 9941,
+      "disappeared": 498,
+      "appeared": 58
+    },
+    "a2_crosstab": {
+      "rev0_nchg0": 8334,
+      "rev0_nchg1": 414,
+      "rev1_nchg0": 52,
+      "rev1_nchg1": 94
+    },
+    "a1_by_pathogen": [
+      {
+        "pathogen": "Acinetobacter spp.",
+        "n": 1111,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.017101710171017102,
+        "mean_delta": -0.02101844686408644
+      },
+      {
+        "pathogen": "Enterococcus faecalis",
+        "n": 933,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0021436227224008574,
+        "mean_delta": -0.0027425201200428915
+      },
+      {
+        "pathogen": "Enterococcus faecium",
+        "n": 893,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.008958566629339306,
+        "mean_delta": -0.0018756030179171415
+      },
+      {
+        "pathogen": "Escherichia coli",
+        "n": 1916,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0010438413361169101,
+        "mean_delta": -0.003650323637265125
+      },
+      {
+        "pathogen": "Klebsiella pneumoniae",
+        "n": 1596,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006892230576441102,
+        "mean_delta": -0.0008570312631579292
+      },
+      {
+        "pathogen": "Pseudomonas aeruginosa",
+        "n": 1828,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.05470459518599562,
+        "mean_delta": -0.0929080371083151
+      },
+      {
+        "pathogen": "Staphylococcus aureus",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.012422360248447204,
+        "mean_delta": 0.028412308906832284
+      },
+      {
+        "pathogen": "Streptococcus pneumoniae",
+        "n": 295,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.00370882531186441
+      }
+    ],
+    "a1_by_year": [
+      {
+        "t": 2014,
+        "n": 813,
+        "median_abs": 5.000000413701855e-09,
+        "share_gt1pp": 0.03075030750307503,
+        "mean_delta": -0.05571332103321041
+      },
+      {
+        "t": 2015,
+        "n": 816,
+        "median_abs": 4.99999974756804e-09,
+        "share_gt1pp": 0.02696078431372549,
+        "mean_delta": -0.03915692810906859
+      },
+      {
+        "t": 2016,
+        "n": 821,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.020706455542021926,
+        "mean_delta": -0.03574697612667478
+      },
+      {
+        "t": 2017,
+        "n": 822,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.024330900243309004,
+        "mean_delta": -0.06383956532846714
+      },
+      {
+        "t": 2018,
+        "n": 800,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.01625,
+        "mean_delta": -0.04898938087500003
+      },
+      {
+        "t": 2019,
+        "n": 808,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.023514851485148515,
+        "mean_delta": -0.004759131559405952
+      },
+      {
+        "t": 2020,
+        "n": 799,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.026282853566958697,
+        "mean_delta": -0.015235204180225302
+      },
+      {
+        "t": 2021,
+        "n": 802,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.00997506234413965,
+        "mean_delta": 0.01842128599750623
+      },
+      {
+        "t": 2022,
+        "n": 810,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0014896690370370172
+      },
+      {
+        "t": 2023,
+        "n": 788,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.005822446484771531
+      },
+      {
+        "t": 2024,
+        "n": 815,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.001226993865030675,
+        "mean_delta": -0.0022422732024539992
+      }
+    ],
+    "a1_by_group": [
+      {
+        "group": "Acinetobacter spp.|Aminoglycosides",
+        "n": 277,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.021660649819494584,
+        "mean_delta": -0.008015294025270818
+      },
+      {
+        "group": "Acinetobacter spp.|Carbapenems",
+        "n": 279,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.010752688172043012,
+        "mean_delta": -0.015681356953405116
+      },
+      {
+        "group": "Acinetobacter spp.|Combined resistance (fluoroquinolones, aminoglycosides and carbapenems)",
+        "n": 277,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.01444043321299639,
+        "mean_delta": -0.02525877769314081
+      },
+      {
+        "group": "Acinetobacter spp.|Fluoroquinolones",
+        "n": 278,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.02158273381294964,
+        "mean_delta": -0.03510603600719421
+      },
+      {
+        "group": "Enterococcus faecalis|Aminopenicillins",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": -0.0017862000218750091
+      },
+      {
+        "group": "Enterococcus faecalis|High-level gentamicin",
+        "n": 293,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006825938566552901,
+        "mean_delta": -0.005802754726962501
+      },
+      {
+        "group": "Enterococcus faecalis|Vancomycin",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": -0.0008968129062500073
+      },
+      {
+        "group": "Enterococcus faecium|Aminopenicillins",
+        "n": 306,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.001525106068627373
+      },
+      {
+        "group": "Enterococcus faecium|High-level gentamicin",
+        "n": 279,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.025089605734767026,
+        "mean_delta": -0.0073020763620071216
+      },
+      {
+        "group": "Enterococcus faecium|Vancomycin",
+        "n": 308,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.003246753246753247,
+        "mean_delta": -0.0003386904123376515
+      },
+      {
+        "group": "Escherichia coli|Aminoglycosides",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0012353670372670796
+      },
+      {
+        "group": "Escherichia coli|Aminopenicillins",
+        "n": 312,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.006686485432692366
+      },
+      {
+        "group": "Escherichia coli|Carbapenems",
+        "n": 316,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.001045224500000001
+      },
+      {
+        "group": "Escherichia coli|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0005475608819875904
+      },
+      {
+        "group": "Escherichia coli|Fluoroquinolones",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006211180124223602,
+        "mean_delta": -0.03879333624223602
+      },
+      {
+        "group": "Escherichia coli|Third-generation cephalosporins",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.007785270167701851
+      },
+      {
+        "group": "Klebsiella pneumoniae|Aminoglycosides",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.00625,
+        "mean_delta": 0.013946836334375021
+      },
+      {
+        "group": "Klebsiella pneumoniae|Carbapenems",
+        "n": 316,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0023930584018987218
+      },
+      {
+        "group": "Klebsiella pneumoniae|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.009375,
+        "mean_delta": 0.004945882265624907
+      },
+      {
+        "group": "Klebsiella pneumoniae|Fluoroquinolones",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.015625,
+        "mean_delta": -0.036243214762500066
+      },
+      {
+        "group": "Klebsiella pneumoniae|Third-generation cephalosporins",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.003125,
+        "mean_delta": 0.010712907565624976
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Aminoglycosides",
+        "n": 294,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": -0.0002710578605442354
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Carbapenems",
+        "n": 312,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0013315809038461778
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Ceftazidime",
+        "n": 311,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006430868167202572,
+        "mean_delta": -0.007882117199356888
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",
+        "n": 290,
+        "median_abs": 0.08571790800000001,
+        "share_gt1pp": 0.16896551724137931,
+        "mean_delta": -0.01110367312758626
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Fluoroquinolones",
+        "n": 312,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.00641025641025641,
+        "mean_delta": -0.026329061125000067
+      },
+      {
+        "group": "Pseudomonas aeruginosa|PiperacillinTazobactam",
+        "n": 309,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.15210355987055016,
+        "mean_delta": -0.5057785868543689
+      },
+      {
+        "group": "Staphylococcus aureus|Meticillin (MRSA)",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.012422360248447204,
+        "mean_delta": 0.028412308906832284
+      },
+      {
+        "group": "Streptococcus pneumoniae|Macrolides",
+        "n": 295,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.00370882531186441
+      }
+    ],
+    "a2_model": [
+      {
+        "term": "Intercept",
+        "log_or": -5.46647028586137,
+        "sd": 0.0860375588135138,
+        "OR": 0.0042261228682012085,
+        "lo": 0.0035703062550707996,
+        "hi": 0.005002404057569858
+      },
+      {
+        "term": "C(pathogen)[T.Enterococcus faecalis]",
+        "log_or": -1.7828170395900933,
+        "sd": 0.6112838287166962,
+        "OR": 0.16816375543534734,
+        "lo": 0.0507454488012454,
+        "hi": 0.5572726088772967
+      },
+      {
+        "term": "C(pathogen)[T.Enterococcus faecium]",
+        "log_or": -0.49724501208542626,
+        "sd": 0.34927978282396677,
+        "OR": 0.6082039482364414,
+        "lo": 0.30671589404794,
+        "hi": 1.2060413230250742
+      },
+      {
+        "term": "C(pathogen)[T.Escherichia coli]",
+        "log_or": -2.0471945840851067,
+        "sd": 0.6026573725539508,
+        "OR": 0.1290965656041191,
+        "lo": 0.03962072122609971,
+        "hi": 0.4206365440869395
+      },
+      {
+        "term": "C(pathogen)[T.Klebsiella pneumoniae]",
+        "log_or": -0.4828894119997605,
+        "sd": 0.29867989560560226,
+        "OR": 0.6169980521815767,
+        "lo": 0.34359143810502296,
+        "hi": 1.1079629879470339
+      },
+      {
+        "term": "C(pathogen)[T.Pseudomonas aeruginosa]",
+        "log_or": 1.5341911866959255,
+        "sd": 0.10624804328637527,
+        "OR": 4.637573081836338,
+        "lo": 3.765742382851361,
+        "hi": 5.711246788233072
+      },
+      {
+        "term": "C(pathogen)[T.Staphylococcus aureus]",
+        "log_or": 0.14104557948532528,
+        "sd": 0.49577975941025254,
+        "OR": 1.1514771305236446,
+        "lo": 0.43575167573354767,
+        "hi": 3.04278711008268
+      },
+      {
+        "term": "C(pathogen)[T.Streptococcus pneumoniae]",
+        "log_or": -2.4587604534524883,
+        "sd": 1.082983966997019,
+        "OR": 0.08554091722731759,
+        "lo": 0.010240457027584929,
+        "hi": 0.7145431595855712
+      },
+      {
+        "term": "log_n",
+        "log_or": -0.26851650463777527,
+        "sd": 0.014593781454715692,
+        "OR": 0.7645128046988071,
+        "lo": 0.7429546174417357,
+        "hi": 0.7866965421939419
+      },
+      {
+        "term": "post2019",
+        "log_or": 0.6498327409571758,
+        "sd": 0.14628885090090513,
+        "OR": 1.9152204642810406,
+        "lo": 1.4377891096030972,
+        "hi": 2.5511873767172006
+      },
+      {
+        "term": "years_since_first",
+        "log_or": 0.2854742815222864,
+        "sd": 0.010485100042082557,
+        "OR": 1.330392859264402,
+        "lo": 1.3033312481458685,
+        "hi": 1.3580163619184702
+      }
+    ],
+    "a3": {
+      "n": 6578,
+      "share_reclassified": {
+        "est": 0.006232897537245363,
+        "lo": 0.0030467373849068975,
+        "hi": 0.009941663159102512
+      },
+      "kappa": 0.9870579404514965,
+      "table": {
+        "decreasing": {
+          "decreasing": 1174,
+          "increasing": 1,
+          "none": 14
+        },
+        "increasing": {
+          "decreasing": 0,
+          "increasing": 886,
+          "none": 6
+        },
+        "none": {
+          "decreasing": 11,
+          "increasing": 9,
+          "none": 4477
+        }
+      }
+    },
+    "runtime_s": 31.208531618118286
+  },
+  "a1a3_S5": {
+    "a1": {
+      "n_cells": 8894,
+      "n_countries": 30,
+      "n_groups": 29,
+      "median_abs": 0.0,
+      "q1_abs": 0.0,
+      "q3_abs": 0.0,
+      "p90_abs": 0.0038089750000000256,
+      "p99_abs": 1.8101729489200042,
+      "max_abs": 12.905150130000003,
+      "share_exact_zero": 0.762648976838318,
+      "share_gt1pp": {
+        "est": 0.016415561052394872,
+        "lo": 0.011348434063322206,
+        "hi": 0.021537610513646034
+      },
+      "share_gt2pp": {
+        "est": 0.008657521924893186,
+        "lo": 0.005205899006476674,
+        "hi": 0.012144038173174389
+      },
+      "share_gt5pp": {
+        "est": 0.0016865302451090623,
+        "lo": 0.0004452583425673629,
+        "hi": 0.0033488104300256746
+      },
+      "mean_delta": {
+        "est": -0.02198561346042277,
+        "lo": -0.038140674773096586,
+        "hi": -0.007047987149762275
+      },
+      "share_gt1pp_1y": {
+        "est": 0.007765023632680621,
+        "lo": 0.0035966138823105586,
+        "hi": 0.013204651216321209,
+        "n": 8886
+      },
+      "rel_n_median": 0.0,
+      "share_n_changed_gt5pct": 0.05711715763436024,
+      "share_within_1pp": 0.9835844389476052
+    },
+    "o3": {
+      "n_union": 9941,
+      "disappeared": 498,
+      "appeared": 58
+    },
+    "a2_crosstab": {
+      "rev0_nchg0": 8334,
+      "rev0_nchg1": 414,
+      "rev1_nchg0": 52,
+      "rev1_nchg1": 94
+    },
+    "a1_by_pathogen": [
+      {
+        "pathogen": "Acinetobacter spp.",
+        "n": 1111,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.017101710171017102,
+        "mean_delta": -0.02101844686408644
+      },
+      {
+        "pathogen": "Enterococcus faecalis",
+        "n": 933,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0021436227224008574,
+        "mean_delta": -0.0027425201200428915
+      },
+      {
+        "pathogen": "Enterococcus faecium",
+        "n": 893,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.008958566629339306,
+        "mean_delta": -0.0018756030179171415
+      },
+      {
+        "pathogen": "Escherichia coli",
+        "n": 1916,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0010438413361169101,
+        "mean_delta": -0.003650323637265125
+      },
+      {
+        "pathogen": "Klebsiella pneumoniae",
+        "n": 1596,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006892230576441102,
+        "mean_delta": -0.0008570312631579292
+      },
+      {
+        "pathogen": "Pseudomonas aeruginosa",
+        "n": 1828,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.05470459518599562,
+        "mean_delta": -0.0929080371083151
+      },
+      {
+        "pathogen": "Staphylococcus aureus",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.012422360248447204,
+        "mean_delta": 0.028412308906832284
+      },
+      {
+        "pathogen": "Streptococcus pneumoniae",
+        "n": 295,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.00370882531186441
+      }
+    ],
+    "a1_by_year": [
+      {
+        "t": 2014,
+        "n": 813,
+        "median_abs": 5.000000413701855e-09,
+        "share_gt1pp": 0.03075030750307503,
+        "mean_delta": -0.05571332103321041
+      },
+      {
+        "t": 2015,
+        "n": 816,
+        "median_abs": 4.99999974756804e-09,
+        "share_gt1pp": 0.02696078431372549,
+        "mean_delta": -0.03915692810906859
+      },
+      {
+        "t": 2016,
+        "n": 821,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.020706455542021926,
+        "mean_delta": -0.03574697612667478
+      },
+      {
+        "t": 2017,
+        "n": 822,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.024330900243309004,
+        "mean_delta": -0.06383956532846714
+      },
+      {
+        "t": 2018,
+        "n": 800,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.01625,
+        "mean_delta": -0.04898938087500003
+      },
+      {
+        "t": 2019,
+        "n": 808,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.023514851485148515,
+        "mean_delta": -0.004759131559405952
+      },
+      {
+        "t": 2020,
+        "n": 799,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.026282853566958697,
+        "mean_delta": -0.015235204180225302
+      },
+      {
+        "t": 2021,
+        "n": 802,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.00997506234413965,
+        "mean_delta": 0.01842128599750623
+      },
+      {
+        "t": 2022,
+        "n": 810,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0014896690370370172
+      },
+      {
+        "t": 2023,
+        "n": 788,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.005822446484771531
+      },
+      {
+        "t": 2024,
+        "n": 815,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.001226993865030675,
+        "mean_delta": -0.0022422732024539992
+      }
+    ],
+    "a1_by_group": [
+      {
+        "group": "Acinetobacter spp.|Aminoglycosides",
+        "n": 277,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.021660649819494584,
+        "mean_delta": -0.008015294025270818
+      },
+      {
+        "group": "Acinetobacter spp.|Carbapenems",
+        "n": 279,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.010752688172043012,
+        "mean_delta": -0.015681356953405116
+      },
+      {
+        "group": "Acinetobacter spp.|Combined resistance (fluoroquinolones, aminoglycosides and carbapenems)",
+        "n": 277,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.01444043321299639,
+        "mean_delta": -0.02525877769314081
+      },
+      {
+        "group": "Acinetobacter spp.|Fluoroquinolones",
+        "n": 278,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.02158273381294964,
+        "mean_delta": -0.03510603600719421
+      },
+      {
+        "group": "Enterococcus faecalis|Aminopenicillins",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": -0.0017862000218750091
+      },
+      {
+        "group": "Enterococcus faecalis|High-level gentamicin",
+        "n": 293,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006825938566552901,
+        "mean_delta": -0.005802754726962501
+      },
+      {
+        "group": "Enterococcus faecalis|Vancomycin",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": -0.0008968129062500073
+      },
+      {
+        "group": "Enterococcus faecium|Aminopenicillins",
+        "n": 306,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.001525106068627373
+      },
+      {
+        "group": "Enterococcus faecium|High-level gentamicin",
+        "n": 279,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.025089605734767026,
+        "mean_delta": -0.0073020763620071216
+      },
+      {
+        "group": "Enterococcus faecium|Vancomycin",
+        "n": 308,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.003246753246753247,
+        "mean_delta": -0.0003386904123376515
+      },
+      {
+        "group": "Escherichia coli|Aminoglycosides",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0012353670372670796
+      },
+      {
+        "group": "Escherichia coli|Aminopenicillins",
+        "n": 312,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.006686485432692366
+      },
+      {
+        "group": "Escherichia coli|Carbapenems",
+        "n": 316,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.001045224500000001
+      },
+      {
+        "group": "Escherichia coli|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0005475608819875904
+      },
+      {
+        "group": "Escherichia coli|Fluoroquinolones",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006211180124223602,
+        "mean_delta": -0.03879333624223602
+      },
+      {
+        "group": "Escherichia coli|Third-generation cephalosporins",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.007785270167701851
+      },
+      {
+        "group": "Klebsiella pneumoniae|Aminoglycosides",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.00625,
+        "mean_delta": 0.013946836334375021
+      },
+      {
+        "group": "Klebsiella pneumoniae|Carbapenems",
+        "n": 316,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0023930584018987218
+      },
+      {
+        "group": "Klebsiella pneumoniae|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.009375,
+        "mean_delta": 0.004945882265624907
+      },
+      {
+        "group": "Klebsiella pneumoniae|Fluoroquinolones",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.015625,
+        "mean_delta": -0.036243214762500066
+      },
+      {
+        "group": "Klebsiella pneumoniae|Third-generation cephalosporins",
+        "n": 320,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.003125,
+        "mean_delta": 0.010712907565624976
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Aminoglycosides",
+        "n": 294,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": -0.0002710578605442354
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Carbapenems",
+        "n": 312,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0013315809038461778
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Ceftazidime",
+        "n": 311,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.006430868167202572,
+        "mean_delta": -0.007882117199356888
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",
+        "n": 290,
+        "median_abs": 0.08571790800000001,
+        "share_gt1pp": 0.16896551724137931,
+        "mean_delta": -0.01110367312758626
+      },
+      {
+        "group": "Pseudomonas aeruginosa|Fluoroquinolones",
+        "n": 312,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.00641025641025641,
+        "mean_delta": -0.026329061125000067
+      },
+      {
+        "group": "Pseudomonas aeruginosa|PiperacillinTazobactam",
+        "n": 309,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.15210355987055016,
+        "mean_delta": -0.5057785868543689
+      },
+      {
+        "group": "Staphylococcus aureus|Meticillin (MRSA)",
+        "n": 322,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.012422360248447204,
+        "mean_delta": 0.028412308906832284
+      },
+      {
+        "group": "Streptococcus pneumoniae|Macrolides",
+        "n": 295,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.00370882531186441
+      }
+    ],
+    "a2_model": [
+      {
+        "term": "Intercept",
+        "log_or": -5.466469909048861,
+        "sd": 0.08603755620920249,
+        "OR": 0.004226124460657471,
+        "lo": 0.003570307618631569,
+        "hi": 0.005002405917004106
+      },
+      {
+        "term": "C(pathogen)[T.Enterococcus faecalis]",
+        "log_or": -1.782817101648629,
+        "sd": 0.611283881183734,
+        "OR": 0.16816374499935124,
+        "lo": 0.05074544043362963,
+        "hi": 0.5572726316011235
+      },
+      {
+        "term": "C(pathogen)[T.Enterococcus faecium]",
+        "log_or": -0.4972451108135022,
+        "sd": 0.3492797304162043,
+        "OR": 0.6082038881896388,
+        "lo": 0.3067158952720856,
+        "hi": 1.206041080071342
+      },
+      {
+        "term": "C(pathogen)[T.Escherichia coli]",
+        "log_or": -2.0471945110710257,
+        "sd": 0.6026573726427015,
+        "OR": 0.12909657502998656,
+        "lo": 0.03962072411207828,
+        "hi": 0.4206365748725016
+      },
+      {
+        "term": "C(pathogen)[T.Klebsiella pneumoniae]",
+        "log_or": -0.4828894552570493,
+        "sd": 0.29867988312303145,
+        "OR": 0.6169980254919143,
+        "lo": 0.3435914316484417,
+        "hi": 1.1079629129123174
+      },
+      {
+        "term": "C(pathogen)[T.Pseudomonas aeruginosa]",
+        "log_or": 1.5341912586675028,
+        "sd": 0.10624801932624013,
+        "OR": 4.6375734156098,
+        "lo": 3.765742830724092,
+        "hi": 5.711246931069714
+      },
+      {
+        "term": "C(pathogen)[T.Staphylococcus aureus]",
+        "log_or": 0.14104580824391133,
+        "sd": 0.4957797612547037,
+        "OR": 1.151477393933955,
+        "lo": 0.4357517738401995,
+        "hi": 3.042787817146492
+      },
+      {
+        "term": "C(pathogen)[T.Streptococcus pneumoniae]",
+        "log_or": -2.45876051479269,
+        "sd": 1.0829840316646016,
+        "OR": 0.08554091198022062,
+        "lo": 0.010240455101471221,
+        "hi": 0.7145432063225976
+      },
+      {
+        "term": "log_n",
+        "log_or": -0.26851653602738035,
+        "sd": 0.014593781886505857,
+        "OR": 0.7645127807010524,
+        "lo": 0.7429545934919151,
+        "hi": 0.7866965181656366
+      },
+      {
+        "term": "post2019",
+        "log_or": 0.6498326487474925,
+        "sd": 0.14628886226934926,
+        "OR": 1.9152202876791764,
+        "lo": 1.4377889449879948,
+        "hi": 2.551187198318968
+      },
+      {
+        "term": "years_since_first",
+        "log_or": 0.2854742562118864,
+        "sd": 0.010485101705144082,
+        "OR": 1.330392825591627,
+        "lo": 1.3033312109096946,
+        "hi": 1.358016331973124
+      }
+    ],
+    "a3": {
+      "n": 6545,
+      "share_reclassified": {
+        "est": 0.006111535523300229,
+        "lo": 0.003356677530038064,
+        "hi": 0.009434812937033188
+      },
+      "kappa": 0.9885696661818598,
+      "table": {
+        "decreasing": {
+          "decreasing": 1383,
+          "increasing": 0,
+          "none": 18
+        },
+        "increasing": {
+          "decreasing": 0,
+          "increasing": 1030,
+          "none": 5
+        },
+        "none": {
+          "decreasing": 9,
+          "increasing": 8,
+          "none": 4092
+        }
+      }
+    },
+    "runtime_s": 33.312814235687256
+  },
+  "a4": [
+    {
+      "split": "external",
+      "regime": "R1",
+      "model": "M1_persistence",
+      "n": 1669,
+      "mae": 2.9091929276388027,
+      "mae_lo": 2.2980344767679735,
+      "mae_hi": 3.5705569085113416,
+      "mae_seed_sd": 0.0,
+      "rmse": 5.269968659411473,
+      "wis": 1.6610679969104676,
+      "cov80": 0.8142600359496704,
+      "cov95": 0.957459556620731
+    },
+    {
+      "split": "external",
+      "regime": "R1",
+      "model": "M2_mean3",
+      "n": 1669,
+      "mae": 3.5052568271312152,
+      "mae_lo": 2.7444006246129926,
+      "mae_hi": 4.314661256869427,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.706117683640695,
+      "wis": 2.0804072053332363,
+      "cov80": 0.7860994607549431,
+      "cov95": 0.9292989814260036
+    },
+    {
+      "split": "external",
+      "regime": "R1",
+      "model": "M3_lintrend",
+      "n": 1669,
+      "mae": 3.549059251809216,
+      "mae_lo": 2.7880473316415064,
+      "mae_hi": 4.3548489756707705,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.7152236936743135,
+      "wis": 2.063198922441857,
+      "cov80": 0.811264230077891,
+      "cov95": 0.9496704613541043
+    },
+    {
+      "split": "external",
+      "regime": "R1",
+      "model": "M4_ets_damped",
+      "n": 1669,
+      "mae": 3.5065304911410213,
+      "mae_lo": 2.7182584333601696,
+      "mae_hi": 4.34106715781463,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.746839277515393,
+      "wis": 2.0809844928459738,
+      "cov80": 0.7974835230677052,
+      "cov95": 0.9346914319952067
+    },
+    {
+      "split": "external",
+      "regime": "R1",
+      "model": "M5_arima",
+      "n": 1669,
+      "mae": 3.2545274178343297,
+      "mae_lo": 2.5195802013170896,
+      "mae_hi": 4.007774036167981,
+      "mae_seed_sd": 0.0,
+      "rmse": 5.8967100367830065,
+      "wis": 1.868540778407708,
+      "cov80": 0.8028759736369083,
+      "cov95": 0.9526662672258838
+    },
+    {
+      "split": "external",
+      "regime": "R1",
+      "model": "M6_eb_shrink",
+      "n": 1669,
+      "mae": 3.2584608255386613,
+      "mae_lo": 2.552081395953998,
+      "mae_hi": 4.005631043828669,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.03644047353173,
+      "wis": 1.897217110703988,
+      "cov80": 0.7884961054523667,
+      "cov95": 0.9418813660874775
+    },
+    {
+      "split": "external",
+      "regime": "R1",
+      "model": "M7_gbm",
+      "n": 1669,
+      "mae": 2.9101723777288115,
+      "mae_lo": 2.256194616839801,
+      "mae_hi": 3.614944030148425,
+      "mae_seed_sd": 0.003885298060823523,
+      "rmse": 5.52054842047023,
+      "wis": 1.6891952713699778,
+      "cov80": 0.7962852007189934,
+      "cov95": 0.951467944877172
+    },
+    {
+      "split": "external",
+      "regime": "R2",
+      "model": "M1_persistence",
+      "n": 1669,
+      "mae": 2.9080834333525285,
+      "mae_lo": 2.2995587041806806,
+      "mae_hi": 3.5666569628712685,
+      "mae_seed_sd": 0.0,
+      "rmse": 5.267730889421889,
+      "wis": 1.6594880679173312,
+      "cov80": 0.8118633912522468,
+      "cov95": 0.957459556620731
+    },
+    {
+      "split": "external",
+      "regime": "R2",
+      "model": "M2_mean3",
+      "n": 1669,
+      "mae": 3.5040351581475475,
+      "mae_lo": 2.744358685980861,
+      "mae_hi": 4.309360969373853,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.70534127136729,
+      "wis": 2.0742450263038767,
+      "cov80": 0.7831036548831636,
+      "cov95": 0.9310964649490713
+    },
+    {
+      "split": "external",
+      "regime": "R2",
+      "model": "M3_lintrend",
+      "n": 1669,
+      "mae": 3.5462555511529414,
+      "mae_lo": 2.787115870939114,
+      "mae_hi": 4.347558270649121,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.71412709544799,
+      "wis": 2.0598741274069723,
+      "cov80": 0.811264230077891,
+      "cov95": 0.9538645895745955
+    },
+    {
+      "split": "external",
+      "regime": "R2",
+      "model": "M4_ets_damped",
+      "n": 1669,
+      "mae": 3.504020723050129,
+      "mae_lo": 2.718626224544713,
+      "mae_hi": 4.332874576766773,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.742759491710827,
+      "wis": 2.0737261067988824,
+      "cov80": 0.7962852007189934,
+      "cov95": 0.9364889155182744
+    },
+    {
+      "split": "external",
+      "regime": "R2",
+      "model": "M5_arima",
+      "n": 1669,
+      "mae": 3.2517170532113626,
+      "mae_lo": 2.519283333015884,
+      "mae_hi": 4.001860096519082,
+      "mae_seed_sd": 0.0,
+      "rmse": 5.89278440474997,
+      "wis": 1.8653556520016823,
+      "cov80": 0.8022768124625524,
+      "cov95": 0.951467944877172
+    },
+    {
+      "split": "external",
+      "regime": "R2",
+      "model": "M6_eb_shrink",
+      "n": 1669,
+      "mae": 3.2566232085959514,
+      "mae_lo": 2.549497592989753,
+      "mae_hi": 4.003782060646679,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.034246872904421,
+      "wis": 1.894412386077567,
+      "cov80": 0.7855002995805872,
+      "cov95": 0.9430796884361894
+    },
+    {
+      "split": "external",
+      "regime": "R2",
+      "model": "M7_gbm",
+      "n": 1669,
+      "mae": 2.90367280659722,
+      "mae_lo": 2.2528103934433283,
+      "mae_hi": 3.608731021551319,
+      "mae_seed_sd": 0.004958969880191061,
+      "rmse": 5.536974408435064,
+      "wis": 1.6842177895164996,
+      "cov80": 0.7968843618933493,
+      "cov95": 0.9526662672258838
+    },
+    {
+      "split": "external",
+      "regime": "R3",
+      "model": "M1_persistence",
+      "n": 1669,
+      "mae": 2.9099203743928883,
+      "mae_lo": 2.2987348060719954,
+      "mae_hi": 3.5705415315074314,
+      "mae_seed_sd": 0.0,
+      "rmse": 5.2703416237513405,
+      "wis": 1.6606028763120615,
+      "cov80": 0.8118633912522468,
+      "cov95": 0.956860395446375
+    },
+    {
+      "split": "external",
+      "regime": "R3",
+      "model": "M2_mean3",
+      "n": 1669,
+      "mae": 3.5044443855436063,
+      "mae_lo": 2.7449768740727403,
+      "mae_hi": 4.3106419044714945,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.705919067370874,
+      "wis": 2.079409965122627,
+      "cov80": 0.7860994607549431,
+      "cov95": 0.9286998202516477
+    },
+    {
+      "split": "external",
+      "regime": "R3",
+      "model": "M3_lintrend",
+      "n": 1669,
+      "mae": 3.5490609707405674,
+      "mae_lo": 2.790909392692893,
+      "mae_hi": 4.351710089834305,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.7167907382855105,
+      "wis": 2.062627216918825,
+      "cov80": 0.811264230077891,
+      "cov95": 0.9502696225284601
+    },
+    {
+      "split": "external",
+      "regime": "R3",
+      "model": "M4_ets_damped",
+      "n": 1669,
+      "mae": 3.5079599980430083,
+      "mae_lo": 2.7204342428584076,
+      "mae_hi": 4.341084205967714,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.748027373328231,
+      "wis": 2.079468695239854,
+      "cov80": 0.7968843618933493,
+      "cov95": 0.9340922708208508
+    },
+    {
+      "split": "external",
+      "regime": "R3",
+      "model": "M5_arima",
+      "n": 1669,
+      "mae": 3.2538200585224937,
+      "mae_lo": 2.5215612422164444,
+      "mae_hi": 4.003640494197943,
+      "mae_seed_sd": 0.0,
+      "rmse": 5.896516669326838,
+      "wis": 1.8670683979473712,
+      "cov80": 0.8028759736369083,
+      "cov95": 0.951467944877172
+    },
+    {
+      "split": "external",
+      "regime": "R3",
+      "model": "M6_eb_shrink",
+      "n": 1669,
+      "mae": 3.2581255483135205,
+      "mae_lo": 2.5517498971623276,
+      "mae_hi": 4.005622542559726,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.03703155784414,
+      "wis": 1.8962700317314711,
+      "cov80": 0.7878969442780108,
+      "cov95": 0.9430796884361894
+    },
+    {
+      "split": "external",
+      "regime": "R3",
+      "model": "M7_gbm",
+      "n": 1669,
+      "mae": 2.910288428929266,
+      "mae_lo": 2.2564398443510183,
+      "mae_hi": 3.613387153999121,
+      "mae_seed_sd": 0.003929428908777829,
+      "rmse": 5.520457893378991,
+      "wis": 1.688302624532771,
+      "cov80": 0.793289394847214,
+      "cov95": 0.951467944877172
+    },
+    {
+      "split": "test",
+      "regime": "R1",
+      "model": "M1_persistence",
+      "n": 2482,
+      "mae": 3.0408455077537853,
+      "mae_lo": 2.4166228685607614,
+      "mae_hi": 3.677170374875671,
+      "mae_seed_sd": 0.0,
+      "rmse": 5.632322841650241,
+      "wis": 1.7800695322493791,
+      "cov80": 0.8174858984689767,
+      "cov95": 0.9456083803384367
+    },
+    {
+      "split": "test",
+      "regime": "R1",
+      "model": "M2_mean3",
+      "n": 2482,
+      "mae": 3.2037795077954625,
+      "mae_lo": 2.611918999869658,
+      "mae_hi": 3.761640618376413,
+      "mae_seed_sd": 0.0,
+      "rmse": 5.760746816835953,
+      "wis": 1.8337993807460098,
+      "cov80": 0.8086220789685737,
+      "cov95": 0.9443996776792909
+    },
+    {
+      "split": "test",
+      "regime": "R1",
+      "model": "M3_lintrend",
+      "n": 2482,
+      "mae": 3.5056157715429768,
+      "mae_lo": 2.881539524596705,
+      "mae_hi": 4.139855227721237,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.5076617247655255,
+      "wis": 2.0569597604853302,
+      "cov80": 0.8009669621273167,
+      "cov95": 0.9472199838839646
+    },
+    {
+      "split": "test",
+      "regime": "R1",
+      "model": "M4_ets_damped",
+      "n": 2482,
+      "mae": 3.3538595464436205,
+      "mae_lo": 2.7363818716028914,
+      "mae_hi": 3.971114059329825,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.158849086918511,
+      "wis": 1.9572289258634736,
+      "cov80": 0.8041901692183723,
+      "cov95": 0.9387590652699436
+    },
+    {
+      "split": "test",
+      "regime": "R1",
+      "model": "M5_arima",
+      "n": 2482,
+      "mae": 3.523806381125604,
+      "mae_lo": 2.858412945232914,
+      "mae_hi": 4.202930901676674,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.493053088148524,
+      "wis": 2.060051629513488,
+      "cov80": 0.7969379532634971,
+      "cov95": 0.9359387590652699
+    },
+    {
+      "split": "test",
+      "regime": "R1",
+      "model": "M6_eb_shrink",
+      "n": 2482,
+      "mae": 3.1873456781151264,
+      "mae_lo": 2.6020827944655966,
+      "mae_hi": 3.7562502103680178,
+      "mae_seed_sd": 0.0,
+      "rmse": 5.791691959316172,
+      "wis": 1.8393110078021977,
+      "cov80": 0.7945205479452054,
+      "cov95": 0.9367445608380338
+    },
+    {
+      "split": "test",
+      "regime": "R1",
+      "model": "M7_gbm",
+      "n": 2482,
+      "mae": 3.0096521215323726,
+      "mae_lo": 2.408346166941111,
+      "mae_hi": 3.6035856346612216,
+      "mae_seed_sd": 0.0064437110088103565,
+      "rmse": 5.67129417010781,
+      "wis": 1.771684784268577,
+      "cov80": 0.8106365834004835,
+      "cov95": 0.9456083803384367
+    },
+    {
+      "split": "test",
+      "regime": "R2",
+      "model": "M1_persistence",
+      "n": 2478,
+      "mae": 3.0313593414129825,
+      "mae_lo": 2.4110294174247398,
+      "mae_hi": 3.6627761252522792,
+      "mae_seed_sd": 0.0,
+      "rmse": 5.6114389762085715,
+      "wis": 1.7722970989621103,
+      "cov80": 0.8155770782889427,
+      "cov95": 0.9467312348668281
+    },
+    {
+      "split": "test",
+      "regime": "R2",
+      "model": "M2_mean3",
+      "n": 2478,
+      "mae": 3.1895700434989283,
+      "mae_lo": 2.6067118908021265,
+      "mae_hi": 3.7420281636393162,
+      "mae_seed_sd": 0.0,
+      "rmse": 5.730968278481039,
+      "wis": 1.8262095474188278,
+      "cov80": 0.8103309120258273,
+      "cov95": 0.9463276836158192
+    },
+    {
+      "split": "test",
+      "regime": "R2",
+      "model": "M3_lintrend",
+      "n": 2478,
+      "mae": 3.483086317981268,
+      "mae_lo": 2.8743952833786026,
+      "mae_hi": 4.109298521262962,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.466427105703888,
+      "wis": 2.045180067308463,
+      "cov80": 0.7986279257465698,
+      "cov95": 0.950363196125908
+    },
+    {
+      "split": "test",
+      "regime": "R2",
+      "model": "M4_ets_damped",
+      "n": 2478,
+      "mae": 3.3300791527233726,
+      "mae_lo": 2.7309906970014692,
+      "mae_hi": 3.924086070146413,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.1017562638898974,
+      "wis": 1.9374522605250715,
+      "cov80": 0.804681194511703,
+      "cov95": 0.9418886198547215
+    },
+    {
+      "split": "test",
+      "regime": "R2",
+      "model": "M5_arima",
+      "n": 2478,
+      "mae": 3.5036298379037643,
+      "mae_lo": 2.853698294574291,
+      "mae_hi": 4.165381489127237,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.4572204492234295,
+      "wis": 2.0470813953639104,
+      "cov80": 0.7978208232445521,
+      "cov95": 0.9346246973365617
+    },
+    {
+      "split": "test",
+      "regime": "R2",
+      "model": "M6_eb_shrink",
+      "n": 2478,
+      "mae": 3.186023316858216,
+      "mae_lo": 2.608251236136911,
+      "mae_hi": 3.7586186443436995,
+      "mae_seed_sd": 0.0,
+      "rmse": 5.77295750325924,
+      "wis": 1.8348739787434596,
+      "cov80": 0.7925746569814366,
+      "cov95": 0.9378531073446328
+    },
+    {
+      "split": "test",
+      "regime": "R2",
+      "model": "M7_gbm",
+      "n": 2478,
+      "mae": 2.9943122924196808,
+      "mae_lo": 2.4105439111825797,
+      "mae_hi": 3.5796333610110014,
+      "mae_seed_sd": 0.005468627191339194,
+      "rmse": 5.649508509448034,
+      "wis": 1.762756300898168,
+      "cov80": 0.8062953995157385,
+      "cov95": 0.9475383373688459
+    },
+    {
+      "split": "test",
+      "regime": "R3",
+      "model": "M1_persistence",
+      "n": 2482,
+      "mae": 3.0403958618176126,
+      "mae_lo": 2.4147608801464027,
+      "mae_hi": 3.676990829920931,
+      "mae_seed_sd": 0.0,
+      "rmse": 5.633340973277803,
+      "wis": 1.780115693006635,
+      "cov80": 0.8174858984689767,
+      "cov95": 0.9460112812248187
+    },
+    {
+      "split": "test",
+      "regime": "R3",
+      "model": "M2_mean3",
+      "n": 2482,
+      "mae": 3.2036334634008816,
+      "mae_lo": 2.611439806638682,
+      "mae_hi": 3.7620341446983625,
+      "mae_seed_sd": 0.0,
+      "rmse": 5.761272816170457,
+      "wis": 1.8345314492195508,
+      "cov80": 0.8098307816277196,
+      "cov95": 0.9443996776792909
+    },
+    {
+      "split": "test",
+      "regime": "R3",
+      "model": "M3_lintrend",
+      "n": 2482,
+      "mae": 3.508812455983347,
+      "mae_lo": 2.884834972092083,
+      "mae_hi": 4.143126355948451,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.509790145875513,
+      "wis": 2.059197516348809,
+      "cov80": 0.7989524576954069,
+      "cov95": 0.9472199838839646
+    },
+    {
+      "split": "test",
+      "regime": "R3",
+      "model": "M4_ets_damped",
+      "n": 2482,
+      "mae": 3.3546973419117165,
+      "mae_lo": 2.737004831984343,
+      "mae_hi": 3.970484962191911,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.160016777657475,
+      "wis": 1.958733223508639,
+      "cov80": 0.8017727639000806,
+      "cov95": 0.9391619661563255
+    },
+    {
+      "split": "test",
+      "regime": "R3",
+      "model": "M5_arima",
+      "n": 2482,
+      "mae": 3.5255186698197405,
+      "mae_lo": 2.859371692828,
+      "mae_hi": 4.205200356715999,
+      "mae_seed_sd": 0.0,
+      "rmse": 6.494078270271405,
+      "wis": 2.0624975278539797,
+      "cov80": 0.7965350523771152,
+      "cov95": 0.9335213537469782
+    },
+    {
+      "split": "test",
+      "regime": "R3",
+      "model": "M6_eb_shrink",
+      "n": 2482,
+      "mae": 3.1898646361085143,
+      "mae_lo": 2.6038496972237826,
+      "mae_hi": 3.7589670332406526,
+      "mae_seed_sd": 0.0,
+      "rmse": 5.793806454277913,
+      "wis": 1.8415908336482334,
+      "cov80": 0.7949234488315874,
+      "cov95": 0.9367445608380338
+    },
+    {
+      "split": "test",
+      "regime": "R3",
+      "model": "M7_gbm",
+      "n": 2482,
+      "mae": 3.010170686515594,
+      "mae_lo": 2.408689308431702,
+      "mae_hi": 3.6038168384184552,
+      "mae_seed_sd": 0.0065097681744143735,
+      "rmse": 5.672852068525168,
+      "wis": 1.7720882014326744,
+      "cov80": 0.8086220789685737,
+      "cov95": 0.9456083803384367
+    }
+  ],
+  "a4_selected": {
+    "R1|M1_persistence": {
+      "cfg": {},
+      "dev_mae": 3.106525566731519
+    },
+    "R1|M2_mean3": {
+      "cfg": {},
+      "dev_mae": 3.1087883804744214
+    },
+    "R1|M3_lintrend": {
+      "cfg": {
+        "k": 6
+      },
+      "dev_mae": 3.481379613202576
+    },
+    "R1|M4_ets_damped": {
+      "cfg": {
+        "k": 6,
+        "phi": 0.8
+      },
+      "dev_mae": 3.2968750414375765
+    },
+    "R1|M5_arima": {
+      "cfg": {
+        "k": 8
+      },
+      "dev_mae": 3.3277096835258586
+    },
+    "R1|M6_eb_shrink": {
+      "cfg": {
+        "k": 5
+      },
+      "dev_mae": 3.0421489937826833
+    },
+    "R1|M7_gbm": {
+      "cfg": {
+        "n_estimators": 300,
+        "lr": 0.03,
+        "num_leaves": 7
+      },
+      "dev_mae": 2.942474307108177
+    },
+    "R3|M1_persistence": {
+      "cfg": {},
+      "dev_mae": 3.1079972327996357
+    },
+    "R3|M2_mean3": {
+      "cfg": {},
+      "dev_mae": 3.1132876646330447
+    },
+    "R3|M3_lintrend": {
+      "cfg": {
+        "k": 6
+      },
+      "dev_mae": 3.4679687800069248
+    },
+    "R3|M4_ets_damped": {
+      "cfg": {
+        "k": 6,
+        "phi": 0.8
+      },
+      "dev_mae": 3.288536403697299
+    },
+    "R3|M5_arima": {
+      "cfg": {
+        "k": 8
+      },
+      "dev_mae": 3.311887654168459
+    },
+    "R3|M6_eb_shrink": {
+      "cfg": {
+        "k": 5
+      },
+      "dev_mae": 3.0393279365861097
+    },
+    "R3|M7_gbm": {
+      "cfg": {
+        "n_estimators": 300,
+        "lr": 0.03,
+        "num_leaves": 7
+      },
+      "dev_mae": 2.936900535950193
+    },
+    "R2|M1_persistence": {
+      "cfg": {},
+      "dev_mae": 3.0981384057894887
+    },
+    "R2|M2_mean3": {
+      "cfg": {},
+      "dev_mae": 3.1257158343163587
+    },
+    "R2|M3_lintrend": {
+      "cfg": {
+        "k": 6
+      },
+      "dev_mae": 3.49510877522551
+    },
+    "R2|M4_ets_damped": {
+      "cfg": {
+        "k": 6,
+        "phi": 0.8
+      },
+      "dev_mae": 3.3006096984375075
+    },
+    "R2|M5_arima": {
+      "cfg": {
+        "k": 8
+      },
+      "dev_mae": 3.297129487105395
+    },
+    "R2|M6_eb_shrink": {
+      "cfg": {
+        "k": 5
+      },
+      "dev_mae": 3.047831450992722
+    },
+    "R2|M7_gbm": {
+      "cfg": {
+        "n_estimators": 300,
+        "lr": 0.03,
+        "num_leaves": 15
+      },
+      "dev_mae": 2.922539490729993
+    }
+  }
+}

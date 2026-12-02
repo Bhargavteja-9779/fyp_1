@@ -1,0 +1,5 @@
+exp: a4_release
+mode: full
+model: M1_persistence
+regime: R3
+split: external

@@ -43,9 +43,8 @@ def main(mode="full", b=2000):
             r2 = A[(A.split == sp) & (A.regime == "R2") & (A.model == md)].set_index(["country", "group", "target"])
             j = r1[["ae"]].join(r2[["ae"]], lsuffix="_r1", rsuffix="_r2", how="inner").reset_index()
             j["diff"] = j.ae_r2 - j.ae_r1
-            e, lo, hi = cluster_boot(j, lambda x: float(x["diff"].mean()), b=b)
-            rng = np.random.default_rng(20261201); keys = j.country.unique(); g = {k: v for k, v in j.groupby("country")}
-            boots = np.array([pd.concat([g[k] for k in rng.choice(keys, len(keys))])["diff"].mean() for _ in range(b)])
+            e, lo, hi, boots = cluster_boot(j, lambda x: float(x["diff"].mean()), b=b, return_samples=True)
+            # two-sided bootstrap p from the same resamples as the CI (centred-percentile method)
             p = float(min(1, 2 * min((boots <= 0).mean(), (boots >= 0).mean())))
             rows.append(dict(split=sp, model=md, n_paired=len(j), diff=e, lo=lo, hi=hi, p_boot=p))
         adj = holm([r["p_boot"] for r in rows])

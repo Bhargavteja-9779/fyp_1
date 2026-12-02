@@ -1,0 +1,6 @@
+exp: a4_release
+k: 6
+mode: full
+model: M3_lintrend
+regime: R2
+split: external

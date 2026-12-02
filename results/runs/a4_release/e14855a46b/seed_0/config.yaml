@@ -1,0 +1,7 @@
+exp: a4_release
+k: 6
+mode: full
+model: M4_ets_damped
+phi: 0.8
+regime: R2
+split: external
