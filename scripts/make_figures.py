@@ -103,7 +103,10 @@ def fig_noise_paired():
         d = c[c.split == sp].set_index("model").reindex(list(names))
         y = np.arange(len(names)) + off
         ax[1].errorbar(d["diff"], y, xerr=[d["diff"] - d["lo"], d["hi"] - d["diff"]], fmt="o", ms=4, color=col, elinewidth=1.2, label=lab)
-    ax[1].axvline(0, color=INK2, lw=0.8); ax[1].set_yticks(range(len(names)), list(names.values())); ax[1].invert_yaxis()
+    ax[1].axvline(0, color=INK2, lw=0.8)
+    for xm in (-0.1, 0.1):
+        ax[1].axvline(xm, color=INK2, lw=0.8, ls="--")
+    ax[1].text(0.1, -0.6, "±0.1 pp\nmargin", fontsize=6, color=INK2, ha="center", va="bottom"); ax[1].set_yticks(range(len(names)), list(names.values())); ax[1].invert_yaxis()
     ax[1].set_xlabel("Paired MAE difference, R2 − R1 (pp)"); ax[1].set_title("B", loc="left", fontweight="bold")
     ax[1].legend(frameon=False, fontsize=6.5, loc="upper center", bbox_to_anchor=(0.45, -0.22), ncol=2)
     fig.tight_layout(); save(fig, "fig5_noise_and_paired")

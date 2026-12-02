@@ -47,5 +47,6 @@
  "hyndman2008": "Hyndman RJ, Khandakar Y. Automatic Time Series Forecasting: The forecast Package for R. J. Stat. Soft. 2008;27(3). doi:10.18637/jss.v027.i03",
  "ecdcatlas": "European Centre for Disease Prevention and Control. Surveillance Atlas of Infectious Diseases. Stockholm: ECDC; 2026. Available from: https://atlas.ecdc.europa.eu/public/index.aspx [accessed 02 December 2026]",
  "jeffrey2020": "Jeffrey B, Aanensen DM, Croucher NJ, Bhatt S. Predicting the future distribution of antibiotic resistance using time series forecasting and geospatial modelling. Wellcome Open Res. 2020;5:194. doi:10.12688/wellcomeopenres.16153.1",
- "kalanxhi2021": "Kalanxhi E, Osena G, Kapoor G, Klein E. Confidence interval methods for antimicrobial resistance surveillance data. Antimicrob Resist Infect Control. 2021;10(1):91. doi:10.1186/s13756-021-00960-5"
+ "kalanxhi2021": "Kalanxhi E, Osena G, Kapoor G, Klein E. Confidence interval methods for antimicrobial resistance surveillance data. Antimicrob Resist Infect Control. 2021;10(1):91. doi:10.1186/s13756-021-00960-5",
+ "sarhan2025": "Sarhan M, Koya SF, Tayler E, Amer H, Allegranzi B, Hutin Y. Implementation of GLASS-AMR: An assessment in WHO’s Eastern Mediterranean Region. Mass Gathering Medicine. 2025;4:100046. doi:10.1016/j.mgmed.2025.100046"
 }

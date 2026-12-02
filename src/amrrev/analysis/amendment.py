@@ -72,7 +72,8 @@ def u4_noise(w: pd.DataFrame, years=(2015, 2024), b=2000) -> dict:
     # minimum detectable change (80% power, two-sided 0.05) in the latest data year, assuming equal n in two years
     last = a[a["t"] == a["t"].max()].copy()
     pp = (last["n_r"] / last["n_tested"]).clip(0.005, 0.995)
-    last["mdc_pp"] = 100 * (norm.ppf(0.975) + norm.ppf(0.8)) * np.sqrt(2 * pp * (1 - pp) / last["n_tested"])
+    from ..statistics.power import mdc as _mdc
+    last["mdc_pp"] = [100 * _mdc(float(x), float(y)) for x, y in zip(pp, last["n_tested"])]
     last["n_quartile"] = pd.qcut(last["n_tested"], 4, labels=["Q1 (smallest)", "Q2", "Q3", "Q4 (largest)"])
     return dict(n_pairs=int(len(j)), mean_obs_abs_change=float(j["obs_abs"].mean()),
                 mean_expected_abs_change_noise=float(j["exp_abs_noise"].mean()),

@@ -112,8 +112,9 @@ ex = json.load(open(ROOT / "results/extra_r0.json"))
 phi = ex["dispersion_median"]
 last = lwc[lwc.t == lwc.t.max()].copy()
 pp_ = (last.n_r / last.n_tested).clip(0.005, 0.995)
-mdc = 100 * (norm.ppf(.975) + norm.ppf(.8)) * np.sqrt(2 * pp_ * (1 - pp_) / last.n_tested)
-out["mdc_overdispersed_median"] = float(np.median(mdc * np.sqrt(phi)))
+from amrrev.statistics.power import mdc as _mdc
+mdc = pd.Series([100 * _mdc(float(x), float(y)) for x, y in zip(pp_, last.n_tested)], index=last.index)
+out["mdc_overdispersed_median"] = float(np.nanmedian([100 * _mdc(float(x), float(y), phi=phi) for x, y in zip(pp_, last.n_tested)]))
 out["mdc_by_prevalence"] = {k: float(np.median(mdc[m])) for k, m in [("p<2%", pp_ < .02), ("2-10%", (pp_ >= .02) & (pp_ < .10)), ("10-25%", (pp_ >= .10) & (pp_ < .25)), (">=25%", pp_ >= .25)]}
 out["share_cells_p_lt_2pct"] = float((pp_ < .02).mean())
 # 10 within-series step for P. aeruginosa groups at 2019->2020 vs other transitions (latest release)

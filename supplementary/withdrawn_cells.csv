@@ -1,0 +1,499 @@
+country,group,data_year,n_tested_first,pct_r_first
+AT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,351.0,2.849002849
+AT,Streptococcus pneumoniae|Penicillins,2014,361.0,1.939058172
+BE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,1069.0,0.748362956
+BE,Streptococcus pneumoniae|Penicillins,2014,1110.0,0.36036036
+BG,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,30.0,10.0
+BG,Streptococcus pneumoniae|Penicillins,2014,32.0,25.0
+CY,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,11.0,0.0
+CY,Streptococcus pneumoniae|Macrolides,2014,11.0,0.0
+CY,Streptococcus pneumoniae|Penicillins,2014,12.0,0.0
+CZ,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,274.0,3.284671533
+CZ,Streptococcus pneumoniae|Penicillins,2014,274.0,3.284671533
+DE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,491.0,1.425661914
+DE,Streptococcus pneumoniae|Penicillins,2014,499.0,1.002004008
+DK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,709.0,3.94922426
+DK,Streptococcus pneumoniae|Penicillins,2014,709.0,0.141043724
+EE,Enterococcus faecalis|High-level gentamicin,2014,19.0,36.842105263
+EE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,54.0,1.851851852
+EE,Streptococcus pneumoniae|Penicillins,2014,72.0,2.777777778
+ES,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,526.0,12.16730038
+ES,Streptococcus pneumoniae|Penicillins,2014,551.0,20.145190563
+FI,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,570.0,6.49122807
+FI,Streptococcus pneumoniae|Penicillins,2014,593.0,0.0
+FR,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,656.0,15.853658537
+FR,Streptococcus pneumoniae|Penicillins,2014,656.0,0.304878049
+HR,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,116.0,10.344827586
+HR,Streptococcus pneumoniae|Penicillins,2014,129.0,0.775193798
+HU,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,123.0,7.317073171
+HU,Streptococcus pneumoniae|Penicillins,2014,128.0,1.5625
+IE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,317.0,11.356466877
+IE,Streptococcus pneumoniae|Penicillins,2014,328.0,5.182926829
+IS,Enterococcus faecalis|Aminopenicillins,2014,12.0,0.0
+IS,Enterococcus faecalis|High-level gentamicin,2014,12.0,8.333333333
+IS,Enterococcus faecalis|Vancomycin,2014,12.0,0.0
+IS,Enterococcus faecium|Aminopenicillins,2014,11.0,90.909090909
+IS,Enterococcus faecium|High-level gentamicin,2014,11.0,54.545454545
+IS,Enterococcus faecium|Vancomycin,2014,11.0,0.0
+IS,Escherichia coli|Carbapenems,2014,10.0,0.0
+IS,Pseudomonas aeruginosa|Aminoglycosides,2014,11.0,0.0
+IS,Pseudomonas aeruginosa|Carbapenems,2014,11.0,9.090909091
+IS,Pseudomonas aeruginosa|Ceftazidime,2014,11.0,9.090909091
+IS,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2014,11.0,0.0
+IS,Pseudomonas aeruginosa|Fluoroquinolones,2014,11.0,0.0
+IS,Pseudomonas aeruginosa|PiperacillinTazobactam,2014,11.0,9.090909091
+IS,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,24.0,8.333333333
+IS,Streptococcus pneumoniae|Penicillins,2014,25.0,0.0
+IT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,163.0,11.042944785
+IT,Streptococcus pneumoniae|Penicillins,2014,183.0,4.371584699
+LT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,62.0,16.129032258
+LT,Streptococcus pneumoniae|Penicillins,2014,67.0,2.985074627
+LU,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,32.0,6.25
+LU,Streptococcus pneumoniae|Penicillins,2014,32.0,3.125
+LV,Enterococcus faecalis|High-level gentamicin,2014,13.0,46.153846154
+LV,Enterococcus faecalis|Vancomycin,2014,13.0,0.0
+LV,Enterococcus faecium|High-level gentamicin,2014,15.0,46.666666667
+LV,Enterococcus faecium|Vancomycin,2014,15.0,13.333333333
+LV,Pseudomonas aeruginosa|Aminoglycosides,2014,18.0,5.555555556
+LV,Pseudomonas aeruginosa|Carbapenems,2014,18.0,16.666666667
+LV,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2014,18.0,11.111111111
+LV,Pseudomonas aeruginosa|Fluoroquinolones,2014,18.0,16.666666667
+LV,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,46.0,4.347826087
+LV,Streptococcus pneumoniae|Penicillins,2014,48.0,4.166666667
+MT,Acinetobacter spp.|Aminoglycosides,2014,10.0,30.0
+MT,Acinetobacter spp.|Carbapenems,2014,10.0,10.0
+MT,"Acinetobacter spp.|Combined resistance (fluoroquinolones, aminoglycosides and carbapenems)",2014,10.0,10.0
+MT,Acinetobacter spp.|Fluoroquinolones,2014,10.0,30.0
+MT,Enterococcus faecium|Aminopenicillins,2014,11.0,90.909090909
+MT,Enterococcus faecium|High-level gentamicin,2014,11.0,72.727272727
+MT,Enterococcus faecium|Vancomycin,2014,11.0,0.0
+NL,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,1025.0,1.170731707
+NL,Streptococcus pneumoniae|Penicillins,2014,1139.0,0.263388938
+NO,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,490.0,2.244897959
+NO,Streptococcus pneumoniae|Penicillins,2014,534.0,1.310861423
+PL,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,119.0,24.369747899
+PL,Streptococcus pneumoniae|Penicillins,2014,130.0,3.076923077
+PT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,601.0,5.823627288
+PT,Streptococcus pneumoniae|Penicillins,2014,610.0,4.918032787
+RO,Enterococcus faecium|High-level gentamicin,2014,19.0,84.210526316
+RO,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,45.0,37.777777778
+RO,Streptococcus pneumoniae|Penicillins,2014,45.0,15.555555556
+SE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,693.0,4.184704185
+SE,Streptococcus pneumoniae|Penicillins,2014,696.0,7.902298851
+SI,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,300.0,4.666666667
+SI,Streptococcus pneumoniae|Penicillins,2014,300.0,1.0
+SK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,26.0,19.230769231
+SK,Streptococcus pneumoniae|Penicillins,2014,29.0,10.344827586
+UK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,1190.0,2.857142857
+UK,Streptococcus pneumoniae|Penicillins,2014,1288.0,0.543478261
+AT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,433.0,2.540415704
+AT,Streptococcus pneumoniae|Penicillins,2015,444.0,2.252252252
+BE,Acinetobacter spp.|Aminoglycosides,2015,15.0,0.0
+BE,"Acinetobacter spp.|Combined resistance (fluoroquinolones, aminoglycosides and carbapenems)",2015,13.0,0.0
+BE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,1361.0,0.367376929
+BE,Streptococcus pneumoniae|Penicillins,2015,1361.0,0.587803086
+BG,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,32.0,12.5
+BG,Streptococcus pneumoniae|Penicillins,2015,35.0,22.857142857
+CZ,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,284.0,1.76056338
+CZ,Streptococcus pneumoniae|Penicillins,2015,284.0,0.0
+DE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,714.0,2.521008403
+DE,Streptococcus pneumoniae|Penicillins,2015,725.0,1.655172414
+DK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,747.0,2.409638554
+DK,Streptococcus pneumoniae|Penicillins,2015,747.0,0.93708166
+EE,Enterococcus faecium|Aminopenicillins,2015,19.0,78.947368421
+EE,Enterococcus faecium|High-level gentamicin,2015,17.0,52.941176471
+EE,Pseudomonas aeruginosa|Aminoglycosides,2015,17.0,5.882352941
+EE,Pseudomonas aeruginosa|Carbapenems,2015,16.0,12.5
+EE,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2015,15.0,0.0
+EE,Pseudomonas aeruginosa|Fluoroquinolones,2015,18.0,0.0
+EE,Pseudomonas aeruginosa|PiperacillinTazobactam,2015,16.0,6.25
+EE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,27.0,3.703703704
+EE,Streptococcus pneumoniae|Penicillins,2015,72.0,2.777777778
+ES,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,624.0,12.019230769
+ES,Streptococcus pneumoniae|Penicillins,2015,665.0,23.458646617
+FI,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,654.0,7.033639144
+FI,Streptococcus pneumoniae|Penicillins,2015,677.0,0.147710487
+FR,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,1068.0,17.415730337
+FR,Streptococcus pneumoniae|Penicillins,2015,1068.0,0.280898876
+HR,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,126.0,7.936507937
+HR,Streptococcus pneumoniae|Penicillins,2015,126.0,19.047619048
+HU,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,170.0,1.764705882
+HU,Streptococcus pneumoniae|Penicillins,2015,181.0,2.209944751
+IE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,296.0,10.810810811
+IE,Streptococcus pneumoniae|Penicillins,2015,303.0,0.330033003
+IS,Enterococcus faecium|High-level gentamicin,2015,19.0,47.368421053
+IS,Pseudomonas aeruginosa|Aminoglycosides,2015,12.0,0.0
+IS,Pseudomonas aeruginosa|Carbapenems,2015,12.0,0.0
+IS,Pseudomonas aeruginosa|Ceftazidime,2015,11.0,0.0
+IS,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2015,12.0,0.0
+IS,Pseudomonas aeruginosa|Fluoroquinolones,2015,12.0,8.333333333
+IS,Pseudomonas aeruginosa|PiperacillinTazobactam,2015,11.0,0.0
+IS,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,25.0,8.0
+IS,Streptococcus pneumoniae|Penicillins,2015,25.0,4.0
+IT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,347.0,5.763688761
+IT,Streptococcus pneumoniae|Penicillins,2015,389.0,3.341902314
+LT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,72.0,11.111111111
+LT,Streptococcus pneumoniae|Penicillins,2015,87.0,5.747126437
+LU,Enterococcus faecium|High-level gentamicin,2015,19.0,21.052631579
+LU,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,27.0,0.0
+LU,Streptococcus pneumoniae|Penicillins,2015,27.0,0.0
+LV,Enterococcus faecium|Aminopenicillins,2015,15.0,86.666666667
+LV,Pseudomonas aeruginosa|Aminoglycosides,2015,11.0,9.090909091
+LV,Pseudomonas aeruginosa|Carbapenems,2015,13.0,15.384615385
+LV,Pseudomonas aeruginosa|Ceftazidime,2015,13.0,23.076923077
+LV,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2015,13.0,15.384615385
+LV,Pseudomonas aeruginosa|Fluoroquinolones,2015,13.0,23.076923077
+LV,Pseudomonas aeruginosa|PiperacillinTazobactam,2015,13.0,23.076923077
+LV,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,53.0,1.886792453
+LV,Streptococcus pneumoniae|Penicillins,2015,59.0,3.389830508
+MT,Acinetobacter spp.|Aminoglycosides,2015,15.0,13.333333333
+MT,Acinetobacter spp.|Carbapenems,2015,15.0,13.333333333
+MT,"Acinetobacter spp.|Combined resistance (fluoroquinolones, aminoglycosides and carbapenems)",2015,15.0,6.666666667
+MT,Acinetobacter spp.|Fluoroquinolones,2015,15.0,13.333333333
+MT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,20.0,25.0
+MT,Streptococcus pneumoniae|Penicillins,2015,20.0,0.0
+NL,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,1030.0,0.873786408
+NL,Streptococcus pneumoniae|Penicillins,2015,1163.0,0.60189166
+NO,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,403.0,2.481389578
+NO,Streptococcus pneumoniae|Penicillins,2015,429.0,1.631701632
+PL,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,195.0,19.487179487
+PL,Streptococcus pneumoniae|Penicillins,2015,217.0,3.225806452
+PT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,776.0,6.572164948
+PT,Streptococcus pneumoniae|Penicillins,2015,797.0,3.764115433
+RO,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,20.0,25.0
+RO,Streptococcus pneumoniae|Penicillins,2015,41.0,26.829268293
+SE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,409.0,5.623471883
+SE,Streptococcus pneumoniae|Penicillins,2015,420.0,9.761904762
+SI,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,323.0,4.953560372
+SI,Streptococcus pneumoniae|Penicillins,2015,323.0,0.0
+SK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,27.0,22.222222222
+SK,Streptococcus pneumoniae|Penicillins,2015,27.0,18.518518519
+UK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,1060.0,2.735849057
+UK,Streptococcus pneumoniae|Penicillins,2015,1095.0,0.273972603
+AT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,438.0,1.36986301
+AT,Streptococcus pneumoniae|Penicillins,2016,440.0,1.13636363
+BE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,1327.0,0.3014318
+BE,Streptococcus pneumoniae|Penicillins,2016,1327.0,0.37678975
+BG,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,32.0,9.375
+BG,Streptococcus pneumoniae|Penicillins,2016,33.0,21.21212121
+CY,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,10.0,40.0
+CY,Streptococcus pneumoniae|Macrolides,2016,10.0,60.0
+CY,Streptococcus pneumoniae|Penicillins,2016,10.0,40.0
+CZ,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,263.0,1.14068441
+CZ,Streptococcus pneumoniae|Penicillins,2016,266.0,0.75187969
+DE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,1232.0,2.02922077
+DE,Streptococcus pneumoniae|Penicillins,2016,1248.0,0.72115384
+DK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,707.0,2.26308345
+DK,Streptococcus pneumoniae|Penicillins,2016,707.0,0.42432814
+EE,Pseudomonas aeruginosa|Ceftazidime,2016,17.0,17.64705882
+EE,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2016,56.0,3.57142857
+EE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,100.0,1.0
+EE,Streptococcus pneumoniae|Penicillins,2016,112.0,0.0
+ES,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,612.0,14.37908496
+ES,Streptococcus pneumoniae|Penicillins,2016,643.0,25.03888024
+FI,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,687.0,6.11353711
+FI,Streptococcus pneumoniae|Penicillins,2016,706.0,0.0
+FR,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,1046.0,18.26003824
+FR,Streptococcus pneumoniae|Penicillins,2016,1046.0,0.09560229
+HR,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,154.0,15.58441558
+HR,Streptococcus pneumoniae|Penicillins,2016,155.0,21.93548387
+HU,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,166.0,7.8313253
+HU,Streptococcus pneumoniae|Penicillins,2016,174.0,8.62068965
+IE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,354.0,9.88700564
+IE,Streptococcus pneumoniae|Penicillins,2016,363.0,0.0
+IS,Enterococcus faecium|Aminopenicillins,2016,16.0,81.25
+IS,Enterococcus faecium|High-level gentamicin,2016,16.0,31.25
+IS,Enterococcus faecium|Vancomycin,2016,16.0,0.0
+IS,Pseudomonas aeruginosa|Aminoglycosides,2016,17.0,0.0
+IS,Pseudomonas aeruginosa|Carbapenems,2016,17.0,5.88235294
+IS,Pseudomonas aeruginosa|Ceftazidime,2016,17.0,0.0
+IS,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2016,17.0,0.0
+IS,Pseudomonas aeruginosa|Fluoroquinolones,2016,17.0,17.64705882
+IS,Pseudomonas aeruginosa|PiperacillinTazobactam,2016,17.0,0.0
+IS,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,19.0,0.0
+IS,Streptococcus pneumoniae|Macrolides,2016,19.0,0.0
+IS,Streptococcus pneumoniae|Penicillins,2016,19.0,0.0
+IT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,361.0,4.43213296
+IT,Streptococcus pneumoniae|Penicillins,2016,399.0,1.25313283
+LT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,94.0,12.76595744
+LT,Streptococcus pneumoniae|Penicillins,2016,99.0,1.01010101
+LU,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,51.0,7.84313725
+LU,Streptococcus pneumoniae|Penicillins,2016,51.0,5.88235294
+LV,Enterococcus faecium|Aminopenicillins,2016,12.0,83.33333333
+LV,Pseudomonas aeruginosa|Aminoglycosides,2016,15.0,20.0
+LV,Pseudomonas aeruginosa|Carbapenems,2016,16.0,31.25
+LV,Pseudomonas aeruginosa|Ceftazidime,2016,15.0,26.66666666
+LV,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2016,16.0,18.75
+LV,Pseudomonas aeruginosa|Fluoroquinolones,2016,16.0,31.25
+LV,Pseudomonas aeruginosa|PiperacillinTazobactam,2016,15.0,26.66666666
+LV,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,51.0,3.92156862
+LV,Streptococcus pneumoniae|Penicillins,2016,61.0,3.27868852
+MT,Enterococcus faecium|Aminopenicillins,2016,12.0,91.66666666
+MT,Enterococcus faecium|High-level gentamicin,2016,12.0,33.33333333
+MT,Enterococcus faecium|Vancomycin,2016,12.0,8.33333333
+MT,Streptococcus pneumoniae|Penicillins,2016,10.0,0.0
+NL,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,1263.0,0.39588281
+NL,Streptococcus pneumoniae|Penicillins,2016,1391.0,0.43134435
+NO,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,469.0,2.77185501
+NO,Streptococcus pneumoniae|Penicillins,2016,500.0,1.2
+PL,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,271.0,16.60516605
+PL,Streptococcus pneumoniae|Penicillins,2016,337.0,2.07715133
+PT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,868.0,6.68202764
+PT,Streptococcus pneumoniae|Penicillins,2016,884.0,4.18552036
+RO,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,56.0,30.35714285
+RO,Streptococcus pneumoniae|Penicillins,2016,56.0,28.57142857
+SE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,877.0,3.99087799
+SE,Streptococcus pneumoniae|Penicillins,2016,882.0,0.34013605
+SI,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,269.0,3.71747211
+SI,Streptococcus pneumoniae|Penicillins,2016,269.0,0.37174721
+SK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,12.0,0.0
+SK,Streptococcus pneumoniae|Macrolides,2016,12.0,8.33333333
+SK,Streptococcus pneumoniae|Penicillins,2016,13.0,7.69230769
+UK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,3136.0,2.58290816
+UK,Streptococcus pneumoniae|Penicillins,2016,3201.0,1.06216807
+AT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,457.0,3.28227571
+AT,Streptococcus pneumoniae|Penicillins,2017,463.0,2.59179265
+BE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,1472.0,0.13586956
+BE,Streptococcus pneumoniae|Penicillins,2017,1472.0,0.20380434
+BG,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,29.0,17.24137931
+BG,Streptococcus pneumoniae|Penicillins,2017,29.0,17.24137931
+CY,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,11.0,45.45454545
+CY,Streptococcus pneumoniae|Macrolides,2017,19.0,26.31578947
+CY,Streptococcus pneumoniae|Penicillins,2017,11.0,45.45454545
+CZ,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,366.0,3.00546448
+CZ,Streptococcus pneumoniae|Penicillins,2017,366.0,0.54644808
+DE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,1803.0,2.38491403
+DE,Streptococcus pneumoniae|Penicillins,2017,1823.0,0.87767416
+DK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,727.0,1.78817056
+DK,Streptococcus pneumoniae|Penicillins,2017,727.0,0.0
+EE,Acinetobacter spp.|Carbapenems,2017,15.0,33.33333333
+EE,Acinetobacter spp.|Fluoroquinolones,2017,11.0,36.36363636
+EE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,127.0,1.57480314
+EE,Streptococcus pneumoniae|Penicillins,2017,141.0,0.0
+ES,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,676.0,12.4260355
+ES,Streptococcus pneumoniae|Penicillins,2017,706.0,22.23796033
+FI,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,671.0,6.70640834
+FI,Streptococcus pneumoniae|Penicillins,2017,698.0,0.5730659
+FR,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,614.0,17.75244299
+FR,Streptococcus pneumoniae|Penicillins,2017,614.0,0.81433224
+HR,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,126.0,15.87301587
+HR,Streptococcus pneumoniae|Penicillins,2017,129.0,22.48062015
+HU,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,187.0,6.41711229
+HU,Streptococcus pneumoniae|Penicillins,2017,204.0,2.45098039
+IE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,396.0,9.59595959
+IE,Streptococcus pneumoniae|Penicillins,2017,412.0,2.18446601
+IS,Enterococcus faecium|Aminopenicillins,2017,17.0,88.23529411
+IS,Enterococcus faecium|High-level gentamicin,2017,17.0,41.17647058
+IS,Enterococcus faecium|Vancomycin,2017,17.0,0.0
+IS,Klebsiella pneumoniae|Aminoglycosides,2017,17.0,11.76470588
+IS,"Klebsiella pneumoniae|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",2017,16.0,0.0
+IS,Klebsiella pneumoniae|Fluoroquinolones,2017,16.0,6.25
+IS,Klebsiella pneumoniae|Third-generation cephalosporins,2017,17.0,5.88235294
+IS,Pseudomonas aeruginosa|Aminoglycosides,2017,17.0,0.0
+IS,Pseudomonas aeruginosa|Carbapenems,2017,17.0,0.0
+IS,Pseudomonas aeruginosa|Ceftazidime,2017,17.0,0.0
+IS,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2017,17.0,0.0
+IS,Pseudomonas aeruginosa|Fluoroquinolones,2017,17.0,11.76470588
+IS,Pseudomonas aeruginosa|PiperacillinTazobactam,2017,17.0,0.0
+IS,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,27.0,14.81481481
+IS,Streptococcus pneumoniae|Penicillins,2017,27.0,0.0
+IT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,474.0,5.2742616
+IT,Streptococcus pneumoniae|Penicillins,2017,522.0,3.06513409
+LT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,107.0,11.21495327
+LT,Streptococcus pneumoniae|Penicillins,2017,109.0,1.83486238
+LU,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,45.0,4.44444444
+LU,Streptococcus pneumoniae|Penicillins,2017,45.0,2.22222222
+LV,Pseudomonas aeruginosa|Aminoglycosides,2017,14.0,42.85714285
+LV,Pseudomonas aeruginosa|Carbapenems,2017,14.0,57.14285714
+LV,Pseudomonas aeruginosa|Ceftazidime,2017,14.0,42.85714285
+LV,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2017,14.0,42.85714285
+LV,Pseudomonas aeruginosa|Fluoroquinolones,2017,14.0,64.28571428
+LV,Pseudomonas aeruginosa|PiperacillinTazobactam,2017,14.0,35.71428571
+LV,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,28.0,3.57142857
+LV,Streptococcus pneumoniae|Penicillins,2017,51.0,17.64705882
+MT,Enterococcus faecium|Aminopenicillins,2017,13.0,84.61538461
+MT,Enterococcus faecium|High-level gentamicin,2017,13.0,61.53846153
+MT,Enterococcus faecium|Vancomycin,2017,13.0,0.0
+MT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,19.0,26.31578947
+MT,Streptococcus pneumoniae|Macrolides,2017,19.0,36.84210526
+MT,Streptococcus pneumoniae|Penicillins,2017,19.0,0.0
+NL,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,1297.0,1.07941403
+NL,Streptococcus pneumoniae|Penicillins,2017,1401.0,0.35688793
+NO,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,439.0,2.50569476
+NO,Streptococcus pneumoniae|Penicillins,2017,480.0,1.25
+PL,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,241.0,14.10788381
+PL,Streptococcus pneumoniae|Penicillins,2017,290.0,8.96551724
+PT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,978.0,7.15746421
+PT,Streptococcus pneumoniae|Penicillins,2017,997.0,5.21564694
+RO,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,75.0,24.0
+RO,Streptococcus pneumoniae|Penicillins,2017,79.0,17.72151898
+SE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,745.0,2.95302013
+SE,Streptococcus pneumoniae|Penicillins,2017,750.0,0.13333333
+SI,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,216.0,6.48148148
+SI,Streptococcus pneumoniae|Penicillins,2017,319.0,0.0
+SK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,30.0,23.33333333
+SK,Streptococcus pneumoniae|Penicillins,2017,39.0,10.25641025
+UK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,3885.0,1.98198198
+UK,Streptococcus pneumoniae|Penicillins,2017,3963.0,1.21120363
+AT,Streptococcus pneumoniae|Penicillins,2018,523.0,1.33843212
+BE,Streptococcus pneumoniae|Penicillins,2018,1526.0,0.06553079
+BG,Streptococcus pneumoniae|Penicillins,2018,42.0,2.38095238
+CY,Streptococcus pneumoniae|Macrolides,2018,14.0,7.14285714
+CY,Streptococcus pneumoniae|Penicillins,2018,16.0,0.0
+CZ,Streptococcus pneumoniae|Penicillins,2018,378.0,0.52910052
+DE,Streptococcus pneumoniae|Penicillins,2018,1833.0,1.47299509
+DK,Streptococcus pneumoniae|Penicillins,2018,760.0,0.13157894
+EE,Acinetobacter spp.|Aminoglycosides,2018,11.0,45.45454545
+EE,Acinetobacter spp.|Carbapenems,2018,14.0,28.57142857
+EE,"Acinetobacter spp.|Combined resistance (fluoroquinolones, aminoglycosides and carbapenems)",2018,11.0,36.36363636
+EE,Acinetobacter spp.|Fluoroquinolones,2018,11.0,45.45454545
+EE,Streptococcus pneumoniae|Penicillins,2018,142.0,0.0
+ES,Streptococcus pneumoniae|Penicillins,2018,981.0,18.14475025
+FI,Streptococcus pneumoniae|Penicillins,2018,600.0,0.5
+FR,Streptococcus pneumoniae|Penicillins,2018,1045.0,2.39234449
+HR,Streptococcus pneumoniae|Penicillins,2018,144.0,2.08333333
+HU,Streptococcus pneumoniae|Penicillins,2018,207.0,3.38164251
+IE,Streptococcus pneumoniae|Penicillins,2018,455.0,3.07692307
+IS,Enterococcus faecium|Aminopenicillins,2018,16.0,62.5
+IS,Enterococcus faecium|High-level gentamicin,2018,16.0,43.75
+IS,Enterococcus faecium|Vancomycin,2018,16.0,0.0
+IS,Escherichia coli|Carbapenems,2018,13.0,0.0
+IS,Klebsiella pneumoniae|Aminoglycosides,2018,16.0,0.0
+IS,"Klebsiella pneumoniae|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",2018,16.0,0.0
+IS,Klebsiella pneumoniae|Fluoroquinolones,2018,16.0,0.0
+IS,Klebsiella pneumoniae|Third-generation cephalosporins,2018,16.0,0.0
+IS,Pseudomonas aeruginosa|Aminoglycosides,2018,12.0,0.0
+IS,Pseudomonas aeruginosa|Carbapenems,2018,12.0,0.0
+IS,Pseudomonas aeruginosa|Ceftazidime,2018,12.0,0.0
+IS,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2018,12.0,0.0
+IS,Pseudomonas aeruginosa|Fluoroquinolones,2018,12.0,8.33333333
+IS,Pseudomonas aeruginosa|PiperacillinTazobactam,2018,12.0,0.0
+IS,Streptococcus pneumoniae|Penicillins,2018,31.0,3.22580645
+IT,Streptococcus pneumoniae|Penicillins,2018,928.0,2.80172413
+LT,Streptococcus pneumoniae|Penicillins,2018,93.0,19.3548387
+LU,Acinetobacter spp.|Aminoglycosides,2018,11.0,0.0
+LU,Acinetobacter spp.|Fluoroquinolones,2018,11.0,0.0
+LU,Streptococcus pneumoniae|Penicillins,2018,45.0,2.22222222
+LV,Streptococcus pneumoniae|Penicillins,2018,69.0,4.34782608
+MT,Enterococcus faecium|Aminopenicillins,2018,15.0,93.33333333
+MT,Enterococcus faecium|High-level gentamicin,2018,15.0,80.0
+MT,Enterococcus faecium|Vancomycin,2018,15.0,26.66666666
+MT,Streptococcus pneumoniae|Penicillins,2018,37.0,2.7027027
+NL,Streptococcus pneumoniae|Penicillins,2018,1498.0,0.33377837
+NO,Streptococcus pneumoniae|Penicillins,2018,500.0,0.4
+PL,Streptococcus pneumoniae|Penicillins,2018,343.0,2.33236151
+PT,Streptococcus pneumoniae|Penicillins,2018,986.0,3.75253549
+RO,Streptococcus pneumoniae|Penicillins,2018,90.0,18.88888888
+SE,Streptococcus pneumoniae|Penicillins,2018,676.0,1.03550295
+SK,Streptococcus pneumoniae|Penicillins,2018,46.0,0.0
+UK,Streptococcus pneumoniae|Penicillins,2018,4162.0,1.32148005
+AT,Streptococcus pneumoniae|Penicillins,2019,458.0,1.52838427
+BE,Streptococcus pneumoniae|Penicillins,2019,1548.0,0.19379844
+BG,Streptococcus pneumoniae|Penicillins,2019,46.0,2.17391304
+CZ,Streptococcus pneumoniae|Penicillins,2019,387.0,0.25839793
+DE,Streptococcus pneumoniae|Penicillins,2019,1962.0,1.47808358
+DK,Streptococcus pneumoniae|Penicillins,2019,601.0,0.6655574
+EE,Acinetobacter spp.|Carbapenems,2019,16.0,50.0
+EE,Acinetobacter spp.|Fluoroquinolones,2019,10.0,80.0
+EE,Streptococcus pneumoniae|Penicillins,2019,161.0,2.48447204
+ES,Streptococcus pneumoniae|Penicillins,2019,835.0,17.84431137
+FI,Streptococcus pneumoniae|Penicillins,2019,594.0,0.67340067
+FR,Streptococcus pneumoniae|Penicillins,2019,1264.0,1.9778481
+HR,Streptococcus pneumoniae|Penicillins,2019,154.0,1.94805194
+HU,Streptococcus pneumoniae|Penicillins,2019,222.0,1.8018018
+IE,Streptococcus pneumoniae|Penicillins,2019,348.0,0.0
+IS,Enterococcus faecium|Aminopenicillins,2019,13.0,61.53846153
+IS,Enterococcus faecium|High-level gentamicin,2019,13.0,7.69230769
+IS,Enterococcus faecium|Vancomycin,2019,13.0,0.0
+IS,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2019,22.0,4.54545454
+IS,Streptococcus pneumoniae|Penicillins,2019,44.0,0.0
+IT,Streptococcus pneumoniae|Penicillins,2019,1017.0,4.03146509
+LT,Streptococcus pneumoniae|Penicillins,2019,120.0,0.0
+LU,Acinetobacter spp.|Aminoglycosides,2019,10.0,0.0
+LU,Acinetobacter spp.|Fluoroquinolones,2019,10.0,10.0
+LU,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2019,56.0,0.0
+LU,Streptococcus pneumoniae|Penicillins,2019,38.0,13.15789473
+LV,Streptococcus pneumoniae|Penicillins,2019,79.0,3.79746835
+MT,Acinetobacter spp.|Aminoglycosides,2019,14.0,0.0
+MT,Acinetobacter spp.|Carbapenems,2019,15.0,0.0
+MT,"Acinetobacter spp.|Combined resistance (fluoroquinolones, aminoglycosides and carbapenems)",2019,14.0,0.0
+MT,Acinetobacter spp.|Fluoroquinolones,2019,15.0,6.66666666
+MT,Enterococcus faecium|Aminopenicillins,2019,13.0,61.53846153
+MT,Enterococcus faecium|High-level gentamicin,2019,13.0,30.76923076
+MT,Enterococcus faecium|Vancomycin,2019,13.0,0.0
+MT,Streptococcus pneumoniae|Penicillins,2019,27.0,7.4074074
+NL,Streptococcus pneumoniae|Penicillins,2019,1360.0,0.51470588
+NO,Streptococcus pneumoniae|Penicillins,2019,504.0,1.58730158
+PL,Streptococcus pneumoniae|Penicillins,2019,310.0,4.19354838
+PT,Streptococcus pneumoniae|Penicillins,2019,887.0,5.74971815
+RO,Streptococcus pneumoniae|Penicillins,2019,86.0,19.76744186
+SE,Streptococcus pneumoniae|Penicillins,2019,1070.0,0.0
+SK,Streptococcus pneumoniae|Penicillins,2019,40.0,0.0
+UK,Enterococcus faecalis|High-level gentamicin,2019,19.0,36.84210526
+UK,Streptococcus pneumoniae|Penicillins,2019,3667.0,1.3635124
+AT,Streptococcus pneumoniae|Penicillins,2020,258.0,0.0
+BE,Streptococcus pneumoniae|Penicillins,2020,858.0,2.44755244
+BG,Streptococcus pneumoniae|Penicillins,2020,28.0,7.14285714
+CY,Streptococcus pneumoniae|Macrolides,2020,10.0,40.0
+CY,Streptococcus pneumoniae|Penicillins,2020,10.0,20.0
+CZ,Streptococcus pneumoniae|Penicillins,2020,204.0,0.0
+DE,Streptococcus pneumoniae|Penicillins,2020,1275.0,1.49019607
+DK,Streptococcus pneumoniae|Penicillins,2020,351.0,0.28490028
+EE,Acinetobacter spp.|Carbapenems,2020,11.0,18.18181818
+EE,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2020,79.0,5.06329113
+EE,Streptococcus pneumoniae|Penicillins,2020,79.0,3.79746835
+ES,Streptococcus pneumoniae|Penicillins,2020,540.0,20.18518518
+FI,Streptococcus pneumoniae|Penicillins,2020,252.0,1.98412698
+FR,Streptococcus pneumoniae|Penicillins,2020,668.0,2.69461077
+HR,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2020,164.0,11.58536585
+HR,Streptococcus pneumoniae|Penicillins,2020,55.0,10.9090909
+HU,Streptococcus pneumoniae|Penicillins,2020,124.0,4.03225806
+IE,Streptococcus pneumoniae|Penicillins,2020,136.0,17.64705882
+IS,Enterococcus faecium|Aminopenicillins,2020,19.0,68.42105263
+IS,Enterococcus faecium|High-level gentamicin,2020,19.0,31.57894736
+IS,Enterococcus faecium|Vancomycin,2020,19.0,0.0
+IS,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2020,25.0,0.0
+IS,Streptococcus pneumoniae|Penicillins,2020,20.0,0.0
+IT,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2020,4593.0,11.23448726
+IT,Streptococcus pneumoniae|Penicillins,2020,516.0,4.65116279
+LT,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2020,121.0,14.04958677
+LT,Streptococcus pneumoniae|Penicillins,2020,96.0,1.04166666
+LU,Streptococcus pneumoniae|Penicillins,2020,24.0,12.5
+LV,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2020,43.0,11.62790697
+LV,Pseudomonas aeruginosa|PiperacillinTazobactam,2020,14.0,28.57142857
+LV,Streptococcus pneumoniae|Penicillins,2020,41.0,17.07317073
+MT,Streptococcus pneumoniae|Macrolides,2020,16.0,43.75
+MT,Streptococcus pneumoniae|Penicillins,2020,16.0,0.0
+NL,Streptococcus pneumoniae|Penicillins,2020,799.0,1.3767209
+NO,Streptococcus pneumoniae|Penicillins,2020,242.0,2.47933884
+PL,Streptococcus pneumoniae|Penicillins,2020,158.0,0.63291139
+PT,Streptococcus pneumoniae|Penicillins,2020,513.0,4.48343079
+RO,Streptococcus pneumoniae|Penicillins,2020,39.0,20.51282051
+SE,Streptococcus pneumoniae|Penicillins,2020,544.0,0.36764705
+SI,Streptococcus pneumoniae|Penicillins,2020,172.0,0.0
+SK,Streptococcus pneumoniae|Macrolides,2020,15.0,20.0
+SK,Streptococcus pneumoniae|Penicillins,2020,14.0,7.14285714
+AT,Streptococcus pneumoniae|Penicillins,2021,324.0,0.92592592
+BE,Streptococcus pneumoniae|Penicillins,2021,843.0,4.27046263
+CZ,Streptococcus pneumoniae|Penicillins,2021,228.0,0.0
+DE,Streptococcus pneumoniae|Penicillins,2021,1196.0,1.33779264
+DK,Streptococcus pneumoniae|Penicillins,2021,334.0,0.59880239
+EE,Streptococcus pneumoniae|Penicillins,2021,109.0,2.75229357
+ES,Streptococcus pneumoniae|Penicillins,2021,314.0,22.29299363
+FI,Streptococcus pneumoniae|Penicillins,2021,247.0,1.21457489
+FR,Streptococcus pneumoniae|Penicillins,2021,1339.0,3.58476474
+HR,Streptococcus pneumoniae|Penicillins,2021,71.0,12.67605633
+HU,Streptococcus pneumoniae|Penicillins,2021,185.0,5.94594594
+IE,Streptococcus pneumoniae|Penicillins,2021,168.0,0.59523809
+IT,Streptococcus pneumoniae|Penicillins,2021,481.0,4.98960498
+LT,Streptococcus pneumoniae|Penicillins,2021,109.0,8.25688073
+LU,Streptococcus pneumoniae|Penicillins,2021,21.0,0.0
+LV,Streptococcus pneumoniae|Penicillins,2021,56.0,0.0
+NL,Streptococcus pneumoniae|Penicillins,2021,648.0,2.16049382
+NO,Streptococcus pneumoniae|Penicillins,2021,262.0,0.38167938
+PL,Streptococcus pneumoniae|Penicillins,2021,256.0,0.0
+PT,Streptococcus pneumoniae|Penicillins,2021,369.0,6.77506775
+RO,Streptococcus pneumoniae|Penicillins,2021,28.0,10.71428571
+SE,Streptococcus pneumoniae|Penicillins,2021,668.0,1.04790419
+SI,Streptococcus pneumoniae|Penicillins,2021,187.0,0.0
+SK,Streptococcus pneumoniae|Penicillins,2021,22.0,4.54545454

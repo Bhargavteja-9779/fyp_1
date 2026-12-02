@@ -147,3 +147,16 @@ V.update(pa_step_1920=f"{pa_steps['2019->2020']:.1f}", pa_step_range=f"{min(pa_s
 av = Y["archive_version_comparison"]
 V.update(dup_2018_only=num(av["2018.AMR.YEARLY.V1 vs 2018.AMR.YEARLY.V2"]["only_a"]), dup_2015_differ=num(av["2015.AMR.YEARLY vs 2015.AMR.YEARLY.V1"]["differ"]))
 (R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
+
+# ---- verification of R1–R7 (results/review_r1b.json) ----
+Z = json.load(open(R / "review_r1b.json"))
+V.update(vs_raw=c2(Z["var_share_raw"], 0), vs_z_robust=pct(Z["var_share_z_robust"], 0),
+         pip_step_1920=f"{Z['pip_step_by_transition']['2019-2020']['mean']:+.1f}",
+         pip_step_range=f"{min(v['mean'] for v in Z['pip_step_by_transition'].values()):+.1f} to {max(v['mean'] for v in Z['pip_step_by_transition'].values()):+.1f}",
+         others_step_1920=f"{Z['others_step_2019_2020']:+.1f}", worst_case_nonadmin=pct(Z["worst_case_excl_admin_and_spn"]),
+         base19_n=num(Z["baseline2019_target_groups"]["n"]), base19_gt1=num(Z["baseline2019_target_groups"]["n_gt1"]),
+         base19_max=f"{Z['baseline2019_target_groups']['max_abs']:.1f}",
+         lin_raw=f"{Z['lintrend_raw_vs_logit_mae']['raw']:.2f}", lin_logit=f"{Z['lintrend_raw_vs_logit_mae']['logit']:.2f}")
+for k in ["zero", "noise_var_share", "noise_ratio", "noise_obs", "noise_exp", "pa_step_1920", "pa_step_range", "o3_dis_pct"]:
+    V.pop(k, None)
+(R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))

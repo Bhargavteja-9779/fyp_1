@@ -24,84 +24,92 @@ R0V-NEW-03,R0-verify,MINOR,Internal wording in Table S1,fixed_pending_verificati
 R0V-NEW-04,R0-verify,MINOR,Rejected vs not supported; evaluative wording,fixed_pending_verification_v2,,verification_R00.md
 R0V-NEW-05,R0-verify,MINOR,Pre-2014 vs recent comparison confounded by time since release,fixed_pending_verification_v2,,verification_R00.md
 R0V-NEW-06,R0-verify,MINOR,Stale RECORD checklist references,fixed_pending_verification_v2,,verification_R00.md
-R01-01,R01,MAJOR,Reliability equated with between-release stability; within-series discontinuities (EUCAST breakpoint/I redefinition) not examined,fixed_pending_verification,,review_R01.md
-R01-02,R01,MAJOR,Withdrawn cells (5.3%; 69% S. pneumoniae) unexplained; possible relabelling artefact; survivorship in stability claim,fixed_pending_verification,,review_R01.md
-R01-03,R01,MAJOR,1 pp margin and 10% H1 threshold not clinically anchored; absolute pp ignores prevalence; need relative and threshold-crossing outcomes,fixed_pending_verification,,review_R01.md
-R01-04,R01,MAJOR,P. aeruginosa revision driver untested; need by-antimicrobial-group and combined-resistance breakdown; mechanism speculation; first-isolate rule mechanism,fixed_pending_verification,,review_R01.md
-R01-05,R01,MODERATE,%R meaning not stated; 'sampling variation' framing loose given near-census coverage; 16.3% vs 5% null,fixed_pending_verification,,review_R01.md
-R01-06,R01,MODERATE,%R analysed but 2030 EU targets use BSI incidence; policy-relevant indicator not examined,fixed_pending_verification,,review_R01.md
-R01-07,R01,MODERATE,Trend emulation not aligned to ECDC method; kappa inflated by no-trend class; need agreement among significant trends,fixed_pending_verification,,review_R01.md
-R01-08,R01,MODERATE,Forecasting section adds little clinical meaning; COVID test years; no relative or decision metric,fixed_pending_verification,,review_R01.md
-R01-09,R01,MODERATE,"Coverage change, small-n countries and country-level heterogeneity not examined",fixed_pending_verification,,review_R01.md
-R01-10,R01,MODERATE,"Pre-registration overstated (self-registered, same-week, amendment post hoc) and key recommendation rests on post hoc analyses",fixed_pending_verification,,review_R01.md
-R01-11,R01,MINOR,"Undefined groups, I category post-2019, first-isolate rule; 'real time' lag unclear",fixed_pending_verification,,review_R01.md
-R01-12,R01,MINOR,Operational advice 'use first release without waiting' too strong for study design,fixed_pending_verification,,review_R01.md
-R02-01,R02,MAJOR,Omits Jeffrey 2020 (naive model best on European annual AMR data); 'persistence unbeaten' presented without precedent,fixed_pending_verification,,review_R02.md
-R02-02,R02,MAJOR,'No study' claim rests on unreported search; no strings/dates/grey literature (ECDC documentation) in manuscript,fixed_pending_verification,,review_R02.md
-R02-03,R02,MAJOR,Framed as real-time/backfill reliability but is a post-publication stability audit; withdrawn cells (5.3%) excluded from reliability claims,fixed_pending_verification,,review_R02.md
-R02-04,R02,MODERATE,Sampling-variation arm ignores Kalanxhi 2021 (clustering breaks binomial CIs) and funnel-plot work; MDC ignores own overdispersion; method novelty overstated,fixed_pending_verification,,review_R02.md
-R02-05,R02,MODERATE,Real-time/vintage literature thin (only Croushore & Stark); no news-vs-noise test of revisions; missing reviser/2026 backfill refs,fixed_pending_verification,,review_R02.md
-R02-06,R02,MINOR,Refs 38-41 do not support the AMR-specific persistence benchmark statement,fixed_pending_verification,,review_R02.md
-R02-07,R02,MINOR,GLASS generalisability statement should say no GLASS revision analysis exists; add data-quality citation,fixed_pending_verification,,review_R02.md
-R03-01,R03,MAJOR,"Overdispersion argument conflates extra-binomial variation with sampling; ""nearly all"" claim unsupported",fixed_pending_verification,,review_R03.md
-R03-02,R03,MAJOR,"Variance-share derivation (normal MAE conversion; weighting; no CI) fragile; ""at least half"" not justified",fixed_pending_verification,,review_R03.md
-R03-03,R03,MAJOR,1 pp / 10% margin arbitrary and inconsistent with 4.6 pp MDC; add standardised revisions,fixed_pending_verification,,review_R03.md
-R03-04,R03,MAJOR,Revision rate conditional on survival; withdrawn cells (5.3%) omitted from combined instability (~6.9%),fixed_pending_verification,,review_R03.md
-R03-05,R03,MAJOR,Correlates model (VB) intervals too narrow; non-robust ORs; exposure and period confounded; separation,fixed_pending_verification,,review_R03.md
-R03-06,R03,MODERATE,Dependence/effective n; 30 clusters; percentile CIs near zero; no kappa CI or leave-one-country-out,fixed_pending_verification,,review_R03.md
-R03-07,R03,MODERATE,MDC uses observed p (biased low near 0) and median across heterogeneous cells; 16.3% not compared with 5% null,fixed_pending_verification,,review_R03.md
-R03-08,R03,MODERATE,Forecast-floor/sampling reasoning contradicted by mean-of-3 being worse than persistence,fixed_pending_verification,,review_R03.md
-R03-09,R03,MODERATE,H2 follows mechanically from H1; no equivalence margin; recent targets barely revised; Holm family,fixed_pending_verification,,review_R03.md
-R03-10,R03,MODERATE,Trend flags anti-conservative (phi 2.1); kappa dominated by none-none; overreach to decisions,fixed_pending_verification,,review_R03.md
-R03-11,R03,MODERATE,Table S1/protocol mismatch (D8-D9 untimestamped; model changes labelled as precision); review-stage analyses unlisted,fixed_pending_verification,,review_R03.md
-R03-12,R03,MODERATE,Causal/mechanistic language (resubmission; EUCAST; exposure) not supported by aggregate data,fixed_pending_verification,,review_R03.md
-R03-13,R03,MINOR,Missing A1 quantiles in text; unpaired MAE CIs quoted in Abstract,fixed_pending_verification,,review_R03.md
-R03-14,R03,MINOR,Bootstrap p-value method/seed policy/29 vs 30 clusters unexplained,fixed_pending_verification,,review_R03.md
-R04-01,R04,MODERATE,H2 null has no equivalence margin; bootstrap p-values have 1/2000 resolution and Holm result is Monte-Carlo fragile,fixed_pending_verification,,review_R04.md
-R04-02,R04,MODERATE,Real-time vintage uses last version of multi-version years; S1 not applied to forecasting; release suffix parsing fragile,fixed_pending_verification,,review_R04.md
-R04-03,R04,MODERATE,Forecast set and M6 pool conditioned on target availability; R3 reuse not identical for M6,fixed_pending_verification,,review_R04.md
-R04-04,R04,MODERATE,Unequal tuning budgets; GBM scored as 10-seed ensemble; grid-edge and regime-specific configs confound R2-R1,fixed_pending_verification,,review_R04.md
-R04-05,R04,MODERATE,Bootstrap clusters only by country; release/year dependence ignored; ~30 clusters percentile CIs,fixed_pending_verification,,review_R04.md
-R04-06,R04,MODERATE,Trend reclassification near-trivial by construction; direction from OLS slope not CA statistic (8 sign mismatches),fixed_pending_verification,,review_R04.md
-R04-07,R04,MODERATE,VB mixed model over-confident (146 events); Discussion relies on non-robust P. aeruginosa association,fixed_pending_verification,,review_R04.md
-R04-08,R04,MODERATE,Test lock is a CLI convention; post hoc unadjusted analyses on test predictions contradict evaluated once,fixed_pending_verification,,review_R04.md
-R04-09,R04,MODERATE,Sampling-noise section: significance share is power-driven; target floor biased and not persistence floor; MDC approximations,fixed_pending_verification,,review_R04.md
-R04-10,R04,MINOR,Prediction intervals additive homoscedastic unbounded; coverage not conditional; WIS only for R1,fixed_pending_verification,,review_R04.md
-R04-11,R04,MINOR,Series with gaps treated as annual; ARIMA AIC compared across differencing orders,fixed_pending_verification,,review_R04.md
-R04-12,R04,MINOR,Withdrawn conflates withdrawal and suppression; ties in top-5 ranking,fixed_pending_verification,,review_R04.md
-R04-13,R04,MINOR,Unrecorded deviations from pre-registration (M6 GLMM to EB; M7 country; M3 window; tuning budget; EPS smoothing; seed aggregation),fixed_pending_verification,,review_R04.md
-R04-14,R04,MINOR,Unit tests do not test leakage by perturbation or WIS/MDC/Holm/R3 identity,fixed_pending_verification,,review_R04.md
-R05-01,R05,MAJOR,Pooled 1.6% hides systematic downward revision pocket in P. aeruginosa pip-taz and combined groups (24-26% >1pp for 2014-2020; 10% threshold exceeded; all 47 large pip-taz revisions negative),fixed_pending_verification,,review_R05.md
-R05-02,R05,MAJOR,Revisions occur at two release events (2019 and 2021; 75% of >1pp revisions); low later rates reflect ECDC extraction practice; years-since-first-release is confounded with events,fixed_pending_verification,,review_R05.md
-R05-03,R05,MAJOR,Withdrawn cells are administrative: suppression threshold rose from 10 to 20 in 2021 release and two S. pneumoniae groups discontinued; S3 sensitivity vacuous; n 10-19 cells excluded from primary (3.2% >1pp CI 0-9.5%),fixed_pending_verification,,review_R05.md
-R05-04,R05,MAJOR,Snapshot validity not demonstrated; duplicate versions (2021 V1=V2; CURRENT=2023); 2018 V2 drops 389 cells present in V1; need spot-check against published reports,fixed_pending_verification,,review_R05.md
-R05-05,R05,MAJOR,FWD-AMR replication is effectively one re-extraction event (2020->2021 changed 0 cells); 228 dropped cells unreported; cannot establish generalisation,fixed_pending_verification,,review_R05.md
-R05-06,R05,MODERATE,Absolute 1 pp margin only; add relative revisions SE-scaled isolate-weighted and per-country results (ES 5.6% IT 4.4% EL 3.9%),fixed_pending_verification,,review_R05.md
-R05-07,R05,MODERATE,Mixed model misspecified (group x release-event mechanism) and unstable across specifications; replace with stratified estimates,fixed_pending_verification,,review_R05.md
-R05-08,R05,MODERATE,First-isolate rule and cross-country sampling/testing bias asserted not checked; stable does not mean representative; use stable not reliable,fixed_pending_verification,,review_R05.md
-R05-09,R05,MODERATE,Trend agreement dominated by null class (68%); among non-null assessments 2% change; Cochran-Armitage ignores overdispersion,fixed_pending_verification,,review_R05.md
-R05-10,R05,MODERATE,Generalisation overstated: first-release years 2014-2020 give 2.5% vs 0.3% for 2021-2024; recent stability rests on no re-extraction since 2021,fixed_pending_verification,,review_R05.md
-R05-11,R05,MINOR,Subgroup rates lack intervals/multiplicity control; boundary CIs near zero,fixed_pending_verification,,review_R05.md
-R05-12,R05,MINOR,Terminology errors: CURRENT not current; <10 threshold statement wrong for latest; withdrawn/suppressed/discontinued conflated,fixed_pending_verification,,review_R05.md
-R06-01,R06,MAJOR,Recommended binomial CIs/MDC are a trivial transform of published n and p and are too narrow given own dispersion (median 2.1); no comparison with a simple binomial-CI baseline; no empirical alternative,fixed_pending_verification,,review_R06.md
-R06-02,R06,MAJOR,Stability (76% identical cells) may reflect Atlas not re-extracting historical years; no per-release re-extraction evidence so 'revision' vs 'not re-pulled' unidentified,fixed_pending_verification,,review_R06.md
-R06-03,R06,MAJOR,2030-target framing and multi-year-average advice are untested; 2019 baseline-year revision and target-relevant pairs not reported,fixed_pending_verification,,review_R06.md
-R06-04,R06,MAJOR,Withdrawn-cell check not operational (no flag/tool/list); withdrawals (5.3%) excluded from decision agreement analyses; causes undescribed,fixed_pending_verification,,review_R06.md
-R06-05,R06,MAJOR,Variance share spans 50% to 'nearly all'; 16.3% distinguishable is a power statement not a noise share; mean-absolute-change approximation unsafe; no GLMM decomposition,fixed_pending_verification,,review_R06.md
-R06-06,R06,MODERATE,Absolute 1 pp revision threshold unsuitable for low-prevalence combinations; need relative/prevalence-stratified revision,fixed_pending_verification,,review_R06.md
-R06-07,R06,MODERATE,Cells n<10 excluded so small countries needing MDC most are missing; share of suppressed cells and undetectable lines not reported,fixed_pending_verification,,review_R06.md
-R06-08,R06,MODERATE,"No adoption cost, worked example or MDC lookup by n and p; MDC computed at observed p and assumes equal n",fixed_pending_verification,,review_R06.md
-R06-09,R06,MODERATE,'Reliable' used for between-release stability only; decision rules examined are not real national rules; no guideline-threshold crossing analysis,fixed_pending_verification,,review_R06.md
-R06-10,R06,MODERATE,Forecasting section of limited practitioner value; COVID-confounded test period; sampling floor (1.35 pp) vs persistence error (3.0 pp) contradicts 'nothing predictable' reading,fixed_pending_verification,,review_R06.md
-R06-11,R06,MINOR,Repository DOI placeholder; no reusable recipe for withdrawn-cell diff or CI/MDC calculator,fixed_pending_verification,,review_R06.md
-R07-01,R07,MAJOR,Headline reliability averages over strata: two P. aeruginosa groups hold 66% of >1 pp revisions and 15-26% of their cells exceed 1 pp (above the 10% threshold); S7 headline set omits them,fixed_pending_verification,,review_R07.md
-R07-02,R07,MAJOR,H2 is bounded by H1 (|MAE_R3-MAE_R1| <= mean target revision 0.053 pp) and has no equivalence margin; the null cannot fail,fixed_pending_verification,,review_R07.md
-R07-03,R07,MAJOR,No model more accurate than persistence is a significance statement; blends/n-aware shrinkage beat it in test period (-0.08 to -0.11 pp); GBM at grid edges; dev-to-test gap; regime-dependent,fixed_pending_verification,,review_R07.md
-R07-04,R07,MODERATE,Unweighted MAE dominated by smallest-n quartile (49% of error); n-weighted ordering of GBM vs persistence flips; constant-width unclipped intervals,fixed_pending_verification,,review_R07.md
-R07-05,R07,MODERATE,Latest release as truth has 0-4 years exposure for test/external targets; revision probability rises with age; control with >=6y exposure targets given for persistence only,fixed_pending_verification,,review_R07.md
-R07-06,R07,MODERATE,1 pp absolute margin unjustified; margin curve relative and SE-unit revisions; withdrawals (498; 6.9% if counted) outside headline,fixed_pending_verification,,review_R07.md
-R07-07,R07,MODERATE,Cochran-Armitage 4-year: real-time window already includes pre-v revisions; proxy gives 1.4% change and 4.3% among trending windows; ignores overdispersion; kappa inflated by 68% no-trend,fixed_pending_verification,,review_R07.md
-R07-08,R07,MODERATE,One-year horizon only; persistence control at h=2-4 shows same null but other models untested,fixed_pending_verification,,review_R07.md
-R07-09,R07,MINOR,76.3% equal-to-first-release is a floating-point artefact (about 90% within 1e-6 pp),fixed_pending_verification,,review_R07.md
-R07-10,R07,MINOR,Logit transform immaterial (raw vs logit trend MAE 3.349 vs 3.349); report to pre-empt objection,fixed_pending_verification,,review_R07.md
-R07-11,R07,MINOR,Sampling variance share bracket (50% to ~100%) is uninformative; MDC is a floor because n<10 cells suppressed,fixed_pending_verification,,review_R07.md
+R01-01,R01,MAJOR,Reliability equated with between-release stability; within-series discontinuities (EUCAST breakpoint/I redefinition) not examined,closed_or_justified_by_verifier,,review_R01.md
+R01-02,R01,MAJOR,Withdrawn cells (5.3%; 69% S. pneumoniae) unexplained; possible relabelling artefact; survivorship in stability claim,closed_or_justified_by_verifier,,review_R01.md
+R01-03,R01,MAJOR,1 pp margin and 10% H1 threshold not clinically anchored; absolute pp ignores prevalence; need relative and threshold-crossing outcomes,closed_or_justified_by_verifier,,review_R01.md
+R01-04,R01,MAJOR,P. aeruginosa revision driver untested; need by-antimicrobial-group and combined-resistance breakdown; mechanism speculation; first-isolate rule mechanism,closed_or_justified_by_verifier,,review_R01.md
+R01-05,R01,MODERATE,%R meaning not stated; 'sampling variation' framing loose given near-census coverage; 16.3% vs 5% null,closed_or_justified_by_verifier,,review_R01.md
+R01-06,R01,MODERATE,%R analysed but 2030 EU targets use BSI incidence; policy-relevant indicator not examined,closed_or_justified_by_verifier,,review_R01.md
+R01-07,R01,MODERATE,Trend emulation not aligned to ECDC method; kappa inflated by no-trend class; need agreement among significant trends,closed_or_justified_by_verifier,,review_R01.md
+R01-08,R01,MODERATE,Forecasting section adds little clinical meaning; COVID test years; no relative or decision metric,closed_or_justified_by_verifier,,review_R01.md
+R01-09,R01,MODERATE,"Coverage change, small-n countries and country-level heterogeneity not examined",closed_or_justified_by_verifier,,review_R01.md
+R01-10,R01,MODERATE,"Pre-registration overstated (self-registered, same-week, amendment post hoc) and key recommendation rests on post hoc analyses",closed_or_justified_by_verifier,,review_R01.md
+R01-11,R01,MINOR,"Undefined groups, I category post-2019, first-isolate rule; 'real time' lag unclear",closed_or_justified_by_verifier,,review_R01.md
+R01-12,R01,MINOR,Operational advice 'use first release without waiting' too strong for study design,closed_or_justified_by_verifier,,review_R01.md
+R02-01,R02,MAJOR,Omits Jeffrey 2020 (naive model best on European annual AMR data); 'persistence unbeaten' presented without precedent,closed_or_justified_by_verifier,,review_R02.md
+R02-02,R02,MAJOR,'No study' claim rests on unreported search; no strings/dates/grey literature (ECDC documentation) in manuscript,closed_or_justified_by_verifier,,review_R02.md
+R02-03,R02,MAJOR,Framed as real-time/backfill reliability but is a post-publication stability audit; withdrawn cells (5.3%) excluded from reliability claims,closed_or_justified_by_verifier,,review_R02.md
+R02-04,R02,MODERATE,Sampling-variation arm ignores Kalanxhi 2021 (clustering breaks binomial CIs) and funnel-plot work; MDC ignores own overdispersion; method novelty overstated,closed_or_justified_by_verifier,,review_R02.md
+R02-05,R02,MODERATE,Real-time/vintage literature thin (only Croushore & Stark); no news-vs-noise test of revisions; missing reviser/2026 backfill refs,closed_or_justified_by_verifier,,review_R02.md
+R02-06,R02,MINOR,Refs 38-41 do not support the AMR-specific persistence benchmark statement,closed_or_justified_by_verifier,,review_R02.md
+R02-07,R02,MINOR,GLASS generalisability statement should say no GLASS revision analysis exists; add data-quality citation,fixed_pending_verification_v2,,review_R02.md
+R03-01,R03,MAJOR,"Overdispersion argument conflates extra-binomial variation with sampling; ""nearly all"" claim unsupported",closed_or_justified_by_verifier,,review_R03.md
+R03-02,R03,MAJOR,"Variance-share derivation (normal MAE conversion; weighting; no CI) fragile; ""at least half"" not justified",fixed_pending_verification_v2,,review_R03.md
+R03-03,R03,MAJOR,1 pp / 10% margin arbitrary and inconsistent with 4.6 pp MDC; add standardised revisions,closed_or_justified_by_verifier,,review_R03.md
+R03-04,R03,MAJOR,Revision rate conditional on survival; withdrawn cells (5.3%) omitted from combined instability (~6.9%),closed_or_justified_by_verifier,,review_R03.md
+R03-05,R03,MAJOR,Correlates model (VB) intervals too narrow; non-robust ORs; exposure and period confounded; separation,closed_or_justified_by_verifier,,review_R03.md
+R03-06,R03,MODERATE,Dependence/effective n; 30 clusters; percentile CIs near zero; no kappa CI or leave-one-country-out,closed_or_justified_by_verifier,,review_R03.md
+R03-07,R03,MODERATE,MDC uses observed p (biased low near 0) and median across heterogeneous cells; 16.3% not compared with 5% null,closed_or_justified_by_verifier,,review_R03.md
+R03-08,R03,MODERATE,Forecast-floor/sampling reasoning contradicted by mean-of-3 being worse than persistence,closed_or_justified_by_verifier,,review_R03.md
+R03-09,R03,MODERATE,H2 follows mechanically from H1; no equivalence margin; recent targets barely revised; Holm family,closed_or_justified_by_verifier,,review_R03.md
+R03-10,R03,MODERATE,Trend flags anti-conservative (phi 2.1); kappa dominated by none-none; overreach to decisions,closed_or_justified_by_verifier,,review_R03.md
+R03-11,R03,MODERATE,Table S1/protocol mismatch (D8-D9 untimestamped; model changes labelled as precision); review-stage analyses unlisted,closed_or_justified_by_verifier,,review_R03.md
+R03-12,R03,MODERATE,Causal/mechanistic language (resubmission; EUCAST; exposure) not supported by aggregate data,closed_or_justified_by_verifier,,review_R03.md
+R03-13,R03,MINOR,Missing A1 quantiles in text; unpaired MAE CIs quoted in Abstract,closed_or_justified_by_verifier,,review_R03.md
+R03-14,R03,MINOR,Bootstrap p-value method/seed policy/29 vs 30 clusters unexplained,fixed_pending_verification_v2,,review_R03.md
+R04-01,R04,MODERATE,H2 null has no equivalence margin; bootstrap p-values have 1/2000 resolution and Holm result is Monte-Carlo fragile,closed_or_justified_by_verifier,,review_R04.md
+R04-02,R04,MODERATE,Real-time vintage uses last version of multi-version years; S1 not applied to forecasting; release suffix parsing fragile,closed_or_justified_by_verifier,,review_R04.md
+R04-03,R04,MODERATE,Forecast set and M6 pool conditioned on target availability; R3 reuse not identical for M6,closed_or_justified_by_verifier,,review_R04.md
+R04-04,R04,MODERATE,Unequal tuning budgets; GBM scored as 10-seed ensemble; grid-edge and regime-specific configs confound R2-R1,closed_or_justified_by_verifier,,review_R04.md
+R04-05,R04,MODERATE,Bootstrap clusters only by country; release/year dependence ignored; ~30 clusters percentile CIs,closed_or_justified_by_verifier,,review_R04.md
+R04-06,R04,MODERATE,Trend reclassification near-trivial by construction; direction from OLS slope not CA statistic (8 sign mismatches),closed_or_justified_by_verifier,,review_R04.md
+R04-07,R04,MODERATE,VB mixed model over-confident (146 events); Discussion relies on non-robust P. aeruginosa association,closed_or_justified_by_verifier,,review_R04.md
+R04-08,R04,MODERATE,Test lock is a CLI convention; post hoc unadjusted analyses on test predictions contradict evaluated once,closed_or_justified_by_verifier,,review_R04.md
+R04-09,R04,MODERATE,Sampling-noise section: significance share is power-driven; target floor biased and not persistence floor; MDC approximations,closed_or_justified_by_verifier,,review_R04.md
+R04-10,R04,MINOR,Prediction intervals additive homoscedastic unbounded; coverage not conditional; WIS only for R1,fixed_pending_verification_v2,,review_R04.md
+R04-11,R04,MINOR,Series with gaps treated as annual; ARIMA AIC compared across differencing orders,fixed_pending_verification_v2,,review_R04.md
+R04-12,R04,MINOR,Withdrawn conflates withdrawal and suppression; ties in top-5 ranking,closed_or_justified_by_verifier,,review_R04.md
+R04-13,R04,MINOR,Unrecorded deviations from pre-registration (M6 GLMM to EB; M7 country; M3 window; tuning budget; EPS smoothing; seed aggregation),closed_or_justified_by_verifier,,review_R04.md
+R04-14,R04,MINOR,Unit tests do not test leakage by perturbation or WIS/MDC/Holm/R3 identity,fixed_pending_verification_v2,,review_R04.md
+R05-01,R05,MAJOR,Pooled 1.6% hides systematic downward revision pocket in P. aeruginosa pip-taz and combined groups (24-26% >1pp for 2014-2020; 10% threshold exceeded; all 47 large pip-taz revisions negative),closed_or_justified_by_verifier,,review_R05.md
+R05-02,R05,MAJOR,Revisions occur at two release events (2019 and 2021; 75% of >1pp revisions); low later rates reflect ECDC extraction practice; years-since-first-release is confounded with events,closed_or_justified_by_verifier,,review_R05.md
+R05-03,R05,MAJOR,Withdrawn cells are administrative: suppression threshold rose from 10 to 20 in 2021 release and two S. pneumoniae groups discontinued; S3 sensitivity vacuous; n 10-19 cells excluded from primary (3.2% >1pp CI 0-9.5%),closed_or_justified_by_verifier,,review_R05.md
+R05-04,R05,MAJOR,Snapshot validity not demonstrated; duplicate versions (2021 V1=V2; CURRENT=2023); 2018 V2 drops 389 cells present in V1; need spot-check against published reports,closed_or_justified_by_verifier,,review_R05.md
+R05-05,R05,MAJOR,FWD-AMR replication is effectively one re-extraction event (2020->2021 changed 0 cells); 228 dropped cells unreported; cannot establish generalisation,closed_or_justified_by_verifier,,review_R05.md
+R05-06,R05,MODERATE,Absolute 1 pp margin only; add relative revisions SE-scaled isolate-weighted and per-country results (ES 5.6% IT 4.4% EL 3.9%),closed_or_justified_by_verifier,,review_R05.md
+R05-07,R05,MODERATE,Mixed model misspecified (group x release-event mechanism) and unstable across specifications; replace with stratified estimates,closed_or_justified_by_verifier,,review_R05.md
+R05-08,R05,MODERATE,First-isolate rule and cross-country sampling/testing bias asserted not checked; stable does not mean representative; use stable not reliable,closed_or_justified_by_verifier,,review_R05.md
+R05-09,R05,MODERATE,Trend agreement dominated by null class (68%); among non-null assessments 2% change; Cochran-Armitage ignores overdispersion,closed_or_justified_by_verifier,,review_R05.md
+R05-10,R05,MODERATE,Generalisation overstated: first-release years 2014-2020 give 2.5% vs 0.3% for 2021-2024; recent stability rests on no re-extraction since 2021,closed_or_justified_by_verifier,,review_R05.md
+R05-11,R05,MINOR,Subgroup rates lack intervals/multiplicity control; boundary CIs near zero,closed_or_justified_by_verifier,,review_R05.md
+R05-12,R05,MINOR,Terminology errors: CURRENT not current; <10 threshold statement wrong for latest; withdrawn/suppressed/discontinued conflated,closed_or_justified_by_verifier,,review_R05.md
+R06-01,R06,MAJOR,Recommended binomial CIs/MDC are a trivial transform of published n and p and are too narrow given own dispersion (median 2.1); no comparison with a simple binomial-CI baseline; no empirical alternative,closed_or_justified_by_verifier,,review_R06.md
+R06-02,R06,MAJOR,Stability (76% identical cells) may reflect Atlas not re-extracting historical years; no per-release re-extraction evidence so 'revision' vs 'not re-pulled' unidentified,closed_or_justified_by_verifier,,review_R06.md
+R06-03,R06,MAJOR,2030-target framing and multi-year-average advice are untested; 2019 baseline-year revision and target-relevant pairs not reported,fixed_pending_verification_v2,,review_R06.md
+R06-04,R06,MAJOR,Withdrawn-cell check not operational (no flag/tool/list); withdrawals (5.3%) excluded from decision agreement analyses; causes undescribed,fixed_pending_verification_v2,,review_R06.md
+R06-05,R06,MAJOR,Variance share spans 50% to 'nearly all'; 16.3% distinguishable is a power statement not a noise share; mean-absolute-change approximation unsafe; no GLMM decomposition,closed_or_justified_by_verifier,,review_R06.md
+R06-06,R06,MODERATE,Absolute 1 pp revision threshold unsuitable for low-prevalence combinations; need relative/prevalence-stratified revision,closed_or_justified_by_verifier,,review_R06.md
+R06-07,R06,MODERATE,Cells n<10 excluded so small countries needing MDC most are missing; share of suppressed cells and undetectable lines not reported,closed_or_justified_by_verifier,,review_R06.md
+R06-08,R06,MODERATE,"No adoption cost, worked example or MDC lookup by n and p; MDC computed at observed p and assumes equal n",closed_or_justified_by_verifier,,review_R06.md
+R06-09,R06,MODERATE,'Reliable' used for between-release stability only; decision rules examined are not real national rules; no guideline-threshold crossing analysis,closed_or_justified_by_verifier,,review_R06.md
+R06-10,R06,MODERATE,Forecasting section of limited practitioner value; COVID-confounded test period; sampling floor (1.35 pp) vs persistence error (3.0 pp) contradicts 'nothing predictable' reading,closed_or_justified_by_verifier,,review_R06.md
+R06-11,R06,MINOR,Repository DOI placeholder; no reusable recipe for withdrawn-cell diff or CI/MDC calculator,closed_or_justified_by_verifier,,review_R06.md
+R07-01,R07,MAJOR,Headline reliability averages over strata: two P. aeruginosa groups hold 66% of >1 pp revisions and 15-26% of their cells exceed 1 pp (above the 10% threshold); S7 headline set omits them,closed_or_justified_by_verifier,,review_R07.md
+R07-02,R07,MAJOR,H2 is bounded by H1 (|MAE_R3-MAE_R1| <= mean target revision 0.053 pp) and has no equivalence margin; the null cannot fail,closed_or_justified_by_verifier,,review_R07.md
+R07-03,R07,MAJOR,No model more accurate than persistence is a significance statement; blends/n-aware shrinkage beat it in test period (-0.08 to -0.11 pp); GBM at grid edges; dev-to-test gap; regime-dependent,fixed_pending_verification_v2,,review_R07.md
+R07-04,R07,MODERATE,Unweighted MAE dominated by smallest-n quartile (49% of error); n-weighted ordering of GBM vs persistence flips; constant-width unclipped intervals,closed_or_justified_by_verifier,,review_R07.md
+R07-05,R07,MODERATE,Latest release as truth has 0-4 years exposure for test/external targets; revision probability rises with age; control with >=6y exposure targets given for persistence only,closed_or_justified_by_verifier,,review_R07.md
+R07-06,R07,MODERATE,1 pp absolute margin unjustified; margin curve relative and SE-unit revisions; withdrawals (498; 6.9% if counted) outside headline,closed_or_justified_by_verifier,,review_R07.md
+R07-07,R07,MODERATE,Cochran-Armitage 4-year: real-time window already includes pre-v revisions; proxy gives 1.4% change and 4.3% among trending windows; ignores overdispersion; kappa inflated by 68% no-trend,closed_or_justified_by_verifier,,review_R07.md
+R07-08,R07,MODERATE,One-year horizon only; persistence control at h=2-4 shows same null but other models untested,closed_or_justified_by_verifier,,review_R07.md
+R07-09,R07,MINOR,76.3% equal-to-first-release is a floating-point artefact (about 90% within 1e-6 pp),closed_or_justified_by_verifier,,review_R07.md
+R07-10,R07,MINOR,Logit transform immaterial (raw vs logit trend MAE 3.349 vs 3.349); report to pre-empt objection,fixed_pending_verification_v2,,review_R07.md
+R07-11,R07,MINOR,Sampling variance share bracket (50% to ~100%) is uninformative; MDC is a floor because n<10 cells suppressed,closed_or_justified_by_verifier,,review_R07.md
+NEW-R1-01,R1-verify,MODERATE,see verification_R01_R07.md,fixed_pending_verification_v2,,verification_R01_R07.md
+NEW-R1-02,R1-verify,MODERATE,see verification_R01_R07.md,fixed_pending_verification_v2,,verification_R01_R07.md
+NEW-R1-03,R1-verify,MODERATE,see verification_R01_R07.md,fixed_pending_verification_v2,,verification_R01_R07.md
+NEW-R1-04,R1-verify,MODERATE,see verification_R01_R07.md,fixed_pending_verification_v2,,verification_R01_R07.md
+NEW-R1-05,R1-verify,MINOR,see verification_R01_R07.md,fixed_pending_verification_v2,,verification_R01_R07.md
+NEW-R1-06,R1-verify,MINOR,see verification_R01_R07.md,fixed_pending_verification_v2,,verification_R01_R07.md
+NEW-R1-07,R1-verify,MINOR,see verification_R01_R07.md,fixed_pending_verification_v2,,verification_R01_R07.md
+NEW-R1-08,R1-verify,MINOR,see verification_R01_R07.md,fixed_pending_verification_v2,,verification_R01_R07.md

@@ -103,9 +103,8 @@ def test_wis_and_holm_and_mdc():
     assert float(S.wis(d).iloc[0]) == pytest.approx((0.1 * 2 + 0.025 * 4) / 2.5)
     adj = S.holm([0.01, 0.04, 0.03])
     assert list(np.round(adj, 3)) == [0.03, 0.06, 0.06]
-    from scipy.stats import norm
-    mdc = 100 * (norm.ppf(.975) + norm.ppf(.8)) * np.sqrt(2 * .1 * .9 / 100)
-    assert mdc == pytest.approx(11.88, abs=0.05)
+    from amrrev.statistics.power import mdc as _mdc
+    assert 0.11 < _mdc(0.1, 100) < 0.16
 
 def test_r3_equals_r1_point_forecasts_for_series_models():
     w = synth_w()
@@ -114,3 +113,21 @@ def test_r3_equals_r1_point_forecasts_for_series_models():
         b = FC.forecast_origin(w, 2019, "R3", md, FC.GRIDS[md][0]).set_index(["country", "group"]).pred
         common = a.index.intersection(b.index)
         assert np.allclose(a[common], b[common])
+
+def test_mdc_has_nominal_power_by_simulation():
+    from scipy.stats import norm
+    rng = np.random.default_rng(1); n, p = 200, 0.2
+    from amrrev.statistics.power import mdc as _mdc
+    mdc = _mdc(p, n)
+    a = rng.binomial(n, p, 4000) / n; b = rng.binomial(n, p + mdc, 4000) / n
+    pp = (a + b) / 2; z = (b - a) / np.sqrt(pp * (1 - pp) * 2 / n)
+    assert 0.74 < float((np.abs(z) > 1.96).mean()) < 0.86
+
+def test_no_leakage_from_future_releases():
+    w = synth_w(); w2 = w.copy()
+    fut = w2.v > 2019
+    w2.loc[fut, "n_r"] = (w2.loc[fut, "n_tested"] * 0.9).round()   # corrupt all later releases
+    a = FC.forecast_origin(w, 2019, "R1", "M3_lintrend", {"k": 5}).set_index(["country", "group"]).pred
+    hist_a, _ = FC.series_from(w, 2019, 2019); hist_b, _ = FC.series_from(w2, 2019, 2019)
+    for k in hist_a:
+        assert np.allclose(hist_a[k], hist_b[k])   # training inputs for origin 2019 are unaffected by later releases

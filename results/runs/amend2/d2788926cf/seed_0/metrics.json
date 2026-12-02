@@ -26,26 +26,26 @@
       "hi": 0.19095077312196695
     },
     "latest_data_year": 2025,
-    "mdc_median_pp": 4.599831864951807,
+    "mdc_median_pp": 5.421753532788705,
     "mdc_iqr": [
-      2.1842730423973564,
-      8.855059284379763
+      2.603874124027271,
+      10.847655111141542
     ],
     "mdc_by_pathogen": {
-      "Acinetobacter spp.": 8.926314628399032,
-      "Enterococcus faecalis": 2.8374584488855343,
-      "Enterococcus faecium": 7.523069319356408,
-      "Escherichia coli": 2.1549689344230973,
-      "Klebsiella pneumoniae": 4.412683450348953,
-      "Pseudomonas aeruginosa": 5.6700975518885,
-      "Staphylococcus aureus": 3.2192090902084347,
-      "Streptococcus pneumoniae": 5.19455147165759
+      "Acinetobacter spp.": 14.47932163111857,
+      "Enterococcus faecalis": 4.885365459025898,
+      "Enterococcus faecium": 8.503892263427645,
+      "Escherichia coli": 2.3400460681383266,
+      "Klebsiella pneumoniae": 4.763962710486184,
+      "Pseudomonas aeruginosa": 6.383381230434965,
+      "Staphylococcus aureus": 3.414616480444753,
+      "Streptococcus pneumoniae": 5.911921297198932
     },
     "mdc_by_n_quartile": {
-      "Q1 (smallest)": 13.670106742543163,
-      "Q2": 6.661779616763173,
-      "Q3": 3.8039269551831234,
-      "Q4 (largest)": 1.587595603512887
+      "Q1 (smallest)": 18.37730879678663,
+      "Q2": 7.673844784405947,
+      "Q3": 4.106699290057959,
+      "Q4 (largest)": 1.6576130367765598
     },
     "n_cells_latest_year": 855
   },
@@ -170,5 +170,5 @@
       "kappa": 0.9887169322253565
     }
   },
-  "runtime_s": 28.136011123657227
+  "runtime_s": 28.634250164031982
 }
