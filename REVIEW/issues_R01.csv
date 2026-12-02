@@ -1,0 +1,13 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+R01-01,R01,MAJOR,"Reliability equated with between-release stability; within-series discontinuities (EUCAST breakpoint/I redefinition) not examined",open,,review_R01.md
+R01-02,R01,MAJOR,"Withdrawn cells (5.3%; 69% S. pneumoniae) unexplained; possible relabelling artefact; survivorship in stability claim",open,,review_R01.md
+R01-03,R01,MAJOR,"1 pp margin and 10% H1 threshold not clinically anchored; absolute pp ignores prevalence; need relative and threshold-crossing outcomes",open,,review_R01.md
+R01-04,R01,MAJOR,"P. aeruginosa revision driver untested; need by-antimicrobial-group and combined-resistance breakdown; mechanism speculation; first-isolate rule mechanism",open,,review_R01.md
+R01-05,R01,MODERATE,"%R meaning not stated; 'sampling variation' framing loose given near-census coverage; 16.3% vs 5% null",open,,review_R01.md
+R01-06,R01,MODERATE,"%R analysed but 2030 EU targets use BSI incidence; policy-relevant indicator not examined",open,,review_R01.md
+R01-07,R01,MODERATE,"Trend emulation not aligned to ECDC method; kappa inflated by no-trend class; need agreement among significant trends",open,,review_R01.md
+R01-08,R01,MODERATE,"Forecasting section adds little clinical meaning; COVID test years; no relative or decision metric",open,,review_R01.md
+R01-09,R01,MODERATE,"Coverage change, small-n countries and country-level heterogeneity not examined",open,,review_R01.md
+R01-10,R01,MODERATE,"Pre-registration overstated (self-registered, same-week, amendment post hoc) and key recommendation rests on post hoc analyses",open,,review_R01.md
+R01-11,R01,MINOR,"Undefined groups, I category post-2019, first-isolate rule; 'real time' lag unclear",open,,review_R01.md
+R01-12,R01,MINOR,"Operational advice 'use first release without waiting' too strong for study design",open,,review_R01.md
