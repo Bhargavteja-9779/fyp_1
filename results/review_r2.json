@@ -1,0 +1,143 @@
+{
+ "big_breakdown": [
+  {
+   "grp": "P. aeruginosa combined resistance",
+   "n_changed": true,
+   "dir": "down",
+   "n": 26
+  },
+  {
+   "grp": "P. aeruginosa combined resistance",
+   "n_changed": true,
+   "dir": "up",
+   "n": 23
+  },
+  {
+   "grp": "P. aeruginosa piperacillin\u2013tazobactam",
+   "n_changed": false,
+   "dir": "down",
+   "n": 10
+  },
+  {
+   "grp": "P. aeruginosa piperacillin\u2013tazobactam",
+   "n_changed": true,
+   "dir": "down",
+   "n": 37
+  },
+  {
+   "grp": "all other groups",
+   "n_changed": false,
+   "dir": "down",
+   "n": 6
+  },
+  {
+   "grp": "all other groups",
+   "n_changed": false,
+   "dir": "up",
+   "n": 1
+  },
+  {
+   "grp": "all other groups",
+   "n_changed": true,
+   "dir": "down",
+   "n": 21
+  },
+  {
+   "grp": "all other groups",
+   "n_changed": true,
+   "dir": "up",
+   "n": 22
+  }
+ ],
+ "big_n_changed_share": 0.8835616438356164,
+ "n_big": 146,
+ "pip_down_share": 1.0,
+ "comb_down_share": 0.5306122448979592,
+ "pip_n_changed_share": 0.7872340425531915,
+ "n_episodes_country_pathogen_release": 63,
+ "n_episodes_country_release": 45,
+ "n_countries_with_big": 26,
+ "perm_max_group_share_obs": 0.26063829787234044,
+ "perm_p": 0.0004997501249375312,
+ "pa_big_countries": 26,
+ "pa_big_top_country_share": 0.12,
+ "dev_r2_minus_r1": {
+  "M1_persistence": {
+   "all": {
+    "n": 4203,
+    "diff": -0.01900693047679334,
+    "lo": -0.03944312477172471,
+    "hi": 0.0019291784910751139
+   },
+   "pa": {
+    "n": 853,
+    "diff": -0.032241511394270055,
+    "lo": -0.12885015844143613,
+    "hi": 0.05907311252372074
+   }
+  },
+  "M3_lintrend": {
+   "all": {
+    "n": 4203,
+    "diff": -0.006890880772203389,
+    "lo": -0.036569016958188746,
+    "hi": 0.031750957415379734
+   },
+   "pa": {
+    "n": 853,
+    "diff": 0.10185328278823448,
+    "lo": -0.08226522960007003,
+    "hi": 0.41009960592850103
+   }
+  },
+  "M6_eb_shrink": {
+   "all": {
+    "n": 4203,
+    "diff": -0.014133512460184145,
+    "lo": -0.032576704675557296,
+    "hi": 0.003181532327243563
+   },
+   "pa": {
+    "n": 853,
+    "diff": 0.003336399143036522,
+    "lo": -0.07096151021775189,
+    "hi": 0.07842205071503655
+   }
+  },
+  "M7_gbm": {
+   "all": {
+    "n": 4203,
+    "diff": -0.030888731923614913,
+    "lo": -0.05656130017988926,
+    "hi": -0.0013307281200774085
+   },
+   "pa": {
+    "n": 853,
+    "diff": -0.03662667680812591,
+    "lo": -0.12474587823070268,
+    "hi": 0.061356984015845516
+   }
+  }
+ },
+ "loader_equiv": {
+  "rows_new": 174926,
+  "rows_old_country": 174926,
+  "only_one": 0,
+  "max_abs_diff_pct": 0.0,
+  "empty_country_rows_dropped": 7
+ },
+ "release_labels": [
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ]
+}

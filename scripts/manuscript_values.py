@@ -160,3 +160,13 @@ V.update(vs_raw=c2(Z["var_share_raw"], 0), vs_z_robust=pct(Z["var_share_z_robust
 for k in ["zero", "noise_var_share", "noise_ratio", "noise_obs", "noise_exp", "pa_step_1920", "pa_step_range", "o3_dis_pct"]:
     V.pop(k, None)
 (R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
+
+# ---- values for review rounds R08–R13 (results/review_r2.json) ----
+Q = json.load(open(R / "review_r2.json"))
+dv = Q["dev_r2_minus_r1"]
+V.update(big_nchg_pct=pct(Q["big_n_changed_share"], 0), pip_nchg_pct=pct(Q["pip_n_changed_share"], 0), comb_down_pct=pct(Q["comb_down_share"], 0),
+         n_episodes=num(Q["n_episodes_country_pathogen_release"]), n_big_countries=num(Q["n_countries_with_big"]),
+         perm_p=f"{Q['perm_p']:.4f}", pa_big_countries=num(Q["pa_big_countries"]), pa_top_country=pct(Q["pa_big_top_country_share"], 0),
+         dev_max_all=f"{max(abs(v['all']['diff']) for v in dv.values()):.2f}",
+         dev_pa_range=f"{min(v['pa']['lo'] for v in dv.values()):.2f} to {max(v['pa']['hi'] for v in dv.values()):.2f}")
+(R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))

@@ -184,5 +184,15 @@
  "base19_gt1": "2",
  "base19_max": "4.1",
  "lin_raw": "3.50",
- "lin_logit": "3.51"
+ "lin_logit": "3.51",
+ "big_nchg_pct": "88",
+ "pip_nchg_pct": "79",
+ "comb_down_pct": "53",
+ "n_episodes": "63",
+ "n_big_countries": "26",
+ "perm_p": "0.0005",
+ "pa_big_countries": "26",
+ "pa_top_country": "12",
+ "dev_max_all": "0.03",
+ "dev_pa_range": "-0.13 to 0.41"
 }

@@ -15,23 +15,19 @@ def out(df, name):
 
 # Table 2: revision summary, primary and sensitivity analyses
 rows = []
-for tag, lab in [("main", "Primary (last version per year, n ≥ 10, 4-year window)"), ("S1", "S1 first version per year"),
-                 ("S3", "S3 include n < 10"), ("S5", "S5 5-year trend window"),
-                 ("S6", "S6 exclude countries with > 50% change in tested isolates"), ("S7", "S7 eight headline pathogen–drug combinations")]:
+for tag, lab in [("main", "Primary analysis"), ("S1", "SA1 first archived version per year"),
+                 ("S3", "SA3 include cells with < 10 isolates (identical; none published)"), ("S5", "SA5 five-year trend window"),
+                 ("S6", "SA6 exclude 12 countries with > 50% change in tested isolates"), ("S7", "SA7 eight headline pathogen–antimicrobial combinations")]:
     x = m[f"a1a3_{tag}"]; a = x["a1"]
-    rows.append({"Analysis": lab + (" (S4 = column > 2 pp)" if tag == "main" else ""), "Cells": a["n_cells"], "Median absolute revision (pp)": f"{a['median_abs']:.2f}",
-                 "99th percentile absolute revision (pp)": f"{a['p99_abs']:.2f}",
-                 "Cells revised > 1 pp, % (95% CI)": ci(a["share_gt1pp"], 1, True),
-                 "Cells revised > 5 pp, % (95% CI)": ci(a["share_gt5pp"], 2, True),
+    rows.append({"Analysis": lab, "Cells": a["n_cells"],
+                 "Revised > 1 pp, % (95% CI)": ci(a["share_gt1pp"], 1, True),
+                 "Revised > 2 pp (SA4), % (95% CI)": ci(a["share_gt2pp"], 1, True),
                  "Mean revision, pp (95% CI)": ci(a["mean_delta"], 3),
-                 "Trend assessments": x["a3"]["n"], "Reclassified, % (95% CI)": ci(x["a3"]["share_reclassified"], 1, True),
-                 "Kappa": f"{x['a3']['kappa']:.3f}"})
+                 "Trend class changed, % (95% CI)": ci(x["a3"]["share_reclassified"], 1, True)})
 s2 = m["a1a3_S2"]["s2_historical"]
-rows.append({"Analysis": "S2 historical data years 2000–2013 (2014 release vs latest)", "Cells": s2["n_cells"],
-             "Median absolute revision (pp)": f"{s2['median_abs']:.2f}", "99th percentile absolute revision (pp)": f"{s2['p99_abs']:.2f}",
-             "Cells revised > 1 pp, % (95% CI)": ci(s2["share_gt1pp"], 1, True),
-             "Cells revised > 5 pp, % (95% CI)": ci(s2["share_gt5pp"], 2, True),
-             "Mean revision, pp (95% CI)": ci(s2["mean_delta"], 3), "Trend assessments": "", "Reclassified, % (95% CI)": "", "Kappa": ""})
+rows.append({"Analysis": "SA2 data years 2000–2013 (2014 release vs latest)", "Cells": s2["n_cells"],
+             "Revised > 1 pp, % (95% CI)": ci(s2["share_gt1pp"], 1, True), "Revised > 2 pp (SA4), % (95% CI)": ci(s2["share_gt2pp"], 1, True),
+             "Mean revision, pp (95% CI)": ci(s2["mean_delta"], 3), "Trend class changed, % (95% CI)": "not assessed"})
 out(pd.DataFrame(rows), "table2_revisions")
 
 # Table 3: A2 mixed model
@@ -68,7 +64,7 @@ for sp in ["test", "external"]:
                      "Model − persistence (R1), pp (95% CI)": "reference" if mp is None else f"{mp['diff']:.2f} ({mp['lo']:.2f} to {mp['hi']:.2f})",
                      "RMSE R2, pp": f"{r2.rmse:.2f}",
                      "RMSE R1, pp": f"{r1.rmse:.2f}", "Seed SD of MAE R1": f"{r1.mae_seed_sd:.3f}", "WIS R1": f"{r1.wis:.2f}", "80% PI coverage R1": f"{r1.cov80:.2f}", "95% PI coverage R1": f"{r1.cov95:.2f}"})
-out(pd.DataFrame(rows), "table4_forecasting")
+out(pd.DataFrame(rows), "tableS6_forecasting")
 print("tables written")
 
 # Table 5: amendment v2
@@ -86,7 +82,7 @@ rows = [
  {"Analysis": "Year-on-year changes distinguishable from noise (z-test, 5%)", "Result": f"{ci(u4['share_changes_significant'], 1, True)} %"},
  {"Analysis": f"Minimum detectable change, data year {u4['latest_data_year']} (median, IQR, pp)", "Result": f"{u4['mdc_median_pp']:.1f} ({u4['mdc_iqr'][0]:.1f} to {u4['mdc_iqr'][1]:.1f})"},
 ]
-out(pd.DataFrame(rows), "table5_amendment")
+out(pd.DataFrame(rows), "table4_decisions_sampling")
 
 # Table 1: data overview by data year (from the primary revision table in results/)
 import glob, yaml
@@ -137,3 +133,11 @@ for n_ in (20, 50, 100, 200, 500, 1000, 2000):
         r[f"p = {int(100*p_)}%: binomial / overdispersed (pp)"] = f"{100*_mdc(p_, n_):.1f} / {100*_mdc(p_, n_, phi=phi):.1f}"
     rows.append(r)
 out(pd.DataFrame(rows), "tableS5_mdc_lookup")
+
+
+# Supplementary Table S7: large revisions by group, change in tested isolates and direction; S8 release mapping
+Q = json.load(open(ROOT / "results/review_r2.json"))
+bt = pd.DataFrame(Q["big_breakdown"]).rename(columns={"grp": "Group", "n_changed": "Number tested changed", "dir": "Direction", "n": "Revisions > 1 pp"})
+bt["Number tested changed"] = bt["Number tested changed"].map({True: "yes", False: "no"})
+out(bt, "tableS7_large_revisions")
+out(pd.DataFrame({"Release label (latest data year)": Q["release_labels"], "Year the corresponding ECDC annual data were published": [y + 1 for y in Q["release_labels"]]}), "tableS8_release_labels")

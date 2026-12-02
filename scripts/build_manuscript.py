@@ -12,12 +12,11 @@ ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "manuscript/source/manuscript.md"; OUT = ROOT / "manuscript/build"; OUT.mkdir(parents=True, exist_ok=True)
 V = json.load(open(ROOT / "results/manuscript_values.json"))
 REFS = json.load(open(ROOT / "manuscript/references/formatted.json"))
-TABLES = [("Table 1", "table1_data", "EARS-Net cells by data year in the first release (at least 10 tested isolates). Cells absent from the latest release are counted here but excluded from revision estimates."),
-          ("Table 2", "table2_revisions", "Revisions of EARS-Net resistance percentages between first and latest release: primary and sensitivity analyses. CI, 95% confidence interval from resampling countries (2,000 replicates); pp, percentage points."),
-          ("Table 3", "table3_revision_by_group", "Percentage of cells revised by more than 1 percentage point between first and latest release, by pathogen–antimicrobial group and period of data year. Confidence intervals (resampling countries) are shown where at least five cells were revised. Groups are ordered by the 2014–2020 percentage."),
-          ("Table 4", "table4_forecasting", "One-year-ahead forecast accuracy under real-time (R1) and revised (R2) data. MAE, mean absolute error; RMSE, root mean squared error; SD, standard deviation; WIS, weighted interval score; PI, prediction interval. The paired difference R2 − R1 is computed on forecasts present in both regimes and therefore need not equal the difference of the unpaired means shown."),
-          ("Table 5", "table5_amendment", "Decision-level stability, replication in FWD-AMR and sampling variation (amendment analyses).")]
-FIGS = ["fig1_design", "fig2_revisions", "fig3_forecast_mae", "fig4_trend_flags", "fig5_noise_and_paired"]
+TABLES = [("Table 1", "table1_data", "First-release cells by data year (at least 10 tested isolates). Withdrawn cells are counted here but excluded from revision estimates."),
+          ("Table 2", "table2_revisions", "Revisions of EARS-Net resistance percentages between first and latest release: primary and pre-specified sensitivity analyses (SA). CI, 95% confidence interval from resampling countries; pp, percentage points; trend class change from Cochran–Armitage classification of four-year windows."),
+          ("Table 3", "table3_revision_by_group", "Percentage of cells revised by more than 1 percentage point, by pathogen–antimicrobial group and period of data year (added after the primary results). Confidence intervals (resampling countries) where at least five cells were revised."),
+          ("Table 4", "table4_decisions_sampling", "Stability of map classes and country rankings, replication in the food- and waterborne stream, and sampling variation (amendment analyses).")]
+FIGS = ["fig1_design", "fig2_revisions", "fig3_noise_and_paired"]
 
 def fill(text):
     missing = sorted({k for k in re.findall(r"\{\{(\w+)\}\}", text) if k not in V})

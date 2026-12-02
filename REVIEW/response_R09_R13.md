@@ -1,0 +1,18 @@
+# Response to internal reviews R09–R13 (R08 pending)
+New analyses: scripts/review_r2_analyses.py -> results/review_r2.json (post hoc, Table S1).
+
+**Restructuring (R10-01, R09-11, R09-09, R09-10, R13-06/07):** main text now has five short results sections; forecasting details (old Table 4, Figure 3) and trend-flag figure moved to Supplementary Table S6 and Figures S1–S2; FWD-AMR replication reduced to one sentence; abstract 286 words; Table 2 narrowed; figures renumbered (Fig 3 = MDC + paired forecast differences with drawn ±0.1 pp margin); TIFFs saved as RGB; Wilson intervals added to Fig 2B; legends extended (denominators, reference scale).
+
+**Terminology (R09-02, R09-03, R09-04, R09-13, R10-04, R10-10):** "pre-specified" replaces "pre-registered"; "first-release vs latest" replaces "real time"; definitions block (Section 2.3) for cell/estimate/indicator/revision/withdrawal; sensitivity analyses renamed SA1–SA7 to avoid clashes with supplementary numbering; release-label mapping (Supplementary Table S8).
+
+**Abstract and claims (R13-01..05, R13-08, R10-02, R09-05, R09-15, R11-05, R11-12):** abstract gives retained, withdrawn and worst-case figures; both trend denominators; forecasting result with 8/12 worse; H1/H2 defined in the Introduction; recent-stability caveat; "sampling matters more than revision" comparisons removed; a concrete decision rule (treat a change as a signal only above its minimum detectable change) added.
+
+**Mechanism and post hoc finding (R11-02, R11-04, R11-08, R10-07, R09-12, R09-17):** large revisions tabulated by change in tested isolates and direction (Supplementary Table S7); 63 revision episodes; permutation test for the P. aeruginosa concentration (p = 0.0005), spread across 26 countries; mechanism language reduced to "consistent with"; step sentence corrected (2019–2020 was the largest piperacillin–tazobactam step).
+
+**Forecasting (R11-03, R10-06):** first-release vs revised comparison on 2016–2020 targets exposed to the revision events (max |difference| 0.03 pp; P. aeruginosa intervals −0.13 to 0.41 pp); expectation by construction stated.
+
+**Integrity (R12-01..08):** Generative AI statement lists every AI use including simulated internal reviews, and the Methods state that internal reviews were AI-generated, not journal peer review; Table S1 timing statements corrected (D1–D7 in protocol, D8–D18 only in Table S1; D6 timing caveat); pre-specified region subgroup reported with the UN-geoscheme deviation (D17); loader change and equivalence check (D18, 0 cells differ); similarity check re-run on the final text (6 shared 8-grams, organisation names) with its scope stated in REVIEW/similarity_report.md; claim-level citation check launched (manuscript/references/claim_check.csv); withdrawn-cell file now lists identifiers and causes only, without withdrawn values. Model/version of the AI tool and the ECDC reuse wording remain author items (AUTHOR_VERIFICATION_CHECKLIST.md).
+
+**Citations (R09-07, R09-08, R02-06):** EUCAST mechanism claim reduced and P. aeruginosa-specific breakpoint statement removed; introductory list of change mechanisms no longer cited to unsupporting refs; Högberg used only for national consumption/stewardship targets; OECD report removed; 'single data version' claim reworded as 'do not report which data version'; Karagiannidou used for testing practice; Sarhan limited to GLASS reporting variation. Reference count 43 (benchmark median 42).
+
+**Not changed:** placeholders for author-only items (R09-14, R10-08, R11-11) remain and are listed in the author checklist; quasi-binomial trend test (R10-05 optional) not added — limitation retained.

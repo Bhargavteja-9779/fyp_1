@@ -47,7 +47,11 @@ big = int((prim.delta.abs() > 1).sum())
 resid = r1["withdrawn_causes"]["other"] - r1["withdrawn_other_by_group_top"].get("Streptococcus pneumoniae|Penicillins", 0)
 out["worst_case_excl_admin_and_spn"] = float((big + resid) / (len(prim) + resid))
 # 5 withdrawn cell list (for users)
-wd = first[first.delta.isna()][["country", "group", "t", "n_tested_first", "pct_r_first"]].rename(columns={"t": "data_year"})
+wd = first[first.delta.isna()][["country", "group", "t", "n_tested_first"]].rename(columns={"t": "data_year"})
+latest_groups = set(w[w.v == lat].group.unique())
+wd["cause"] = np.select([~wd.group.isin(latest_groups), wd.n_tested_first < 20, wd.group == "Streptococcus pneumoniae|Penicillins"],
+                        ["group discontinued", "below publication threshold of 20 isolates (from 2021 release)", "measure changed to non-wild-type percentage"], "other")
+wd = wd.drop(columns="n_tested_first")  # identifiers and cause only; withdrawn values are not republished
 wd.to_csv(ROOT / "supplementary/withdrawn_cells.csv", index=False)
 out["withdrawn_list_rows"] = int(len(wd))
 # 6 baseline year 2019 revisions for headline combinations relevant to targets

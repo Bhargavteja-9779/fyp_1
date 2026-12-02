@@ -26,7 +26,10 @@ def run(exp, **kv):
 
 def save(fig, name):
     fig.savefig(FIG / f"{name}.png", dpi=300, bbox_inches="tight")
-    fig.savefig(FIG / f"{name}.tiff", dpi=300, bbox_inches="tight", pil_kwargs={"compression": "tiff_lzw"})
+    import io
+    from PIL import Image
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=300, bbox_inches="tight"); buf.seek(0)
+    Image.open(buf).convert("RGB").save(FIG / f"{name}.tiff", compression="tiff_lzw", dpi=(300, 300))
     plt.close(fig)
 
 def fig_revisions():
@@ -39,7 +42,10 @@ def fig_revisions():
     ax[0].set_yscale("log"); ax[0].set_xlabel("Revision of %R, latest − first release (pp)"); ax[0].set_ylabel("Cells (log scale)")
     ax[0].axvspan(-1, 1, color="#e6e6e6", zorder=0); ax[0].set_title("A", loc="left", fontweight="bold")
     by = pd.DataFrame(m["a1_by_pathogen"]).sort_values("share_gt1pp")
-    ax[1].barh(by.pathogen.str.replace(" spp.", ""), 100 * by.share_gt1pp, color=C[0], height=0.6)
+    from statsmodels.stats.proportion import proportion_confint
+    k_ = (by.share_gt1pp * by.n).round(); lo_, hi_ = proportion_confint(k_, by.n, method="wilson")
+    ax[1].barh(by.pathogen.str.replace(" spp.", ""), 100 * by.share_gt1pp, color=C[0], height=0.6,
+               xerr=[100 * (by.share_gt1pp - lo_), 100 * (hi_ - by.share_gt1pp)], error_kw=dict(ecolor=INK2, lw=0.8))
     ax[1].set_xlabel("Cells revised by > 1 pp (%)"); ax[1].set_title("B", loc="left", fontweight="bold")
     ax[1].tick_params(axis="y", labelsize=6.5)
     for lbl in ax[1].get_yticklabels(): lbl.set_fontstyle("italic")
@@ -61,7 +67,7 @@ def fig_flags():
             ax.text(j, i, f"{int(mat[i, j]):,}", ha="center", va="center", color="white" if mat[i, j] > 300 else INK, fontsize=8)
     ax.set_xticks(range(3), order); ax.set_yticks(range(3), order)
     ax.set_xlabel("Trend class using latest release"); ax.set_ylabel("Trend class in real time")
-    save(fig, "fig4_trend_flags")
+    save(fig, "figS2_trend_flags")
 
 if __name__ == "__main__":
     fig_revisions(); fig_flags()
@@ -85,7 +91,7 @@ def fig_forecast():
         ax.set_xlabel("Mean absolute error (percentage points)"); ax.set_title(title, loc="left", fontsize=8, fontweight="bold")
     h, l = axs[0].get_legend_handles_labels()
     fig.legend(h, l, frameon=False, fontsize=7, loc="upper center", ncol=2, bbox_to_anchor=(0.55, 1.06))
-    fig.tight_layout(); save(fig, "fig3_forecast_mae")
+    fig.tight_layout(); save(fig, "figS1_forecast_mae")
 
 def fig_noise_paired():
     m = json.load(open(ROOT / "results/metrics.json")); st = json.load(open(ROOT / "results/statistics.json"))
@@ -106,10 +112,10 @@ def fig_noise_paired():
     ax[1].axvline(0, color=INK2, lw=0.8)
     for xm in (-0.1, 0.1):
         ax[1].axvline(xm, color=INK2, lw=0.8, ls="--")
-    ax[1].text(0.1, -0.6, "±0.1 pp\nmargin", fontsize=6, color=INK2, ha="center", va="bottom"); ax[1].set_yticks(range(len(names)), list(names.values())); ax[1].invert_yaxis()
+    ax[1].set_xlim(-0.13, 0.13); ax[1].text(0.1, -0.55, "±0.1 pp margin", fontsize=6, color=INK2, ha="center", va="bottom"); ax[1].set_yticks(range(len(names)), list(names.values())); ax[1].invert_yaxis()
     ax[1].set_xlabel("Paired MAE difference, R2 − R1 (pp)"); ax[1].set_title("B", loc="left", fontweight="bold")
     ax[1].legend(frameon=False, fontsize=6.5, loc="upper center", bbox_to_anchor=(0.45, -0.22), ncol=2)
-    fig.tight_layout(); save(fig, "fig5_noise_and_paired")
+    fig.tight_layout(); save(fig, "fig3_noise_and_paired")
 
 if __name__ == "__main__":
     fig_forecast(); fig_noise_paired()

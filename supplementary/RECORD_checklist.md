@@ -4,8 +4,8 @@ Locations refer to sections of the manuscript. Items marked RECORD are the exten
 | Item | Recommendation (abbreviated) | Where addressed |
 |---|---|---|
 | 1 (a,b) | Design in title/abstract; informative abstract | Title; Abstract |
-| RECORD 1.1 | Type of data used | Title ("antimicrobial resistance surveillance estimates ... archived annual releases"); Abstract |
-| RECORD 1.2 | Geographic region and time frame | Title ("in Europe", "2014–2025"); Abstract |
+| RECORD 1.1 | Type of data used | Title ("antimicrobial resistance surveillance estimates", "archived EARS-Net releases"); Abstract |
+| RECORD 1.2 | Geographic region and time frame | Title ("data years 2014–2024"); Abstract (Europe) |
 | RECORD 1.3 | Linkage between databases | Not applicable (no linkage) |
 | 2 | Scientific background and rationale | Section 1 |
 | 3 | Objectives | Section 1, final paragraph |
@@ -22,7 +22,7 @@ Locations refer to sections of the manuscript. Items marked RECORD are the exten
 | 10 | Study size | Table 1; Section 3.1 |
 | 11 | Quantitative variables | Sections 2.3–2.8 |
 | 12 | Statistical methods | Sections 2.4–2.9 |
-| RECORD 12.1 | Extent of investigator access to database | Section 2.2 (public aggregated data, full access) |
+| RECORD 12.1 | Extent of investigator access to database | Section 2.2: public aggregated data retrieved through the Atlas web service; no access to isolate-level data |
 | RECORD 12.2 | Data cleaning methods | Section 2.3; code repository |
 | RECORD 12.3 | Linkage | Not applicable |
 | 13 | Participants (numbers at each stage) | Table 1; Section 3.1 (cells present/absent) |
@@ -33,8 +33,8 @@ Locations refer to sections of the manuscript. Items marked RECORD are the exten
 | 17 | Other analyses | Sections 3.2, 3.5, 3.6; Table 2 (sensitivity) |
 | 18 | Key results | Section 4, first paragraph |
 | 19 | Limitations | Section 4 |
-| RECORD 19.1 | Implications of using data not created for the research question | Section 4 (limitations) |
+| RECORD 19.1 | Implications of using data not created for the research question | Section 4, limitations paragraph: unpublished corrections, suppressed small cells, unidentifiable mechanisms |
 | 20 | Interpretation | Section 4 |
 | 21 | Generalisability | Section 4 |
 | 22 | Funding | Funding statement |
-| RECORD 22.1 | Accessibility of protocol, raw data, code | Data availability statement; repository |
+| RECORD 22.1 | Accessibility of protocol, raw data, code | Data availability statement (repository DOI to be inserted by the authors before submission) |
