@@ -10,7 +10,7 @@
   - Noise floor: only 16.3% of year-on-year changes distinguishable from sampling noise; median minimum detectable change 4.6 pp (13.7 pp in smallest-n quartile).
 - E.6 gate v1 passed (38 vs ref median 26.5); novelty iteration 1 = amendment v2.
 ## Running
-- Nothing.
+- Review rounds R01–R07 running as background subagents (outputs REVIEW/review_RNN.md + issues_RNN.csv). If lost on restart, relaunch them from MASTER_PROMPT J.4 roles with the common instructions (read only manuscript/build/manuscript_filled.md, tables, figures, supplementary, REVIEW/real_reviewer_patterns.md, code; never STATE/ or other REVIEW files).
 ## Next three actions
 1. Manuscript v0: manuscript/source/manuscript.md with {{placeholders}} → scripts/build_manuscript.py fills from results/*.json → DOCX. Frame: "sampling noise, not data revision, limits interpretation of annual country-level AMR surveillance".
 2. References: from literature/matrix.csv; verify each DOI via Crossref → manuscript/references/verification.csv. Scripts: style_lint.py, check_numbers.py, similarity_check.py.
