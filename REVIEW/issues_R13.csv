@@ -1,0 +1,11 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+R13-01,R13,MAJOR,"No tables or table captions in manuscript_filled.md although Tables 1-5 are cited",open,,manuscript/build/manuscript_filled.md
+R13-02,R13,MAJOR,"Abstract omits that 8/12 model-period comparisons were worse than persistence (underclaim)",open,,manuscript/build/manuscript_filled.md
+R13-03,R13,MAJOR,"Stability headline numbers use differing denominators (0.6% vs 2.0% trend; 1.6% vs 6.9% with withdrawals); abstract does not define",open,,manuscript/build/manuscript_filled.md
+R13-04,R13,MINOR,"H1/H2 used in Results but never defined in abstract or Introduction",open,,manuscript/build/manuscript_filled.md
+R13-05,R13,MINOR,"Stability since 2021 confounded with exposure time; caveat only in Fig 2C legend",open,,figures/fig2_revisions.png
+R13-06,R13,MINOR,"Fig 5A uses data year 2025 outside the 2014-2024 primary range; not signposted",open,,figures/fig5_noise_and_paired.png
+R13-07,R13,MINOR,"Legends of Fig 3/4/5B lack reference scale or denominators (sampling floor 1.35 pp; 2101; margin)",open,,figures/fig3_forecast_mae.png
+R13-08,R13,MINOR,"Claim that sampling variation matters more than revision is not tested on a common metric",open,,manuscript/build/manuscript_filled.md
+R13-09,R13,MINOR,"S. pneumoniae withdrawals (210 cells) called administrative though a %R series is lost",open,,manuscript/build/manuscript_filled.md
+R13-10,R13,MINOR,"Ranking decisions pre-registered but absent from abstract and figures",open,,manuscript/build/manuscript_filled.md

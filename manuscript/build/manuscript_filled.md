@@ -183,3 +183,106 @@ We thank the national surveillance networks and laboratories participating in EA
 34. Wolffram D, Abbott S, an der Heiden M, Funk S, Günther F, Hailer D, et al. Collaborative nowcasting of COVID-19 hospitalization incidences in Germany. PLoS Comput Biol. 2023;19(8):e1011394. doi:10.1371/journal.pcbi.1011394
 35. Mellor J, Tang ML, Finch E, Christie R, Polhill O, Overton CE, et al. An application of nowcasting methods: Cases of norovirus during the winter 2023/2024 in England. PLoS Comput Biol. 2025;21(2):e1012849. doi:10.1371/journal.pcbi.1012849
 36. Sarhan M, Koya SF, Tayler E, Amer H, Allegranzi B, Hutin Y. Implementation of GLASS-AMR: An assessment in WHO’s Eastern Mediterranean Region. Mass Gathering Medicine. 2025;4:100046. doi:10.1016/j.mgmed.2025.100046
+
+# Tables
+
+**Table 1.** EARS-Net cells by data year in the first release (at least 10 tested isolates). Cells absent from the latest release are counted here but excluded from revision estimates.
+
+|   Data year |   Countries |   Groups |   Cells |   Median tested isolates per cell |   Releases after first |
+|------------:|------------:|---------:|--------:|----------------------------------:|-----------------------:|
+|        2014 |          30 |       31 |     900 |                               352 |                     11 |
+|        2015 |          30 |       31 |     900 |                               377 |                     10 |
+|        2016 |          30 |       31 |     902 |                               439 |                      9 |
+|        2017 |          30 |       31 |     906 |                               454 |                      8 |
+|        2018 |          29 |       30 |     852 |                               489 |                      7 |
+|        2019 |          29 |       30 |     852 |                               458 |                      6 |
+|        2020 |          29 |       30 |     841 |                               424 |                      5 |
+|        2021 |          29 |       30 |     826 |                               512 |                      4 |
+|        2022 |          29 |       29 |     810 |                               518 |                      3 |
+|        2023 |          29 |       29 |     788 |                               503 |                      2 |
+|        2024 |          29 |       29 |     815 |                               584 |                      1 |
+
+
+**Table 2.** Revisions of EARS-Net resistance percentages between first and latest release: primary and sensitivity analyses. CI, 95% confidence interval from resampling countries (2,000 replicates); pp, percentage points.
+
+| Analysis                                                                    |   Cells |   Median absolute revision (pp) |   99th percentile absolute revision (pp) | Cells revised > 1 pp, % (95% CI)   | Cells revised > 5 pp, % (95% CI)   | Mean revision, pp (95% CI)   |   Trend assessments | Reclassified, % (95% CI)   |   Kappa |
+|:----------------------------------------------------------------------------|--------:|--------------------------------:|-----------------------------------------:|:-----------------------------------|:-----------------------------------|:-----------------------------|--------------------:|:---------------------------|--------:|
+| Primary (last version per year, n ≥ 10, 4-year window) (S4 = column > 2 pp) |    8894 |                               0 |                                     1.81 | 1.6 (1.1 to 2.2)                   | 0.17 (0.04 to 0.33)                | -0.022 (-0.038 to -0.007)    |                6578 | 0.6 (0.3 to 1.0)           |   0.987 |
+| S1 first version per year                                                   |    8894 |                               0 |                                     1.82 | 1.7 (1.2 to 2.2)                   | 0.17 (0.04 to 0.33)                | -0.023 (-0.040 to -0.008)    |                6578 | 0.6 (0.3 to 1.0)           |   0.987 |
+| S3 include n < 10                                                           |    8894 |                               0 |                                     1.81 | 1.6 (1.1 to 2.2)                   | 0.17 (0.04 to 0.33)                | -0.022 (-0.038 to -0.007)    |                6578 | 0.6 (0.3 to 1.0)           |   0.987 |
+| S5 5-year trend window                                                      |    8894 |                               0 |                                     1.81 | 1.6 (1.1 to 2.2)                   | 0.17 (0.04 to 0.33)                | -0.022 (-0.038 to -0.007)    |                6545 | 0.6 (0.3 to 0.9)           |   0.989 |
+| S6 exclude countries with > 50% change in tested isolates                   |    5387 |                               0 |                                     1.71 | 1.6 (1.0 to 2.3)                   | 0.17 (0.00 to 0.42)                | -0.015 (-0.034 to 0.002)     |                4069 | 0.5 (0.1 to 0.9)           |   0.988 |
+| S7 eight headline pathogen–drug combinations                                |    2501 |                               0 |                                     0.52 | 0.4 (0.0 to 1.0)                   | 0.04 (0.00 to 0.12)                | -0.000 (-0.011 to 0.008)     |                1800 | 0.7 (0.3 to 1.3)           |   0.986 |
+| S2 historical data years 2000–2013 (2014 release vs latest)                 |    7200 |                               0 |                                     4.21 | 3.3 (2.4 to 4.1)                   | 0.82 (0.38 to 1.31)                | -0.080 (-0.127 to -0.036)    |                     |                            |         |
+
+
+**Table 3.** Percentage of cells revised by more than 1 percentage point between first and latest release, by pathogen–antimicrobial group and period of data year. Confidence intervals (resampling countries) are shown where at least five cells were revised. Groups are ordered by the 2014–2020 percentage.
+
+| Pathogen–antimicrobial group                                                                                                     |   Cells 2014–2020 | Revised > 1 pp 2014–2020, % (95% CI)   |   Cells 2021–2024 |   Revised > 1 pp 2021–2024, % |
+|:---------------------------------------------------------------------------------------------------------------------------------|------------------:|:---------------------------------------|------------------:|------------------------------:|
+| Pseudomonas aeruginosa: Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems) |               188 | 26.1 (16.2 to 37.1)                    |               102 |                           0   |
+| Pseudomonas aeruginosa: PiperacillinTazobactam                                                                                   |               194 | 24.2 (14.4 to 34.8)                    |               115 |                           0   |
+| Enterococcus faecium: High-level gentamicin                                                                                      |               176 | 3.4 (0.6 to 7.4)                       |               103 |                           1   |
+| Acinetobacter spp.: Aminoglycosides                                                                                              |               177 | 2.8 (0.0 to 6.1)                       |               100 |                           1   |
+| Acinetobacter spp.: Fluoroquinolones                                                                                             |               178 | 2.8 (0.6 to 5.7)                       |               100 |                           1   |
+| Klebsiella pneumoniae: Fluoroquinolones                                                                                          |               205 | 2.4 (0.5 to 4.5)                       |               115 |                           0   |
+| Acinetobacter spp.: Combined resistance (fluoroquinolones, aminoglycosides and carbapenems)                                      |               177 | 1.7                                    |               100 |                           1   |
+| Klebsiella pneumoniae: Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)                 |               205 | 1.5                                    |               115 |                           0   |
+| Staphylococcus aureus: Meticillin (MRSA)                                                                                         |               207 | 1.4                                    |               115 |                           0.9 |
+| Acinetobacter spp.: Carbapenems                                                                                                  |               178 | 1.1                                    |               101 |                           1   |
+| Enterococcus faecalis: High-level gentamicin                                                                                     |               189 | 1.1                                    |               104 |                           0   |
+| Klebsiella pneumoniae: Aminoglycosides                                                                                           |               205 | 1.0                                    |               115 |                           0   |
+| Escherichia coli: Fluoroquinolones                                                                                               |               207 | 1.0                                    |               115 |                           0   |
+| Pseudomonas aeruginosa: Ceftazidime                                                                                              |               196 | 0.5                                    |               115 |                           0.9 |
+| Pseudomonas aeruginosa: Fluoroquinolones                                                                                         |               197 | 0.5                                    |               115 |                           0.9 |
+| Klebsiella pneumoniae: Third-generation cephalosporins                                                                           |               205 | 0.5                                    |               115 |                           0   |
+| Escherichia coli: Third-generation cephalosporins                                                                                |               207 | 0.0                                    |               115 |                           0   |
+| Escherichia coli: Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)                      |               207 | 0.0                                    |               115 |                           0   |
+| Escherichia coli: Carbapenems                                                                                                    |               201 | 0.0                                    |               115 |                           0   |
+| Escherichia coli: Aminopenicillins                                                                                               |               201 | 0.0                                    |               111 |                           0   |
+| Enterococcus faecium: Vancomycin                                                                                                 |               194 | 0.0                                    |               114 |                           0.9 |
+| Escherichia coli: Aminoglycosides                                                                                                |               207 | 0.0                                    |               115 |                           0   |
+| Enterococcus faecalis: Vancomycin                                                                                                |               205 | 0.0                                    |               115 |                           0   |
+| Enterococcus faecium: Aminopenicillins                                                                                           |               192 | 0.0                                    |               114 |                           0   |
+| Enterococcus faecalis: Aminopenicillins                                                                                          |               205 | 0.0                                    |               115 |                           0   |
+| Pseudomonas aeruginosa: Carbapenems                                                                                              |               197 | 0.0                                    |               115 |                           0   |
+| Klebsiella pneumoniae: Carbapenems                                                                                               |               201 | 0.0                                    |               115 |                           0   |
+| Pseudomonas aeruginosa: Aminoglycosides                                                                                          |               192 | 0.0                                    |               102 |                           0   |
+| Streptococcus pneumoniae: Macrolides                                                                                             |               186 | 0.0                                    |               109 |                           0   |
+
+
+**Table 4.** One-year-ahead forecast accuracy under real-time (R1) and revised (R2) data. MAE, mean absolute error; RMSE, root mean squared error; SD, standard deviation; WIS, weighted interval score; PI, prediction interval. The paired difference R2 − R1 is computed on forecasts present in both regimes and therefore need not equal the difference of the unpaired means shown.
+
+| Set                     | Model                        |    n | MAE R1, pp (95% CI)   | MAE R2, pp (95% CI)   |   MAE R3, pp | R2 − R1, pp (95% CI)      |   Holm p | Model − persistence (R1), pp (95% CI)   |   RMSE R2, pp |   RMSE R1, pp |   Seed SD of MAE R1 |   WIS R1 |   80% PI coverage R1 |   95% PI coverage R1 |
+|:------------------------|:-----------------------------|-----:|:----------------------|:----------------------|-------------:|:--------------------------|---------:|:----------------------------------------|--------------:|--------------:|--------------------:|---------:|---------------------:|---------------------:|
+| Locked test (2021–2023) | Persistence                  | 2482 | 3.04 (2.42 to 3.68)   | 3.03 (2.41 to 3.66)   |         3.04 | -0.003 (-0.018 to 0.011)  |    1     | reference                               |          5.61 |          5.63 |               0     |     1.78 |                 0.82 |                 0.95 |
+| Locked test (2021–2023) | Mean of last 3 years         | 2482 | 3.20 (2.61 to 3.76)   | 3.19 (2.61 to 3.74)   |         3.2  | 0.001 (-0.004 to 0.007)   |    1     | 0.16 (-0.03 to 0.36)                    |          5.73 |          5.76 |               0     |     1.83 |                 0.81 |                 0.94 |
+| Locked test (2021–2023) | Linear trend (logit)         | 2482 | 3.51 (2.88 to 4.14)   | 3.48 (2.87 to 4.11)   |         3.51 | -0.010 (-0.025 to 0.004)  |    1     | 0.46 (0.27 to 0.67)                     |          6.47 |          6.51 |               0     |     2.06 |                 0.8  |                 0.95 |
+| Locked test (2021–2023) | Damped-trend ETS             | 2482 | 3.35 (2.74 to 3.97)   | 3.33 (2.73 to 3.92)   |         3.35 | -0.013 (-0.047 to 0.009)  |    1     | 0.31 (0.13 to 0.49)                     |          6.1  |          6.16 |               0     |     1.96 |                 0.8  |                 0.94 |
+| Locked test (2021–2023) | ARIMA                        | 2482 | 3.52 (2.86 to 4.20)   | 3.50 (2.85 to 4.17)   |         3.53 | -0.005 (-0.028 to 0.014)  |    1     | 0.48 (0.34 to 0.64)                     |          6.46 |          6.49 |               0     |     2.06 |                 0.8  |                 0.94 |
+| Locked test (2021–2023) | Empirical-Bayes shrunk trend | 2482 | 3.19 (2.60 to 3.76)   | 3.19 (2.61 to 3.76)   |         3.19 | 0.012 (0.004 to 0.021)    |    0.021 | 0.15 (-0.06 to 0.34)                    |          5.77 |          5.79 |               0     |     1.84 |                 0.79 |                 0.94 |
+| Locked test (2021–2023) | Gradient boosting (10 seeds) | 2482 | 3.01 (2.41 to 3.60)   | 2.99 (2.41 to 3.58)   |         3.01 | -0.000 (-0.021 to 0.020)  |    1     | -0.03 (-0.14 to 0.08)                   |          5.65 |          5.67 |               0.006 |     1.77 |                 0.81 |                 0.95 |
+| External (2024–2025)    | Persistence                  | 1669 | 2.91 (2.30 to 3.57)   | 2.91 (2.30 to 3.57)   |         2.91 | -0.001 (-0.005 to 0.002)  |    1     | reference                               |          5.27 |          5.27 |               0     |     1.66 |                 0.81 |                 0.96 |
+| External (2024–2025)    | Mean of last 3 years         | 1669 | 3.51 (2.74 to 4.31)   | 3.50 (2.74 to 4.31)   |         3.5  | -0.001 (-0.006 to 0.002)  |    1     | 0.60 (0.34 to 0.87)                     |          6.71 |          6.71 |               0     |     2.08 |                 0.79 |                 0.93 |
+| External (2024–2025)    | Linear trend (logit)         | 1669 | 3.55 (2.79 to 4.35)   | 3.55 (2.79 to 4.35)   |         3.55 | -0.003 (-0.008 to -0.000) |    0.21  | 0.64 (0.41 to 0.89)                     |          6.71 |          6.72 |               0     |     2.06 |                 0.81 |                 0.95 |
+| External (2024–2025)    | Damped-trend ETS             | 1669 | 3.51 (2.72 to 4.34)   | 3.50 (2.72 to 4.33)   |         3.51 | -0.003 (-0.008 to 0.000)  |    1     | 0.60 (0.36 to 0.86)                     |          6.74 |          6.75 |               0     |     2.08 |                 0.8  |                 0.93 |
+| External (2024–2025)    | ARIMA                        | 1669 | 3.25 (2.52 to 4.01)   | 3.25 (2.52 to 4.00)   |         3.25 | -0.003 (-0.009 to 0.001)  |    1     | 0.35 (0.17 to 0.57)                     |          5.89 |          5.9  |               0     |     1.87 |                 0.8  |                 0.95 |
+| External (2024–2025)    | Empirical-Bayes shrunk trend | 1669 | 3.26 (2.55 to 4.01)   | 3.26 (2.55 to 4.00)   |         3.26 | -0.002 (-0.004 to -0.000) |    0.24  | 0.35 (0.16 to 0.54)                     |          6.03 |          6.04 |               0     |     1.9  |                 0.79 |                 0.94 |
+| External (2024–2025)    | Gradient boosting (10 seeds) | 1669 | 2.91 (2.26 to 3.61)   | 2.90 (2.25 to 3.61)   |         2.91 | -0.006 (-0.031 to 0.016)  |    1     | 0.00 (-0.11 to 0.11)                    |          5.54 |          5.52 |               0.004 |     1.69 |                 0.8  |                 0.95 |
+
+
+**Table 5.** Decision-level stability, replication in FWD-AMR and sampling variation (amendment analyses).
+
+| Analysis                                                                                     | Result                                  |
+|:---------------------------------------------------------------------------------------------|:----------------------------------------|
+| ECDC map-class change, first vs latest release (EARS-Net)                                    | 0.5 (0.3 to 0.8) % of 8,894 cells       |
+| Country ranking stability, Spearman rho (median; minimum)                                    | 1.000; 0.959 over 319 group-years       |
+| Change in the five highest-%R countries                                                      | 1.6 % of group-years (5)                |
+| FWD-AMR cells revised > 1 pp (data years 2019–2020)                                          | 0.6 (0.0 to 1.3) % of 700 cells         |
+| FWD-AMR historical cells (2013–2018) revised > 1 pp                                          | 0.5 (0.1 to 0.9) % of 2,165 cells       |
+| FWD-AMR trend assessments reclassified                                                       | 0.5 (0.0 to 1.3) % of 592 (kappa 0.989) |
+| Share of variance of year-on-year change attributable to binomial sampling: z scale (95% CI) | 36% (29 to 45%), 8,481 pairs            |
+| Same, percentage-point scale (95% CI)                                                        | 50% (42 to 57%)                         |
+| Year-on-year changes distinguishable from noise (z-test, 5%)                                 | 16.3 (13.6 to 19.1) %                   |
+| Minimum detectable change, data year 2025 (median, IQR, pp)                                  | 5.4 (2.6 to 10.8)                       |
+

@@ -62,7 +62,8 @@ def main():
     md = dict(re.findall(r"^(\w+): \"?(.*?)\"?$", meta, re.M))
     body, order = cite(fill(body))
     refs = "\n".join(f"{i+1}. {REFS[k]}" for i, k in enumerate(order))
-    filled = f"# {md['title']}\n\nRunning title: {md['running_title']}\n\nKeywords: {md['keywords']}\n\n" + body + "\n\n# References\n\n" + refs + "\n"
+    tabs = "\n\n# Tables\n\n" + "\n\n".join(f"**{lab}.** {cap}\n\n" + (ROOT / f"tables/{name}.md").read_text() for lab, name, cap in TABLES)
+    filled = f"# {md['title']}\n\nRunning title: {md['running_title']}\n\nKeywords: {md['keywords']}\n\n" + body + "\n\n# References\n\n" + refs + tabs + "\n"
     (OUT / "manuscript_filled.md").write_text(filled)
     (OUT / "citation_order.json").write_text(json.dumps(order))
     doc = Document()
