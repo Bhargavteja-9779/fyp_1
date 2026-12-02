@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Every number used in the manuscript, computed from results/*.json -> results/manuscript_values.json.
+The manuscript refers to these only through {{name}} placeholders (Part I.3)."""
+import json
+from pathlib import Path
+import pandas as pd
+R = Path(__file__).resolve().parents[1] / "results"
+m = json.load(open(R / "metrics.json")); st = json.load(open(R / "statistics.json"))
+V = {}
+def pct(x, k=1): return f"{100*x:.{k}f}"
+def ci(x, k=1, p=True, unit="%"):
+    f = 100 if p else 1
+    return f"{f*x['est']:.{k}f}{unit} (95% CI {f*x['lo']:.{k}f} to {f*x['hi']:.{k}f}{unit})"
+def num(x, k=0): return f"{x:,.{k}f}"
+a, a3 = m["a1a3_main"]["a1"], m["a1a3_main"]["a3"]
+V.update(n_cells=num(a["n_cells"]), n_countries=num(a["n_countries"]), n_groups=num(a["n_groups"]),
+         within1=pct(a["share_within_1pp"]), gt1=ci(a["share_gt1pp"]), gt2=ci(a["share_gt2pp"]), gt5=ci(a["share_gt5pp"], 2),
+         gt1_1y=ci(a["share_gt1pp_1y"]), mean_delta=ci(a["mean_delta"], 3, False, " pp"), p99=f"{a['p99_abs']:.1f}",
+         max_abs=f"{a['max_abs']:.1f}", zero=pct(a["share_exact_zero"]), ntested_changed=pct(a["share_n_changed_gt5pct"]),
+         o3_union=num(m["a1a3_main"]["o3"]["n_union"]), o3_dis=num(m["a1a3_main"]["o3"]["disappeared"]),
+         o3_dis_pct=pct(m["a1a3_main"]["o3"]["disappeared"] / m["a1a3_main"]["o3"]["n_union"]),
+         o3_app=num(m["a1a3_main"]["o3"]["appeared"]))
+x = m["a1a3_main"]["a2_crosstab"]
+big = x["rev1_nchg0"] + x["rev1_nchg1"]
+V.update(rev_big=num(big), rev_big_with_n=num(x["rev1_nchg1"]), rev_big_with_n_pct=pct(x["rev1_nchg1"] / big, 0),
+         nchg_no_rev=num(x["rev0_nchg1"]))
+bp = {r["pathogen"]: r for r in m["a1a3_main"]["a1_by_pathogen"]}
+V.update(pa_gt1=pct(bp["Pseudomonas aeruginosa"]["share_gt1pp"]), ec_gt1=pct(bp["Escherichia coli"]["share_gt1pp"]),
+         spn_gt1=pct(bp["Streptococcus pneumoniae"]["share_gt1pp"]))
+by = {r["t"]: r for r in m["a1a3_main"]["a1_by_year"]}
+V.update(y2014_gt1=pct(by[2014]["share_gt1pp"]), y2022_gt1=pct(by[2022]["share_gt1pp"]), y2024_gt1=pct(by[2024]["share_gt1pp"]))
+reg = {r["region"]: r for r in m["a1a3_main"]["a1_by_region"]}
+V.update(reg_north=pct(reg["North"]["share_gt1pp"]), reg_south=pct(reg["South"]["share_gt1pp"]))
+a2 = {r["term"]: r for r in st["a2_model"]}
+def orr(t): r = a2[t]; return f"{r['OR']:.2f} (95% CrI {r['lo']:.2f} to {r['hi']:.2f})"
+V.update(or_pa=orr("C(pathogen)[T.Pseudomonas aeruginosa]"), or_post2019=orr("post2019"), or_years=orr("years_since_first"), or_logn=orr("log_n"))
+tb = a3["table"]
+V.update(a3_n=num(a3["n"]), a3_reclass=ci(a3["share_reclassified"]), a3_kappa=f"{a3['kappa']:.3f}",
+         a3_inc_to_none=num(tb["none"]["increasing"]), a3_dec_to_none=num(tb["none"]["decreasing"]),
+         a3_none_to_change=num(tb["increasing"]["none"] + tb["decreasing"]["none"]),
+         a3_reversal=num(tb["decreasing"]["increasing"] + tb["increasing"]["decreasing"]))
+for tag in ["S1", "S5", "S6", "S7"]:
+    s = m[f"a1a3_{tag}"]
+    V[f"{tag}_gt1"] = ci(s["a1"]["share_gt1pp"]); V[f"{tag}_reclass"] = ci(s["a3"]["share_reclassified"]); V[f"{tag}_cells"] = num(s["a1"]["n_cells"])
+V["S6_n_excl"] = num(len(m["a1a3_S6"]["s6_excluded_countries"]))
+s2 = m["a1a3_S2"]["s2_historical"]; V.update(S2_cells=num(s2["n_cells"]), S2_gt1=ci(s2["share_gt1pp"]), S2_gt5=ci(s2["share_gt5pp"], 2))
+am = m["amend2"]; u1, rk, u4, f = am["u1_map"], am["u1_rank"], am["u4"], am["u2_fwd"]
+V.update(map_changed=ci(u1["share_class_changed"]), rank_rho_min=f"{rk['min_rho']:.2f}", rank_n=num(rk["n_group_years"]),
+         top5_changed=pct(rk["share_top5_changed"]), top5_n=num(rk["n_top5_changed"]),
+         fwd_cells=num(f["primary"]["n_cells"]), fwd_within1=pct(f["primary"]["share_within_1pp"]), fwd_gt1=ci(f["primary"]["share_gt1pp"]),
+         fwd_hist_cells=num(f["historical"]["n_cells"]), fwd_hist_gt1=ci(f["historical"]["share_gt1pp"]),
+         fwd_a3_n=num(f["a3"]["n"]), fwd_a3_reclass=ci(f["a3"]["share_reclassified"]), fwd_kappa=f"{f['a3']['kappa']:.3f}",
+         noise_pairs=num(u4["n_pairs"]), noise_obs=f"{u4['mean_obs_abs_change']:.2f}", noise_exp=f"{u4['mean_expected_abs_change_noise']:.2f}",
+         noise_ratio=pct(u4["ratio_noise_to_observed"], 0), noise_signif=ci(u4["share_changes_significant"]),
+         mdc_year=str(u4["latest_data_year"]), mdc_median=f"{u4['mdc_median_pp']:.1f}",
+         mdc_iqr=f"{u4['mdc_iqr'][0]:.1f} to {u4['mdc_iqr'][1]:.1f}", mdc_q1=f"{u4['mdc_by_n_quartile']['Q1 (smallest)']:.1f}",
+         mdc_q4=f"{u4['mdc_by_n_quartile']['Q4 (largest)']:.1f}", mdc_ec=f"{u4['mdc_by_pathogen']['Escherichia coli']:.1f}",
+         mdc_acin=f"{u4['mdc_by_pathogen']['Acinetobacter spp.']:.1f}")
+A = pd.DataFrame(m["a4"]); C = pd.DataFrame(st["a4_contrast_R2_minus_R1"])
+def mae(sp, rg, md): r = A[(A.split == sp) & (A.regime == rg) & (A.model == md)].iloc[0]; return f"{r.mae:.2f} pp (95% CI {r.mae_lo:.2f} to {r.mae_hi:.2f})"
+V.update(test_n=num(A[(A.split == "test") & (A.regime == "R1")].n.iloc[0]), ext_n=num(A[(A.split == "external") & (A.regime == "R1")].n.iloc[0]),
+         test_persist=mae("test", "R1", "M1_persistence"), test_gbm=mae("test", "R1", "M7_gbm"), test_lin=mae("test", "R1", "M3_lintrend"),
+         ext_persist=mae("external", "R1", "M1_persistence"), ext_gbm=mae("external", "R1", "M7_gbm"),
+         max_abs_contrast=f"{C['diff'].abs().max():.3f}", n_holm_sig=num((C.p_holm < 0.05).sum()))
+sig = C[C.p_holm < 0.05]
+NM = {"M1_persistence": "persistence", "M2_mean3": "the 3-year mean", "M3_lintrend": "the linear trend", "M4_ets_damped": "damped ETS",
+      "M5_arima": "ARIMA", "M6_eb_shrink": "the empirical-Bayes shrunk trend", "M7_gbm": "gradient boosting"}
+V["holm_sig_desc"] = "; ".join(f"{NM[r.model]} on the {r.split} set, {r['diff']:+.3f} pp (95% CI {r.lo:.3f} to {r.hi:.3f}; Holm-adjusted p = {r.p_holm:.3f})" for _, r in sig.iterrows())
+ra = st["a4_rank_agreement"]; V.update(tau_test=f"{ra['test']['R1_vs_R2']:.2f}", tau_ext=f"{ra['external']['R1_vs_R2']:.2f}")
+T = A[(A.split == "test") & (A.regime == "R1")]
+V.update(cov80_min=f"{T.cov80.min():.2f}", cov80_max=f"{T.cov80.max():.2f}", cov95_min=f"{T.cov95.min():.2f}", cov95_max=f"{T.cov95.max():.2f}")
+acc = pd.read_csv(R / "test_access_log.csv"); V["n_test_access"] = num(len(acc))
+(R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
+print(len(V), "values"); [print(k, "=", v) for k, v in V.items()]
