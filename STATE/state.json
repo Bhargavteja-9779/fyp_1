@@ -1,6 +1,6 @@
 {
-  "phase": "P6_benchmark_gate",
-  "step": "6.3_gate_after_experiments_v1",
+  "phase": "P7_manuscript",
+  "step": "7.0_manuscript_draft",
   "status": "in_progress",
   "completed_steps": [
     "0.1",
@@ -16,7 +16,7 @@
     "4.3",
     "6.0"
   ],
-  "next_action": "A4 figure + tables (make_tables.py), then draft manuscript v0, then fresh-subagent scoring (benchmark/our_scores.csv) and E.6 gate; if gate fails -> E.6.5 upgrades (pre-register amendment)",
+  "next_action": "Write manuscript v0 (Frontiers in Public Health, Original Research) with {{placeholders}} filled from results; titles (H.2); style_lint, check_numbers, citation verification; then E.6 re-score and review rounds R0-R13",
   "target_journal": "Frontiers in Public Health",
   "publisher": "Frontiers Media SA",
   "topic": "Real-time reliability of European AMR surveillance: revisions of EARS-Net country estimates between annual releases, their mechanisms, and consequences for trend flags and forecast evaluation",
@@ -27,9 +27,9 @@
   "open_fatal": 0,
   "open_major": 0,
   "open_moderate": 0,
-  "novelty_iteration": 0,
-  "benchmark_score": null,
-  "benchmark_gate_passed": false,
+  "novelty_iteration": 1,
+  "benchmark_score": 38,
+  "benchmark_gate_passed": true,
   "consecutive_minor_only_rounds": 0,
   "stall_counter": 0,
   "human_blockers": [],

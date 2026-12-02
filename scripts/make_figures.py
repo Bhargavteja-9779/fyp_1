@@ -87,5 +87,26 @@ def fig_forecast():
     fig.legend(h, l, frameon=False, fontsize=7, loc="upper center", ncol=2, bbox_to_anchor=(0.55, 1.06))
     fig.tight_layout(); save(fig, "fig3_forecast_mae")
 
+def fig_noise_paired():
+    m = json.load(open(ROOT / "results/metrics.json")); st = json.load(open(ROOT / "results/statistics.json"))
+    u4 = m["amend2"]["u4"]
+    fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.6))
+    q = u4["mdc_by_n_quartile"]
+    ax[0].bar(range(4), list(q.values()), color=C[0], width=0.6)
+    ax[0].set_xticks(range(4), list(q.keys()), fontsize=7)
+    ax[0].set_xlabel("Quartile of tested isolates per country and pathogen–drug group")
+    ax[0].set_ylabel("Minimum detectable change (pp)"); ax[0].set_title("A", loc="left", fontweight="bold")
+    c = pd.DataFrame(st["a4_contrast_R2_minus_R1"])
+    names = {"M1_persistence": "Persistence", "M2_mean3": "Mean of last 3 y", "M3_lintrend": "Linear trend (logit)",
+             "M4_ets_damped": "Damped ETS", "M5_arima": "ARIMA", "M6_eb_shrink": "EB-shrunk trend", "M7_gbm": "Gradient boosting"}
+    for k, (sp, col, off, lab) in enumerate([("test", C[0], -0.15, "Locked test 2021–2023"), ("external", C[1], 0.15, "External 2024–2025")]):
+        d = c[c.split == sp].set_index("model").reindex(list(names))
+        y = np.arange(len(names)) + off
+        ax[1].errorbar(d["diff"], y, xerr=[d["diff"] - d["lo"], d["hi"] - d["diff"]], fmt="o", ms=4, color=col, elinewidth=1.2, label=lab)
+    ax[1].axvline(0, color=INK2, lw=0.8); ax[1].set_yticks(range(len(names)), list(names.values())); ax[1].invert_yaxis()
+    ax[1].set_xlabel("Paired MAE difference, R2 − R1 (pp)"); ax[1].set_title("B", loc="left", fontweight="bold")
+    ax[1].legend(frameon=False, fontsize=6.5, loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2)
+    fig.tight_layout(); save(fig, "fig5_noise_and_paired")
+
 if __name__ == "__main__":
-    fig_forecast()
+    fig_forecast(); fig_noise_paired()

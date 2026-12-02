@@ -1,0 +1,174 @@
+{
+  "u1_map": {
+    "n": 8894,
+    "share_class_changed": {
+      "est": 0.004834720035979312,
+      "lo": 0.0026620969921159854,
+      "hi": 0.007638820416768708
+    },
+    "n_changed": 43
+  },
+  "u1_rank": {
+    "n_group_years": 319,
+    "median_rho": 0.9999999999999998,
+    "min_rho": 0.9594861660079053,
+    "share_top5_changed": 0.01567398119122257,
+    "n_top5_changed": 5
+  },
+  "u4": {
+    "n_pairs": 8481,
+    "mean_obs_abs_change": 3.086799795980612,
+    "mean_expected_abs_change_noise": 2.1763825018340723,
+    "ratio_noise_to_observed": 0.7050611136711835,
+    "share_changes_significant": {
+      "est": 0.16259875014738828,
+      "lo": 0.135751036586258,
+      "hi": 0.19095077312196695
+    },
+    "latest_data_year": 2025,
+    "mdc_median_pp": 4.599831864951807,
+    "mdc_iqr": [
+      2.1842730423973564,
+      8.855059284379763
+    ],
+    "mdc_by_pathogen": {
+      "Acinetobacter spp.": 8.926314628399032,
+      "Enterococcus faecalis": 2.8374584488855343,
+      "Enterococcus faecium": 7.523069319356408,
+      "Escherichia coli": 2.1549689344230973,
+      "Klebsiella pneumoniae": 4.412683450348953,
+      "Pseudomonas aeruginosa": 5.6700975518885,
+      "Staphylococcus aureus": 3.2192090902084347,
+      "Streptococcus pneumoniae": 5.19455147165759
+    },
+    "mdc_by_n_quartile": {
+      "Q1 (smallest)": 13.670106742543163,
+      "Q2": 6.661779616763173,
+      "Q3": 3.8039269551831234,
+      "Q4 (largest)": 1.587595603512887
+    },
+    "n_cells_latest_year": 855
+  },
+  "u2_fwd": {
+    "releases": [
+      2019,
+      2020,
+      2021
+    ],
+    "primary": {
+      "n_cells": 700,
+      "n_countries": 26,
+      "n_groups": 25,
+      "median_abs": 0.0,
+      "q1_abs": 0.0,
+      "q3_abs": 0.0,
+      "p90_abs": 0.0,
+      "p99_abs": 0.23097109759999981,
+      "max_abs": 7.0381089800000005,
+      "share_exact_zero": 0.9371428571428572,
+      "share_gt1pp": {
+        "est": 0.005714285714285714,
+        "lo": 0.0,
+        "hi": 0.012788030690537083
+      },
+      "share_gt2pp": {
+        "est": 0.004285714285714286,
+        "lo": 0.0,
+        "hi": 0.011237314244291401
+      },
+      "share_gt5pp": {
+        "est": 0.004285714285714286,
+        "lo": 0.0,
+        "hi": 0.011237314244291401
+      },
+      "mean_delta": {
+        "est": -0.00971243188571431,
+        "lo": -0.06047849249425949,
+        "hi": 0.02759329225444798
+      },
+      "share_gt1pp_1y": {
+        "est": 0.005714285714285714,
+        "lo": 0.0,
+        "hi": 0.012788030690537083,
+        "n": 700
+      },
+      "rel_n_median": 0.0,
+      "share_n_changed_gt5pct": 0.0,
+      "share_within_1pp": 0.9942857142857143
+    },
+    "historical": {
+      "n_cells": 2165,
+      "n_countries": 27,
+      "n_groups": 23,
+      "median_abs": 0.0,
+      "q1_abs": 0.0,
+      "q3_abs": 0.0,
+      "p90_abs": 0.0,
+      "p99_abs": 0.34832054360001163,
+      "max_abs": 8.69565217,
+      "share_exact_zero": 0.9806004618937645,
+      "share_gt1pp": {
+        "est": 0.004618937644341801,
+        "lo": 0.0014429148906116276,
+        "hi": 0.00887768449622803
+      },
+      "share_gt2pp": {
+        "est": 0.0023094688221709007,
+        "lo": 0.0004506433022163993,
+        "hi": 0.00486763469749282
+      },
+      "share_gt5pp": {
+        "est": 0.0009237875288683603,
+        "lo": 0.0,
+        "hi": 0.0023020788247574914
+      },
+      "mean_delta": {
+        "est": 0.019161063972286375,
+        "lo": 0.008700165440495278,
+        "hi": 0.031896162655833914
+      },
+      "share_gt1pp_1y": {
+        "est": 0.004618937644341801,
+        "lo": 0.0014429148906116276,
+        "hi": 0.00887768449622803,
+        "n": 2165
+      },
+      "rel_n_median": 0.0,
+      "share_n_changed_gt5pct": 0.0,
+      "share_within_1pp": 0.9953810623556582
+    },
+    "by_pathogen": [
+      {
+        "pathogen": "C. coli",
+        "n": 102,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": 0.0
+      },
+      {
+        "pathogen": "C. jejuni",
+        "n": 139,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.0,
+        "mean_delta": -0.0032139860431655396
+      },
+      {
+        "pathogen": "Non-typhoidal Salmonella spp.",
+        "n": 459,
+        "median_abs": 0.0,
+        "share_gt1pp": 0.008714596949891068,
+        "mean_delta": -0.013838689019607855
+      }
+    ],
+    "a3": {
+      "n": 592,
+      "share_reclassified": {
+        "est": 0.005067567567567568,
+        "lo": 0.0,
+        "hi": 0.012967018487040618
+      },
+      "kappa": 0.9887169322253565
+    }
+  },
+  "runtime_s": 28.136011123657227
+}

@@ -184,6 +184,21 @@ def a4_release(w, mode, reason):
     allp.to_csv(RES / f"a4_release_predictions_{mode}.csv.gz", index=False)
     return allp
 
+def run_amend2(w, mode, b=2000):
+    from amrrev.analysis import amendment as AM
+    cfg = dict(exp="amend2", b=b, mode=mode)
+    d = run_dir("amend2", cfg, 0)
+    if (d / "DONE").exists():
+        return
+    t0 = time.time()
+    r = RV.primary_cells(revision_table(w), min_n=10)
+    m = dict(u1_map=AM.u1_map_classes(r, b=b), u1_rank=AM.u1_rankings(r), u4=AM.u4_noise(w, b=b))
+    fwd = ROOT / "data/interim/fwd_vintages.csv.gz"
+    if fwd.exists():
+        m["u2_fwd"] = AM.u2_fwd(pd.read_csv(fwd, dtype={"country": str}, keep_default_na=False, na_values={"value": [""]}), b=b)
+    m["runtime_s"] = time.time() - t0
+    finish(d, cfg, m)
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", default="quick", choices=["quick", "full"])
@@ -209,6 +224,8 @@ def main():
             run_descriptive(w, a.mode, tag="S5", b=b, window=5)
             run_descriptive(w, a.mode, tag="S6", b=b)
             run_descriptive(w, a.mode, tag="S7", b=b)
+    if a.only in (None, "amend2"):
+        run_amend2(w, a.mode, b=b)
     if a.only in (None, "a4_dev"):
         a4_dev(w, a.mode)
     if a.only == "a4_release" or (a.only is None and a.release):

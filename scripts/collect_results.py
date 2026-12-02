@@ -11,6 +11,9 @@ def main():
         if c.get("mode") != "full":
             continue
         m[f"a1a3_{c['tag']}"] = json.load(open(d + "/metrics.json"))
+    for d in sorted(glob.glob(str(ROOT / "results/runs/amend2/*/seed_0"))):
+        if yaml.safe_load(open(d + "/config.yaml")).get("mode") == "full":
+            m["amend2"] = json.load(open(d + "/metrics.json"))
     a4 = json.load(open(ROOT / "results/a4_stats.json"))
     m["a4"] = a4["per_model"]
     sel = json.load(open(ROOT / "results/a4_selected_full.json"))
