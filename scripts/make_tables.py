@@ -18,8 +18,8 @@ for tag, lab in [("main", "Primary (last version per year, n ≥ 10, 4-year wind
                  ("S3", "S3 include n < 10"), ("S5", "S5 5-year trend window"),
                  ("S6", "S6 exclude countries with > 50% change in tested isolates"), ("S7", "S7 eight headline pathogen–drug combinations")]:
     x = m[f"a1a3_{tag}"]; a = x["a1"]
-    rows.append({"Analysis": lab, "Cells": a["n_cells"], "Median |revision| (pp)": f"{a['median_abs']:.2f}",
-                 "99th pct |revision| (pp)": f"{a['p99_abs']:.2f}",
+    rows.append({"Analysis": lab, "Cells": a["n_cells"], "Median absolute revision (pp)": f"{a['median_abs']:.2f}",
+                 "99th percentile absolute revision (pp)": f"{a['p99_abs']:.2f}",
                  "Cells revised > 1 pp, % (95% CI)": ci(a["share_gt1pp"], 1, True),
                  "Cells revised > 5 pp, % (95% CI)": ci(a["share_gt5pp"], 2, True),
                  "Mean revision, pp (95% CI)": ci(a["mean_delta"], 3),
@@ -27,7 +27,7 @@ for tag, lab in [("main", "Primary (last version per year, n ≥ 10, 4-year wind
                  "Kappa": f"{x['a3']['kappa']:.3f}"})
 s2 = m["a1a3_S2"]["s2_historical"]
 rows.append({"Analysis": "S2 historical data years 2000–2013 (2014 release vs latest)", "Cells": s2["n_cells"],
-             "Median |revision| (pp)": f"{s2['median_abs']:.2f}", "99th pct |revision| (pp)": f"{s2['p99_abs']:.2f}",
+             "Median absolute revision (pp)": f"{s2['median_abs']:.2f}", "99th percentile absolute revision (pp)": f"{s2['p99_abs']:.2f}",
              "Cells revised > 1 pp, % (95% CI)": ci(s2["share_gt1pp"], 1, True),
              "Cells revised > 5 pp, % (95% CI)": ci(s2["share_gt5pp"], 2, True),
              "Mean revision, pp (95% CI)": ci(s2["mean_delta"], 3), "Trend assessments": "", "Reclassified, % (95% CI)": "", "Kappa": ""})
@@ -55,7 +55,7 @@ for sp in ["test", "external"]:
                      "n": int(r1.n), "MAE R1, pp (95% CI)": f"{r1.mae:.2f} ({r1.mae_lo:.2f} to {r1.mae_hi:.2f})",
                      "MAE R2, pp (95% CI)": f"{r2.mae:.2f} ({r2.mae_lo:.2f} to {r2.mae_hi:.2f})",
                      "R2 − R1, pp (95% CI)": f"{cc['diff']:.3f} ({cc.lo:.3f} to {cc.hi:.3f})", "Holm p": f"{cc.p_holm:.3f}",
-                     "WIS R1": f"{r1.wis:.2f}", "80% PI coverage R1": f"{r1.cov80:.2f}", "95% PI coverage R1": f"{r1.cov95:.2f}"})
+                     "RMSE R1, pp": f"{r1.rmse:.2f}", "Seed SD of MAE R1": f"{r1.mae_seed_sd:.3f}", "WIS R1": f"{r1.wis:.2f}", "80% PI coverage R1": f"{r1.cov80:.2f}", "95% PI coverage R1": f"{r1.cov95:.2f}"})
 out(pd.DataFrame(rows), "table4_forecasting")
 print("tables written")
 

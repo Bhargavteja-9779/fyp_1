@@ -1,6 +1,6 @@
 {
   "phase": "P8_review",
-  "step": "8.0_reviewer_calibration",
+  "step": "8.1_review_R1_onwards",
   "status": "in_progress",
   "completed_steps": [
     "0.1",
@@ -17,14 +17,14 @@
     "6.0",
     "7.0"
   ],
-  "next_action": "J.2b collect >=20 real public peer reviews -> REVIEW/real_reviewer_patterns.md (subagent); create Supplementary Table S1 (deviations), RECORD checklist, AUTHOR_VERIFICATION_CHECKLIST; then review rounds R0-R13 with fresh subagents",
+  "next_action": "Verifier subagent checks R0 fixes; then R1-R13 reviewer subagents (fresh, no author notes) once REVIEW/real_reviewer_patterns.md exists",
   "target_journal": "Frontiers in Public Health",
   "publisher": "Frontiers Media SA",
   "topic": "Real-time reliability of European AMR surveillance: revisions of EARS-Net country estimates between annual releases, their mechanisms, and consequences for trend flags and forecast evaluation",
   "datasets": [
     "ECDC Surveillance Atlas EARS-Net (current + archived annual releases 2014-2025)"
   ],
-  "review_round": 0,
+  "review_round": 1,
   "open_fatal": 0,
   "open_major": 0,
   "open_moderate": 0,

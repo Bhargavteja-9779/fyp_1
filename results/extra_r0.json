@@ -1,0 +1,146 @@
+{
+ "flow": {
+  "first_release_cells_any": 9881,
+  "with_pct": 9392,
+  "n_ge10": 9392,
+  "in_latest": 8894,
+  "withdrawn": 498,
+  "countries_primary": 30,
+  "groups_primary": 29,
+  "countries_first": 30,
+  "groups_first": 31,
+  "countries_withdrawn": [
+   "AT",
+   "BE",
+   "BG",
+   "CY",
+   "CZ",
+   "DE",
+   "DK",
+   "EE",
+   "ES",
+   "FI",
+   "FR",
+   "HR",
+   "HU",
+   "IE",
+   "IS",
+   "IT",
+   "LT",
+   "LU",
+   "LV",
+   "MT",
+   "NL",
+   "NO",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK",
+   "UK"
+  ]
+ },
+ "withdrawn_by_country": {
+  "IS": 76,
+  "LV": 42,
+  "MT": 37,
+  "EE": 32,
+  "LU": 18
+ },
+ "withdrawn_by_pathogen": {
+  "Streptococcus pneumoniae": 344,
+  "Pseudomonas aeruginosa": 68,
+  "Enterococcus faecium": 42,
+  "Acinetobacter spp.": 27,
+  "Klebsiella pneumoniae": 8,
+  "Enterococcus faecalis": 7,
+  "Escherichia coli": 2
+ },
+ "withdrawn_top_country_share": 0.15261044176706828,
+ "noise_variance_share": 0.49711117401124955,
+ "ir_gap": {
+  "Acinetobacter spp.|<=2018": {
+   "n": 317,
+   "mean_gap": 1.0650542579305993
+  },
+  "Enterococcus faecalis|<=2018": {
+   "n": 240,
+   "mean_gap": 0.14344989749166667
+  },
+  "Enterococcus faecium|<=2018": {
+   "n": 238,
+   "mean_gap": 0.13756734333193263
+  },
+  "Escherichia coli|<=2018": {
+   "n": 594,
+   "mean_gap": 0.7380844530858586
+  },
+  "Klebsiella pneumoniae|<=2018": {
+   "n": 476,
+   "mean_gap": 1.5352548173298324
+  },
+  "Pseudomonas aeruginosa|<=2018": {
+   "n": 597,
+   "mean_gap": 2.459022457979899
+  },
+  "Streptococcus pneumoniae|<=2018": {
+   "n": 227,
+   "mean_gap": 4.190110664453745
+  }
+ },
+ "ir_available_years": [
+  2014,
+  2015,
+  2016,
+  2017
+ ],
+ "s4_note": "S4 (2 pp threshold) = a1.share_gt2pp in results/metrics.json",
+ "external_2024_only_R2_minus_R1": {
+  "M1_persistence": {
+   "n": 819,
+   "diff": -0.0020575690995504234,
+   "lo": -0.010377028317309439,
+   "hi": 0.004678612518141435
+  },
+  "M2_mean3": {
+   "n": 819,
+   "diff": -0.0020103585241427416,
+   "lo": -0.011186149363115242,
+   "hi": 0.005281014550728677
+  },
+  "M3_lintrend": {
+   "n": 819,
+   "diff": -0.0021300273523215387,
+   "lo": -0.013382196692873003,
+   "hi": 0.005423606130202059
+  },
+  "M4_ets_damped": {
+   "n": 819,
+   "diff": 0.0009252491420469191,
+   "lo": -0.0034338791043331107,
+   "hi": 0.005432174058154927
+  },
+  "M5_arima": {
+   "n": 819,
+   "diff": -0.002949970984543696,
+   "lo": -0.01236915201664422,
+   "hi": 0.003533442777881058
+  },
+  "M6_eb_shrink": {
+   "n": 819,
+   "diff": -0.002666305710409628,
+   "lo": -0.00728241044364556,
+   "hi": 0.0012095839188541828
+  },
+  "M7_gbm": {
+   "n": 819,
+   "diff": 0.006252409260189752,
+   "lo": -0.028926349595914756,
+   "hi": 0.039204180187992786
+  }
+ },
+ "external_2025_identical_truth": true,
+ "max_abs_external2024_contrast": 0.006252409260189752,
+ "max_contrast_pct_of_persistence_mae": 0.43702482479225796
+}

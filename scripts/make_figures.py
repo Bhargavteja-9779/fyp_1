@@ -94,7 +94,7 @@ def fig_noise_paired():
     q = u4["mdc_by_n_quartile"]
     ax[0].bar(range(4), list(q.values()), color=C[0], width=0.6)
     ax[0].set_xticks(range(4), list(q.keys()), fontsize=7)
-    ax[0].set_xlabel("Quartile of tested isolates per country and pathogen–drug group")
+    ax[0].set_xlabel("Quartile of tested isolates per country and pathogen–antimicrobial group")
     ax[0].set_ylabel("Minimum detectable change (pp)"); ax[0].set_title("A", loc="left", fontweight="bold")
     c = pd.DataFrame(st["a4_contrast_R2_minus_R1"])
     names = {"M1_persistence": "Persistence", "M2_mean3": "Mean of last 3 y", "M3_lintrend": "Linear trend (logit)",
@@ -105,7 +105,7 @@ def fig_noise_paired():
         ax[1].errorbar(d["diff"], y, xerr=[d["diff"] - d["lo"], d["hi"] - d["diff"]], fmt="o", ms=4, color=col, elinewidth=1.2, label=lab)
     ax[1].axvline(0, color=INK2, lw=0.8); ax[1].set_yticks(range(len(names)), list(names.values())); ax[1].invert_yaxis()
     ax[1].set_xlabel("Paired MAE difference, R2 − R1 (pp)"); ax[1].set_title("B", loc="left", fontweight="bold")
-    ax[1].legend(frameon=False, fontsize=6.5, loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2)
+    ax[1].legend(frameon=False, fontsize=6.5, loc="upper center", bbox_to_anchor=(0.45, -0.22), ncol=2)
     fig.tight_layout(); save(fig, "fig5_noise_and_paired")
 
 if __name__ == "__main__":
@@ -119,11 +119,11 @@ def fig_design():
         ax.text(x + w / 2, y + h / 2, txt, ha="center", va="center", fontsize=6.8, color=INK, wrap=True)
     box(0.0, 1.3, 2.35, 1.4, "ECDC Surveillance Atlas\narchived annual releases\nEARS-Net 2014–2025\nFWD-AMR 2019–2021", "#eaf2fc")
     box(2.75, 1.3, 2.0, 1.4, "Cells: country ×\npathogen–antimicrobial\ngroup × data year\nfirst vs latest release", "#eaf2fc")
-    items = [("A1–A2 Revision size\nand correlates", 3.1), ("A3 + U1 Trend flags,\nmap classes, rankings", 2.2),
-             ("A4 Forecasts under real-time\nvs revised data (7 models)", 1.3), ("U2 Replication (FWD-AMR)\nU4 Sampling-noise floor", 0.4)]
+    items = [("Revision size and correlates;\nwithdrawn cells", 3.1), ("Real-time trend, map-class\nand ranking decisions", 2.2),
+             ("Forecasts under real-time vs\nrevised data (seven models)", 1.3), ("Replication (food- and waterborne)\nand sampling variation", 0.4)]
     for txt, y in items:
         box(5.3, y, 2.6, 0.75, txt, "#fdf0e8")
-    box(8.4, 1.3, 1.5, 1.4, "Locked test\n2021–2023\nExternal\n2024–2025\n(A4 only)", "#e6f7f2")
+    box(8.4, 1.3, 1.5, 1.4, "Locked test\n2021–2023\nExternal\n2024–2025\n(forecasts only)", "#e6f7f2")
     for x0, x1, y in [(2.4, 2.7, 2.0), (4.8, 5.25, 2.0)]:
         ax.annotate("", xy=(x1, y), xytext=(x0, y), arrowprops=dict(arrowstyle="->", color=INK2, lw=0.8))
     ax.annotate("", xy=(8.35, 1.7), xytext=(7.95, 1.68), arrowprops=dict(arrowstyle="->", color=INK2, lw=0.8))

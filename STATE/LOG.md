@@ -18,3 +18,4 @@
 - 2026-12-02T08:19:32Z P6: pre-registered S6, S7 and region subgroups run; main re-run reproduced bit-identically; tables 2-4, figures 2-4 generated.
 - 2026-12-02T08:25:49Z Amendment v2 run: map-class change 0.5% (0.3-0.8); ranking rho median 1.000 (min 0.959), top-5 change 1.6%; FWD-AMR replication 0.6% >1pp, trend reclass 0.5%; noise floor: only 16.3% (13.6-19.1) of year-on-year changes distinguishable from sampling noise; median MDC 4.6 pp (Q1 13.7 pp). New framing: sampling noise, not revisions, limits interpretation of annual country %R.
 - 2026-12-02T13:19:55Z P7: manuscript v1 built (manuscript/Final_Manuscript.docx; ~3,600 words; 44 verified refs); style_lint OK, check_numbers OK (237 numbers), similarity 5 shared 8-grams (organisation names only).
+- 2026-12-02T13:33:50Z J R0: desk review (19 issues: 1F,5M,7Mod,6Min) addressed; manuscript rewritten (new title, flow, withdrawn cells, variance share, H1/H2 statements); extra_analyses.py.

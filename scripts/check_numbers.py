@@ -10,11 +10,13 @@ doc = Document(ROOT / "manuscript/Final_Manuscript.docx")
 paras = [p.text for p in doc.paragraphs]
 end = next(i for i, t in enumerate(paras) if t.strip() == "References")
 text = "\n".join(paras[:end])
+text = re.sub(r"\bSections? \d+(\.\d+)?((, | and |–)\d+(\.\d+)?)*", " ", text)
 text = re.sub(r"\((\d+(?:[–, ]+\d+)*)\)", " ", text)            # citation numbers
 text = re.sub(r"^\s*\d+(\.\d+)?\s", " ", text, flags=re.M)          # section numbers
 text = re.sub(r"\b(Table|Figure|Figures|Tables|Section|Sections|S|R|A|U|M|D)\s?\d+(\.\d+)?[A-C]?(\s?[–-]\s?\d+(\.\d+)?[A-C]?)?", " ", text)
 text = re.sub(r"\b(19|20)\d{2}\b", " ", text)                      # years
 text = re.sub(r"https?://\S+", " ", text)
+text = re.sub(r"COVID-19", " ", text)
 text = re.sub(r"\b\d+ (December|January)\b", " ", text)
 text = re.sub(r"SHA-256|EU/EEA|R1|R2|R3|80% power|log unit", " ", text)
 allowed = set()

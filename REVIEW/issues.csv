@@ -1,0 +1,20 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+R0-01,R0,FATAL,"Mandatory statements and front matter are placeholders (data DOI, ethics, CRediT, funding, COI, authors, word count)",fixed_pending_verification,,review_R00.md;response_R00.md
+R0-02,R0,MAJOR,Generative-AI disclosure incomplete (no tool/version/model/source; not in Methods or Acknowledgements; internal file reference left in),fixed_pending_verification,,review_R00.md;response_R00.md
+R0-03,R0,MAJOR,Headline reliability excludes 5% withdrawn cells; S2 historical revision rate (3.3%) and S4/S6/S7 unreported; 'almost never revised' overstated,fixed_pending_verification,,review_R00.md;response_R00.md
+R0-04,R0,MAJOR,Sampling-noise analysis treats non-significance as 'compatible with chance'; observed vs expected variance implies about half is real signal,fixed_pending_verification,,review_R00.md;response_R00.md
+R0-05,R0,MAJOR,"Title and conclusions state an untested causal contrast ('sampling noise, not revision, limits interpretation')",fixed_pending_verification,,review_R00.md;response_R00.md
+R0-06,R0,MAJOR,Self-hosted same-day pre-registration; amendment motivated by null headline; H1/H2 not stated or reported as unsupported; post hoc analyses drive title,fixed_pending_verification,,review_R00.md;response_R00.md
+R0-07,R0,MODERATE,"Pre-registered analyses unreported (R3, RMSE, S4, I-category, seed spread) and implementation changes missing from Table S1 (Bayesian model, model definitions)",fixed_pending_verification,,review_R00.md;response_R00.md
+R0-08,R0,MODERATE,Forecast component: 2025 targets have R1=R2 by construction; unpaired model comparisons; no equivalence margin; Table 4 paired vs unpaired mismatch,fixed_pending_verification,,review_R00.md;response_R00.md
+R0-09,R0,MODERATE,"Count inconsistencies: 9,941 vs Table 1 sum 9,392; 29 vs 31 groups; 30 vs 29 countries; no cell-flow",fixed_pending_verification,,review_R00.md;response_R00.md
+R0-10,R0,MODERATE,Abstract's 'data years from 2019 onwards' contradicts Fig 2C raw data; collinear model terms; priors unreported; EUCAST 2019/2020 inconsistency,fixed_pending_verification,,review_R00.md;response_R00.md
+R0-11,R0,MODERATE,FWD-AMR replication spans only 2 years; 'the same held' overstated; compare with 2-year EARS-Net horizon,fixed_pending_verification,,review_R00.md;response_R00.md
+R0-12,R0,MODERATE,"Archive/release semantics undocumented (re-extraction vs freezing, multi-version years); mechanistic claims about validation/timing uncited",fixed_pending_verification,,review_R00.md;response_R00.md
+R0-13,R0,MODERATE,Forecast conclusions generalised beyond one-year annual horizon; COVID-era test period and series length not addressed,fixed_pending_verification,,review_R00.md;response_R00.md
+R0-14,R0,MINOR,"Reference defects (empty authors in refs 10,12,42; HTML in ref 30; missing details ref 24; weak support refs 27-28; no dataset/protocol citations)",fixed_pending_verification,,review_R00.md;response_R00.md
+R0-15,R0,MINOR,Figure defects: Fig 5 panel labelled D vs caption B and overlapping legend; Fig 1 clipped; bracketed draft legend; undefined A/U codes,fixed_pending_verification,,review_R00.md;response_R00.md
+R0-16,R0,MINOR,Abstract in four paragraphs and 329 words; title about 30 words with abbreviation and jargon,fixed_pending_verification,,review_R00.md;response_R00.md
+R0-17,R0,MINOR,Tables lack captions/notes and editable format; Table 2 header pipes break table; supplementary numbering and checklist references inconsistent,fixed_pending_verification,,review_R00.md;response_R00.md
+R0-18,R0,MINOR,Discussion misstates 13.7 pp as threshold for a quarter of cells (it is the median MDC of the lowest-n quartile; overall 75th percentile is 8.9 pp),fixed_pending_verification,,review_R00.md;response_R00.md
+R0-19,R0,MINOR,Plagiarism/self-overlap not assessable from permitted files; no preprint declared; cite public repository/protocol,fixed_pending_verification,,review_R00.md;response_R00.md

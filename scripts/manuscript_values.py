@@ -72,3 +72,20 @@ V.update(cov80_min=f"{T.cov80.min():.2f}", cov80_max=f"{T.cov80.max():.2f}", cov
 acc = pd.read_csv(R / "test_access_log.csv"); V["n_test_access"] = num(len(acc))
 (R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
 print(len(V), "values"); [print(k, "=", v) for k, v in V.items()]
+
+# ---- values added for review round R0 (results/extra_r0.json) ----
+X = json.load(open(R / "extra_r0.json")); fl = X["flow"]
+V.update(flow_first=num(fl["n_ge10"]), flow_primary=num(fl["in_latest"]), flow_withdrawn=num(fl["withdrawn"]),
+         flow_withdrawn_pct=pct(fl["withdrawn"] / fl["n_ge10"]), groups_first=num(fl["groups_first"]),
+         withdrawn_spn=num(X["withdrawn_by_pathogen"].get("Streptococcus pneumoniae", 0)),
+         withdrawn_spn_pct=pct(X["withdrawn_by_pathogen"].get("Streptococcus pneumoniae", 0) / fl["withdrawn"], 0),
+         noise_var_share=pct(X["noise_variance_share"], 0),
+         ir_pa=f"{X['ir_gap']['Pseudomonas aeruginosa|<=2018']['mean_gap']:.1f}", ir_ec=f"{X['ir_gap']['Escherichia coli|<=2018']['mean_gap']:.1f}",
+         ir_spn=f"{X['ir_gap']['Streptococcus pneumoniae|<=2018']['mean_gap']:.1f}",
+         ext24_max=f"{X['max_abs_external2024_contrast']:.3f}", contrast_pct_mae=f"{X['max_contrast_pct_of_persistence_mae']:.1f}")
+A3 = A[(A.split == "test") & (A.regime == "R3")]
+V.update(test_r3_persist=mae("test", "R3", "M1_persistence"), gbm_seed_sd=f"{A[(A.model == 'M7_gbm') & (A.split == 'test') & (A.regime == 'R1')].mae_seed_sd.iloc[0]:.3f}",
+         test_rmse_persist=f"{A[(A.split == 'test') & (A.regime == 'R1') & (A.model == 'M1_persistence')].rmse.iloc[0]:.2f}",
+         test_rmse_gbm=f"{A[(A.split == 'test') & (A.regime == 'R1') & (A.model == 'M7_gbm')].rmse.iloc[0]:.2f}")
+V["share_gt2_s4"] = V["gt2"]
+(R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))

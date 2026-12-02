@@ -7,15 +7,16 @@ R = Path(__file__).resolve().parents[1] / "manuscript/references"
 S = requests.Session(); S.headers["User-Agent"] = "amr-research-reference-check (mailto:none)"
 def vancouver(m):
     au = m.get("author", [])
-    names = [f"{a.get('family','')} {''.join(p[0] for p in a.get('given','').replace('-', ' ').split() if p)}".strip() for a in au] or [m.get("publisher", "")]
+    names = [(f"{a.get('family','')} {''.join(p[0] for p in a.get('given','').replace('-', ' ').split() if p)}".strip() or a.get("name", "")) for a in au]
+    names = [n for n in names if n] or [m.get("publisher", "") or "Anonymous"]
     if not au and m.get("editor"):
         names = [f"{a.get('family','')} {''.join(p[0] for p in a.get('given','').split())}" for a in m["editor"]]
     auth = ", ".join(names[:6]) + (", et al" if len(names) > 6 else "")
-    import re; title = re.sub(r"<[^>]+>", "", (m.get("title") or [""])[0]).rstrip(".")
+    import re; title = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", (m.get("title") or [""])[0])).strip().rstrip(".")
     jour = (m.get("short-container-title") or m.get("container-title") or [""])[0]
     y = (m.get("issued", {}).get("date-parts") or [[None]])[0][0]
     vol, iss, pg = m.get("volume", ""), m.get("issue", ""), m.get("page", "") or m.get("article-number", "")
-    s = f"{auth}. {title}. {jour}" + (f". {y}" if y else "")
+    s = f"{auth}. {title}." + (f" {jour.rstrip('.')}." if jour else "") + (f" {y}" if y else "")
     if vol: s += f";{vol}"
     if iss: s += f"({iss})"
     if pg: s += f":{pg}"
