@@ -1,0 +1,19 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+R09-01,R09,MAJOR,"Text narrates 'during peer review' / 'review-stage' analyses in a first-submission manuscript; relabel as post hoc",open,,review_R09.md
+R09-02,R09,MAJOR,"'Pre-registered' used in Abstract/Intro/Results but protocol is self-registered; use 'pre-specified'",open,,review_R09.md
+R09-03,R09,MODERATE,"'Real time' is a misnomer for annual first-release data; use first-release vs latest-release consistently",open,,review_R09.md
+R09-04,R09,MODERATE,"Unit/outcome vocabulary unstable (cell/estimate/indicator/group; absent/withdrawn/removed; resistant/%R/non-susceptible); add glossary",open,,review_R09.md
+R09-05,R09,MODERATE,"Abstract unstructured; missing CIs on key figures; vague 'a third and a half'; omits 8 of 12 worse than persistence",open,,review_R09.md
+R09-06,R09,MODERATE,"Title omits EARS-Net and secondary objectives; 2014-2025 vs data years 2014-2024",open,,review_R09.md
+R09-07,R09,MAJOR,"Discussion mechanism sentence (EUCAST P. aeruginosa breakpoint changes) cited to refs 13-14 that do not support it; Introduction late-reporting claim also unsupported",open,,review_R09.md
+R09-08,R09,MODERATE,"Citation fit: ref 10 (consumption targets) cited for incidence targets; OECD ref unverified; refs 20-24 single-vintage claim inferred; refs 26, 36, 4 mis-scoped",open,,review_R09.md
+R09-09,R09,MODERATE,"Tables 2 and 4 too wide, Table 3 and 5 inconsistent formats, Table 1 lacks cell-flow counts cited in text",open,,review_R09.md
+R09-10,R09,MODERATE,"Figures: colour reuse Fig 3 vs 5B, Fig 3 redundant, Fig 1 ambiguous arrows, Fig 2B/5A no uncertainty, TIFFs RGBA not RGB, no alt text",open,,review_R09.md
+R09-11,R09,MODERATE,"Dense Methods 2.4/2.6 and Results 3.1 paragraphs; limitations embedded in Methods",open,,review_R09.md
+R09-12,R09,MODERATE,"Section 3.2 sentence on 2019-2020 step is unclear and appears to contradict its conclusion",open,,review_R09.md
+R09-13,R09,MODERATE,"Label collision: S1-S7 for sensitivity analyses vs Supplementary Table/File S1-S5",open,,review_R09.md
+R09-14,R09,MODERATE,"Frontiers formatting gaps: author block, word/figure counts, scope statement, placeholders (DOI, CRediT, funding, COI, AI model/version), reference style, no future directions",open,,review_R09.md
+R09-15,R09,MODERATE,"'Sampling variation matters more than revision' compares non-commensurable quantities; user advice partly circular",open,,review_R09.md
+R09-16,R09,MINOR,"Release labelling vs ECDC report year unclear; add mapping table",open,,review_R09.md
+R09-17,R09,MINOR,"Repetition of 'aggregated data cannot confirm mechanism' and results restated in Discussion",open,,review_R09.md
+R09-18,R09,MINOR,"RECORD checklist mostly complete but items 12.1, 22.1, 19.1, 1.1/1.2 overstate; section-level locations only",open,,review_R09.md

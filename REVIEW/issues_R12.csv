@@ -1,0 +1,9 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+R12-01,R12,FATAL,AI-generated review rounds and AI benchmark scoring are described as peer review / independent scoring without saying they were AI,open,,review_R12.md
+R12-02,R12,FATAL,Generative-AI statement lacks model/version and omits subagent scoring/review/extraction uses required by Frontiers policy,open,,review_R12.md
+R12-03,R12,FATAL,Table S1 claims all deviations carry timestamps in the protocol file; D1-D4 date-only and D8-D16 absent; D6 timing claim unverifiable,open,,review_R12.md
+R12-04,R12,FATAL,Pre-registered regional subgroup computed but not reported; region definition differs from protocol and is undisclosed,open,,review_R12.md
+R12-05,R12,FATAL,Data loader changed after the locked release run (ae61352) without disclosure or equivalence check,open,,review_R12.md
+R12-06,R12,FATAL,Similarity report stale and limited to PubMed abstracts (13 of 36 uncheckable); cannot support no-copying claim,open,,review_R12.md
+R12-07,R12,FATAL,Reference verification confirms DOI existence only; no claim-level check (e.g. ref 36 GLASS statement),open,,review_R12.md
+R12-08,R12,FATAL,ECDC reuse licence unverified and 498 withdrawn cells (174 with n<20) republished in supplement,open,,review_R12.md
