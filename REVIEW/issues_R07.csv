@@ -1,0 +1,12 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+R07-01,R07,MAJOR,Headline reliability averages over strata: two P. aeruginosa groups hold 66% of >1 pp revisions and 15-26% of their cells exceed 1 pp (above the 10% threshold); S7 headline set omits them,open,,review_R07.md
+R07-02,R07,MAJOR,H2 is bounded by H1 (|MAE_R3-MAE_R1| <= mean target revision 0.053 pp) and has no equivalence margin; the null cannot fail,open,,review_R07.md
+R07-03,R07,MAJOR,"No model more accurate than persistence" is a significance statement; blends/n-aware shrinkage beat it in test period (-0.08 to -0.11 pp); GBM at grid edges; dev-to-test gap; regime-dependent,open,,review_R07.md
+R07-04,R07,MODERATE,Unweighted MAE dominated by smallest-n quartile (49% of error); n-weighted ordering of GBM vs persistence flips; constant-width unclipped intervals,open,,review_R07.md
+R07-05,R07,MODERATE,Latest release as truth has 0-4 years exposure for test/external targets; revision probability rises with age; control with >=6y exposure targets given for persistence only,open,,review_R07.md
+R07-06,R07,MODERATE,1 pp absolute margin unjustified; margin curve relative and SE-unit revisions; withdrawals (498; 6.9% if counted) outside headline,open,,review_R07.md
+R07-07,R07,MODERATE,Cochran-Armitage 4-year: real-time window already includes pre-v revisions; proxy gives 1.4% change and 4.3% among trending windows; ignores overdispersion; kappa inflated by 68% no-trend,open,,review_R07.md
+R07-08,R07,MODERATE,One-year horizon only; persistence control at h=2-4 shows same null but other models untested,open,,review_R07.md
+R07-09,R07,MINOR,76.3% equal-to-first-release is a floating-point artefact (about 90% within 1e-6 pp),open,,review_R07.md
+R07-10,R07,MINOR,Logit transform immaterial (raw vs logit trend MAE 3.349 vs 3.349); report to pre-empt objection,open,,review_R07.md
+R07-11,R07,MINOR,Sampling variance share bracket (50% to ~100%) is uninformative; MDC is a floor because n<10 cells suppressed,open,,review_R07.md
