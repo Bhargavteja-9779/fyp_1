@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it."
+title: "Real-time reliability of European antimicrobial-resistance surveillance (EARS-Net): analysis code"
+authors:
+  - name: "AUTHOR NAMES TO BE ADDED BY THE HUMAN AUTHORS"
+version: 0.1.0
+license: MIT
