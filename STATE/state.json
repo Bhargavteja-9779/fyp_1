@@ -1,6 +1,6 @@
 {
-  "phase": "P7_manuscript",
-  "step": "7.0_manuscript_draft",
+  "phase": "P8_review",
+  "step": "8.0_reviewer_calibration",
   "status": "in_progress",
   "completed_steps": [
     "0.1",
@@ -14,9 +14,10 @@
     "4.1",
     "4.2",
     "4.3",
-    "6.0"
+    "6.0",
+    "7.0"
   ],
-  "next_action": "Write manuscript v0 (Frontiers in Public Health, Original Research) with {{placeholders}} filled from results; titles (H.2); style_lint, check_numbers, citation verification; then E.6 re-score and review rounds R0-R13",
+  "next_action": "J.2b collect >=20 real public peer reviews -> REVIEW/real_reviewer_patterns.md (subagent); create Supplementary Table S1 (deviations), RECORD checklist, AUTHOR_VERIFICATION_CHECKLIST; then review rounds R0-R13 with fresh subagents",
   "target_journal": "Frontiers in Public Health",
   "publisher": "Frontiers Media SA",
   "topic": "Real-time reliability of European AMR surveillance: revisions of EARS-Net country estimates between annual releases, their mechanisms, and consequences for trend flags and forecast evaluation",

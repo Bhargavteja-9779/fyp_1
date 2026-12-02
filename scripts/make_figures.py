@@ -110,3 +110,24 @@ def fig_noise_paired():
 
 if __name__ == "__main__":
     fig_forecast(); fig_noise_paired()
+
+def fig_design():
+    from matplotlib.patches import FancyBboxPatch
+    fig, ax = plt.subplots(figsize=(7.2, 2.6)); ax.axis("off"); ax.set_xlim(0, 10); ax.set_ylim(0, 4)
+    def box(x, y, w, h, txt, col):
+        ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.05,rounding_size=0.08", fc=col, ec=INK2, lw=0.6))
+        ax.text(x + w / 2, y + h / 2, txt, ha="center", va="center", fontsize=6.8, color=INK, wrap=True)
+    box(0.0, 1.3, 2.35, 1.4, "ECDC Surveillance Atlas\narchived annual releases\nEARS-Net 2014–2025\nFWD-AMR 2019–2021", "#eaf2fc")
+    box(2.75, 1.3, 2.0, 1.4, "Cells: country ×\npathogen–antimicrobial\ngroup × data year\nfirst vs latest release", "#eaf2fc")
+    items = [("A1–A2 Revision size\nand correlates", 3.1), ("A3 + U1 Trend flags,\nmap classes, rankings", 2.2),
+             ("A4 Forecasts under real-time\nvs revised data (7 models)", 1.3), ("U2 Replication (FWD-AMR)\nU4 Sampling-noise floor", 0.4)]
+    for txt, y in items:
+        box(5.3, y, 2.6, 0.75, txt, "#fdf0e8")
+    box(8.4, 1.3, 1.5, 1.4, "Locked test\n2021–2023\nExternal\n2024–2025\n(A4 only)", "#e6f7f2")
+    for x0, x1, y in [(2.4, 2.7, 2.0), (4.8, 5.25, 2.0)]:
+        ax.annotate("", xy=(x1, y), xytext=(x0, y), arrowprops=dict(arrowstyle="->", color=INK2, lw=0.8))
+    ax.annotate("", xy=(8.35, 1.7), xytext=(7.95, 1.68), arrowprops=dict(arrowstyle="->", color=INK2, lw=0.8))
+    save(fig, "fig1_design")
+
+if __name__ == "__main__":
+    fig_design()

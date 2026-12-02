@@ -1,0 +1,20 @@
+# Design constants from PREREGISTRATION.md (not results). One per line: value  # reason
+1      # revision margin (pp); also 'first'
+2      # threshold 2 pp; 2 versions
+5      # threshold 5 pp; 5% tested-count change; 5 ARIMA candidates; top five
+10     # minimum tested isolates; minimum countries; ten seeds
+20     # max configurations per grid
+0.05   # alpha
+80     # interval level / power
+95     # interval level
+2000   # bootstrap replicates
+2,000  # bootstrap replicates
+3      # mean of last three years / minutes
+4      # 4-year trend window; four years
+7      # seven models
+14     # fourteen contrasts
+3.13   # Python version
+2.0    # (not used)
+25     # ECDC map class boundary
+50     # ECDC map class boundary
+100    # percentage scaling constant in noise formula

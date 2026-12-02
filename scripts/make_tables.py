@@ -74,3 +74,14 @@ rows = [
  {"Analysis": f"U4 Minimum detectable change, data year {u4['latest_data_year']} (median, IQR, pp)", "Result": f"{u4['mdc_median_pp']:.1f} ({u4['mdc_iqr'][0]:.1f} to {u4['mdc_iqr'][1]:.1f})"},
 ]
 out(pd.DataFrame(rows), "table5_amendment")
+
+# Table 1: data overview by data year (from the primary revision table in results/)
+import glob, yaml
+d = [x for x in glob.glob(str(ROOT / "results/runs/a1a3/*/seed_0")) if (lambda c: c["tag"] == "main" and c["mode"] == "full")(yaml.safe_load(open(x + "/config.yaml")))][0]
+rv = pd.read_csv(Path(d) / "revision_table.csv.gz", dtype={"country": str}, keep_default_na=False, na_values={c: [""] for c in ["pct_r_first", "n_tested_first", "delta"]})
+rv = rv[rv.t.between(2014, 2024) & rv.pct_r_first.notna() & (rv.n_tested_first >= 10)]
+t1 = rv.groupby("t").agg(Countries=("country", "nunique"), Groups=("group", "nunique"), Cells=("group", "size"),
+                         **{"Median tested isolates per cell": ("n_tested_first", "median")},
+                         **{"Releases after first": ("years_since_first", "first")}).reset_index().rename(columns={"t": "Data year"})
+t1["Median tested isolates per cell"] = t1["Median tested isolates per cell"].round(0).astype(int)
+out(t1, "table1_data")
