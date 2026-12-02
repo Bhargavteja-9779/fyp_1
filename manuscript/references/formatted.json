@@ -45,5 +45,7 @@
  "armitage1955": "Armitage P. Tests for Linear Trends in Proportions and Frequencies. Biometrics. 1955;11(3):375. doi:10.2307/3001775",
  "fieldwelsh2007": "Field CA, Welsh AH. Bootstrapping Clustered Data. Journal of the Royal Statistical Society Series B: Statistical Methodology. 2007;69(3):369-390. doi:10.1111/j.1467-9868.2007.00593.x",
  "hyndman2008": "Hyndman RJ, Khandakar Y. Automatic Time Series Forecasting: The forecast Package for R. J. Stat. Soft. 2008;27(3). doi:10.18637/jss.v027.i03",
- "ecdcatlas": "European Centre for Disease Prevention and Control. Surveillance Atlas of Infectious Diseases. Stockholm: ECDC; 2026. Available from: https://atlas.ecdc.europa.eu/public/index.aspx [accessed 02 December 2026]"
+ "ecdcatlas": "European Centre for Disease Prevention and Control. Surveillance Atlas of Infectious Diseases. Stockholm: ECDC; 2026. Available from: https://atlas.ecdc.europa.eu/public/index.aspx [accessed 02 December 2026]",
+ "jeffrey2020": "Jeffrey B, Aanensen DM, Croucher NJ, Bhatt S. Predicting the future distribution of antibiotic resistance using time series forecasting and geospatial modelling. Wellcome Open Res. 2020;5:194. doi:10.12688/wellcomeopenres.16153.1",
+ "kalanxhi2021": "Kalanxhi E, Osena G, Kapoor G, Klein E. Confidence interval methods for antimicrobial resistance surveillance data. Antimicrob Resist Infect Control. 2021;10(1):91. doi:10.1186/s13756-021-00960-5"
 }

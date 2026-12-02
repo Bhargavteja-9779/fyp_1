@@ -18,3 +18,5 @@
 25     # ECDC map class boundary
 50     # ECDC map class boundary
 100    # percentage scaling constant in noise formula
+0.25   # review-stage alternative margin (pp)
+0.5    # review-stage alternative margin (pp); continuity correction

@@ -22,3 +22,16 @@ Source: the protocol file in the code repository (version-controlled). Protocol 
 | Damped ETS | statsmodels ExponentialSmoothing, additive damped trend, damping estimated or fixed at 0.8 or 0.9, window 6 or 10 years |
 | ARIMA | Lowest AIC among (0,1,0)+drift, (1,1,0)+drift, (0,1,1)+drift, (1,0,0)+mean, (0,1,0); window 6, 8 or 10 years |
 | Gradient boosting | LightGBM regression of the one-year change in logit %R on lags 1–3, last change, 3-year mean, log tested isolates, series length and group; trained on all within-vintage pairs; 12 configurations; 10 seeds |
+
+## Further differences between protocol and implementation (identified by code audit)
+| ID | Change | Effect |
+|---|---|---|
+| D10 | Empirical-Bayes model (M6) implemented as per-series logit-linear slopes shrunk to the group mean, not a binomial GLMM | Different model class from protocol; it was neither best nor worst |
+| D11 | Gradient boosting (M7) did not use country encodings; tuned on single-seed MAE, evaluated as a 10-seed average | Possible small advantage or disadvantage for M7 |
+| D12 | Linear-trend window (M3) tuned over 3–8 years rather than fixed at 5 | Tuning favours M3 slightly |
+| D13 | Tuning budgets differed between models (1 to 12 configurations) | Unequal tuning; persistence (untuned) was not beaten |
+| D14 | Persistence and mean of last 3 years computed after a continuity correction (0.5 isolates) on the logit scale | MAE differs from the raw last value by about 0.01 pp |
+| D15 | R3 development forecasts reuse R1 point forecasts; for M6 the shrinkage pool depends on the target set, so the reuse is not exactly identical for M6 | Affects only R3 hyperparameter selection for M6; R3 release forecasts were refitted |
+
+## Analyses added during peer review (post hoc; not pre-registered)
+Revision proportions by pathogen–antimicrobial group and period, by country and by release transition; release of the largest jump for each large revision; withdrawal causes; inclusion of withdrawn cells using latest-release counts; worst-case bound; alternative margins (0.25 and 0.5 pp, relative 10%, one binomial standard error, isolate-weighted); trend agreement among assessments with a trend in either version and a bootstrap interval for kappa; variance share from the z-statistic; minimum detectable change with overdispersion and by prevalence; within-series step for P. aeruginosa; comparison of archived versions; frequentist refit of the correlates model; paired comparisons of each model with persistence (Holm-adjusted), isolate-weighted differences, external contrast restricted to 2024 targets, equivalence margin of ±0.1 pp, and target-year sampling floor. The forecasting additions re-used stored predictions from the single locked test and external evaluations; no model was refitted or re-selected.

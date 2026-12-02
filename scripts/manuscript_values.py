@@ -108,3 +108,42 @@ pa = {r["pathogen"]: r for r in m["a1a3_main"]["a1_by_pathogen"]}
 V["max_other_pathogen_gt1"] = pct(max(r["share_gt1pp"] for k, r in pa.items() if k != "Pseudomonas aeruginosa"))
 V.pop("o3_union", None)
 (R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
+
+# ---- values for review rounds R1–R7 (results/review_r1.json) ----
+Y = json.load(open(R / "review_r1.json"))
+def c2(x, k=1): return f"{100*x['est']:.{k}f}% (95% CI {100*x['lo']:.{k}f} to {100*x['hi']:.{k}f}%)"
+g10 = sorted(Y["groups_over_10pct"], key=lambda r: -r["share_big"])
+pip = [r for r in g10 if "Piperacillin" in r["group"]][0]; comb = [r for r in g10 if "Combined" in r["group"]][0]
+V.update(unchanged_tol=pct(Y["share_unchanged_tol"]), pa_comb_share=c2(comb["ci"], 0), pa_pip_share=c2(pip["ci"], 0),
+         pa_pip_n=num(pip["n"]), pa_comb_n=num(comb["n"]), pa_pip_down=pct(pip["share_big_down"], 0), pa_pip_mean_big=f"{pip['mean_delta_big']:.1f}",
+         n_groups_over10=num(len(g10)), pa_share_big=pct(Y["pa_share_of_big"], 0),
+         period_early=c2(Y["period_share_big"]["2014-2020"]), period_late=c2(Y["period_share_big"]["2021-2024"]))
+jr = Y["big_revision_jump_release"]; nb = sum(jr.values())
+V.update(jump_2019=num(jr.get("2019", 0)), jump_2021=num(jr.get("2021", 0)), jump_n=num(nb), jump_2019_2021_pct=pct((jr.get("2019", 0) + jr.get("2021", 0)) / nb, 0))
+tr = {f"{t['from_release']}-{t['to_release']}": t for t in Y["release_transitions"]}
+V.update(tr1819_changed=pct(tr["2018-2019"]["share_changed"]), tr2021_changed=pct(tr["2020-2021"]["share_changed"]),
+         tr_other_max=pct(max(t["share_changed"] for k, t in tr.items() if k not in ("2018-2019", "2020-2021"))))
+wc = Y["withdrawn_causes"]; wo = Y["withdrawn_other_by_group_top"]
+V.update(wd_threshold=num(wc.get("first-release n 10-19 (publication threshold)", 0)), wd_discontinued=num(wc.get("group discontinued", 0)),
+         wd_spn_pen=num(wo.get("Streptococcus pneumoniae|Penicillins", 0)),
+         wd_residual=num(wc.get("other", 0) - wo.get("Streptococcus pneumoniae|Penicillins", 0)),
+         incl_wd_n=num(Y["incl_withdrawn_with_counts"]["n_added"]), incl_wd_gt1=c2(Y["incl_withdrawn_with_counts"]["share_gt1"]),
+         worst_case=pct(Y["worst_case_revised_or_withdrawn"]), worst_case_nonadmin=pct(Y["worst_case_excluding_administrative"]))
+mg = Y["margins"]
+V.update(m025=pct(mg["gt_0.25pp"]), m05=pct(mg["gt_0.5pp"]), m_rel=pct(mg["relative_gt10pct_of_first"]), m_se=pct(mg["gt_1se"]), m_w=pct(mg["isolate_weighted_gt1pp"]))
+ct = Y["by_country_top"]; top = list(ct.items())[0]
+V.update(cty_top=f"{top[0]}", cty_top_share=pct(top[1]["share"]), cty_zero=num(Y["n_countries_zero"]))
+V.update(a3_trend_n=num(Y["a3_any_trend"]["n"]), a3_trend_changed=c2(Y["a3_any_trend"]["share_changed"]),
+         a3_kappa_ci=f"{Y['a3_kappa_ci']['est']:.3f} (95% CI {Y['a3_kappa_ci']['lo']:.3f} to {Y['a3_kappa_ci']['hi']:.3f})")
+V.update(vs_z=c2(Y["variance_share_z"], 0), var_z=f"{Y['var_z']:.2f}", mdc_od=f"{Y['mdc_overdispersed_median']:.1f}",
+         mdc_p2=f"{Y['mdc_by_prevalence']['p<2%']:.1f}", mdc_p25=f"{Y['mdc_by_prevalence']['>=25%']:.1f}")
+mv = Y["model_vs_persistence_holm"]
+V.update(n_worse_holm=num(sum(1 for r in mv if r["p_holm"] < 0.05 and r["diff"] > 0)), n_better_holm=num(sum(1 for r in mv if r["p_holm"] < 0.05 and r["diff"] < 0)),
+         n_mv=num(len(mv)), eq_margin=f"{Y['equivalence_margin_pp']:.1f}")
+gbw = [r for r in mv if r["model"] == "M7_gbm"]
+V.update(gbm_w_test=f"{[r for r in gbw if r['split']=='test'][0]['weighted_diff']:+.2f}", gbm_w_ext=f"{[r for r in gbw if r['split']=='external'][0]['weighted_diff']:+.2f}")
+pa_steps = Y["pa_step_mean_by_transition"]
+V.update(pa_step_1920=f"{pa_steps['2019->2020']:.1f}", pa_step_range=f"{min(pa_steps.values()):.1f} to {max(pa_steps.values()):.1f}")
+av = Y["archive_version_comparison"]
+V.update(dup_2018_only=num(av["2018.AMR.YEARLY.V1 vs 2018.AMR.YEARLY.V2"]["only_a"]), dup_2015_differ=num(av["2015.AMR.YEARLY vs 2015.AMR.YEARLY.V1"]["differ"]))
+(R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))

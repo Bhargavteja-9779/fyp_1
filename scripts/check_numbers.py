@@ -23,7 +23,7 @@ allowed = set()
 V = json.load(open(ROOT / "results/manuscript_values.json"))
 for v in V.values():
     allowed |= set(re.findall(r"-?\d[\d,]*\.?\d*", str(v)))
-for f in (ROOT / "tables").glob("*.csv"):
+for f in list((ROOT / "tables").glob("*.csv")) + list((ROOT / "supplementary").glob("*.csv")):
     allowed |= set(re.findall(r"-?\d[\d,]*\.?\d*", f.read_text()))
 for line in (ROOT / "manuscript/number_allowlist.txt").read_text().splitlines():
     if line.strip() and not line.startswith("#"):

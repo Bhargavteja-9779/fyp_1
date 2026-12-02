@@ -10,7 +10,8 @@ def ci(x, k=1, pct=False):
     f = 100 if pct else 1
     return f"{f*x['est']:.{k}f} ({f*x['lo']:.{k}f} to {f*x['hi']:.{k}f})"
 def out(df, name):
-    df.to_csv(T / f"{name}.csv", index=False); (T / f"{name}.md").write_text(df.to_markdown(index=False) + "\n")
+    d = (ROOT / "supplementary") if name.startswith("tableS") else T
+    df.to_csv(d / f"{name}.csv", index=False); (d / f"{name}.md").write_text(df.to_markdown(index=False) + "\n")
 
 # Table 2: revision summary, primary and sensitivity analyses
 rows = []
@@ -45,7 +46,7 @@ glm = [X.get(t) for t in raw.term]
 out(pd.DataFrame({"Term": a2.term,
                   "Bayesian mixed model, OR (95% CrI)": [f"{o:.2f} ({l:.2f} to {h:.2f})" for o, l, h in zip(a2.OR, a2.lo, a2.hi)],
                   "Logistic regression, country-clustered SE, OR (95% CI)": [f"{g['OR']:.2f} ({g['lo']:.2f} to {g['hi']:.2f})" if g and g["hi"] < 1e6 and g["OR"] > 1e-6 else "not estimable (no revised cells)" for g in glm]}),
-    "table3_revision_correlates")
+    "tableS3_revision_correlates")
 
 # Table 4: forecasting
 a = pd.DataFrame(m["a4"]); c = pd.DataFrame(st["a4_contrast_R2_minus_R1"])
@@ -96,3 +97,42 @@ t1 = rv.groupby("t").agg(Countries=("country", "nunique"), Groups=("group", "nun
                          **{"Releases after first": ("years_since_first", "first")}).reset_index().rename(columns={"t": "Data year"})
 t1["Median tested isolates per cell"] = t1["Median tested isolates per cell"].round(0).astype(int)
 out(t1, "table1_data")
+
+
+# Table 3 (review round 1): revision by pathogen–antimicrobial group and period; Supplementary Table S4: release transitions
+Y = json.load(open(ROOT / "results/review_r1.json"))
+g = pd.DataFrame(Y["by_group_period"])
+piv = g.pivot_table(index="group", columns="period", values=["share_big", "n"], aggfunc="first")
+rows = []
+for grp in piv.index:
+    e, l = piv.loc[grp, ("share_big", "2014-2020")], piv.loc[grp, ("share_big", "2021-2024")]
+    ne, nl = piv.loc[grp, ("n", "2014-2020")], piv.loc[grp, ("n", "2021-2024")]
+    rec = [r for r in Y["by_group_period"] if r["group"] == grp and r["period"] == "2014-2020"]
+    ci = rec[0].get("ci") if rec else None
+    rows.append({"Pathogen–antimicrobial group": grp.replace("|", ": "), "Cells 2014–2020": "" if pd.isna(ne) else int(ne),
+                 "Revised > 1 pp 2014–2020, % (95% CI)": "" if pd.isna(e) else (f"{100*e:.1f} ({100*ci['lo']:.1f} to {100*ci['hi']:.1f})" if ci else f"{100*e:.1f}"),
+                 "Cells 2021–2024": "" if pd.isna(nl) else int(nl), "Revised > 1 pp 2021–2024, %": "" if pd.isna(l) else f"{100*l:.1f}", "_sort": -(e if not pd.isna(e) else 0)})
+t3 = pd.DataFrame(rows).sort_values("_sort").drop(columns="_sort")
+out(t3, "table3_revision_by_group")
+tr = pd.DataFrame(Y["release_transitions"])
+tr = pd.DataFrame({"From release": tr.from_release, "To release": tr.to_release, "Cells compared (data years 2014 onwards)": tr.n,
+                   "Changed, %": (100 * tr.share_changed).round(1), "Changed > 1 pp, %": (100 * tr.share_gt1).round(2), "Changed > 1 pp, n": tr.n_gt1})
+out(tr, "tableS4_release_transitions")
+# Supplementary Table S2: literature searches
+sl = pd.read_csv(ROOT / "literature/search_log.csv")
+s2 = sl.groupby(["source", "query"], as_index=False).agg(date=("date_utc", "min"), hits=("hit_count", "first"))
+s2["date"] = s2["date"].str[:10]
+out(s2[["date", "source", "query", "hits"]].rename(columns={"date": "Date", "source": "Database", "query": "Query", "hits": "Hits"}), "tableS2_searches")
+
+# Supplementary Table S5 (review): minimum detectable year-on-year change lookup by isolates and prevalence
+from scipy.stats import norm as _n
+phi = json.load(open(ROOT / "results/extra_r0.json"))["dispersion_median"]
+zz = _n.ppf(.975) + _n.ppf(.8)
+rows = []
+for n_ in (20, 50, 100, 200, 500, 1000, 2000):
+    r = {"Isolates per year": n_}
+    for p_ in (0.01, 0.05, 0.10, 0.25, 0.50):
+        mdc = 100 * zz * (2 * p_ * (1 - p_) / n_) ** 0.5
+        r[f"p = {int(100*p_)}%: binomial / overdispersed (pp)"] = f"{mdc:.1f} / {mdc * phi ** 0.5:.1f}"
+    rows.append(r)
+out(pd.DataFrame(rows), "tableS5_mdc_lookup")

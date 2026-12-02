@@ -13,7 +13,7 @@ def vancouver(m):
         names = [f"{a.get('family','')} {''.join(p[0] for p in a.get('given','').split())}" for a in m["editor"]]
     auth = ", ".join(names[:6]) + (", et al" if len(names) > 6 else "")
     import re; title = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", (m.get("title") or [""])[0])).strip().rstrip(".")
-    jour = (m.get("short-container-title") or m.get("container-title") or [""])[0]
+    import html as _h; jour = _h.unescape((m.get("short-container-title") or m.get("container-title") or [""])[0])
     y = (m.get("issued", {}).get("date-parts") or [[None]])[0][0]
     vol, iss, pg = m.get("volume", ""), m.get("issue", ""), m.get("page", "") or m.get("article-number", "")
     s = f"{auth}. {title}." + (f" {jour.rstrip('.')}." if jour else "") + (f" {y}" if y else "")

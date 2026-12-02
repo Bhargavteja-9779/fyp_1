@@ -94,3 +94,23 @@ def test_release_refused_without_reason():
     r = subprocess.run([sys.executable, str(ROOT / "run_all.py"), "--mode", "quick", "--only", "a4_release"],
                        capture_output=True, text=True, cwd=ROOT)
     assert r.returncode != 0 and "Refusing" in (r.stderr + r.stdout)
+
+def test_wis_and_holm_and_mdc():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import a4_stats as S
+    d = pd.DataFrame(dict(truth=[5.0], pred=[5.0], lo80=[4.0], hi80=[6.0], lo95=[3.0], hi95=[7.0]))
+    # perfect median, truth inside both intervals: WIS = (0.1*2 + 0.025*4)/2.5
+    assert float(S.wis(d).iloc[0]) == pytest.approx((0.1 * 2 + 0.025 * 4) / 2.5)
+    adj = S.holm([0.01, 0.04, 0.03])
+    assert list(np.round(adj, 3)) == [0.03, 0.06, 0.06]
+    from scipy.stats import norm
+    mdc = 100 * (norm.ppf(.975) + norm.ppf(.8)) * np.sqrt(2 * .1 * .9 / 100)
+    assert mdc == pytest.approx(11.88, abs=0.05)
+
+def test_r3_equals_r1_point_forecasts_for_series_models():
+    w = synth_w()
+    for md in ["M1_persistence", "M3_lintrend"]:
+        a = FC.forecast_origin(w, 2019, "R1", md, FC.GRIDS[md][0]).set_index(["country", "group"]).pred
+        b = FC.forecast_origin(w, 2019, "R3", md, FC.GRIDS[md][0]).set_index(["country", "group"]).pred
+        common = a.index.intersection(b.index)
+        assert np.allclose(a[common], b[common])
