@@ -1,6 +1,6 @@
 {
   "phase": "P8_review",
-  "step": "8.3_verify_R1_R7_then_R8_R13",
+  "step": "8.5_reviews_R8_R13_running",
   "status": "in_progress",
   "completed_steps": [
     "0.1",
@@ -17,7 +17,7 @@
     "6.0",
     "7.0"
   ],
-  "next_action": "Independent verifier for R1-R7 fixes; E.6 re-score (methods/results changed); then R08-R13 reviewers",
+  "next_action": "Collect R08-R13 (REVIEW/review_RNN.md, issues_RNN.csv; R05 once misnamed its files - check names), merge issues, fix, verify; then J.5 full cycles with new reviewers until two consecutive minor-only cycles",
   "target_journal": "Frontiers in Public Health",
   "publisher": "Frontiers Media SA",
   "topic": "Real-time reliability of European AMR surveillance: revisions of EARS-Net country estimates between annual releases, their mechanisms, and consequences for trend flags and forecast evaluation",
@@ -29,7 +29,7 @@
   "open_major": 0,
   "open_moderate": 0,
   "novelty_iteration": 1,
-  "benchmark_score": 38,
+  "benchmark_score": 39,
   "benchmark_gate_passed": true,
   "consecutive_minor_only_rounds": 0,
   "stall_counter": 0,
