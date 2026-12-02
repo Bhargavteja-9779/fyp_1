@@ -5,7 +5,7 @@
 - P5 pre-registration v1 (experiments/PREREGISTRATION.md, local tag prereg-v1).
 - P6 code: src/amrrev, run_all.py (--release lock), tests (11 pass). Full A1–A3 done: revisions negligible (H1 not supported) — see LOG.
 ## Running
-- `python run_all.py --mode full --only a4_dev` (background, log results/a4_dev_full.log; resumable: rerun same command, DONE folders skipped). ARIMA/ETS fits are the slow part (~1–2 h on 4 CPUs).
+- A4 release run: `python run_all.py --mode full --only a4_release --release --reason "..."` (log results/a4_release_full.log; resumable). Dev finished (results/a4_selected_full.json).
 - Subagents (may be lost on restart): literature matrix -> literature/matrix.csv + prior_art_search.md; benchmark -> benchmark/reference_set.csv + rubric_scores.csv. If files are missing, re-run those tasks.
 ## Next three actions
 1. When A4 dev completes: `python run_all.py --mode full --only a4_release --release --reason "prereg release run v1"`; commit results.
