@@ -1,0 +1,15 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+R04-01,R04,MODERATE,H2 null has no equivalence margin; bootstrap p-values have 1/2000 resolution and Holm result is Monte-Carlo fragile,open,,review_R04.md
+R04-02,R04,MODERATE,Real-time vintage uses last version of multi-version years; S1 not applied to forecasting; release suffix parsing fragile,open,,review_R04.md
+R04-03,R04,MODERATE,Forecast set and M6 pool conditioned on target availability; R3 reuse not identical for M6,open,,review_R04.md
+R04-04,R04,MODERATE,Unequal tuning budgets; GBM scored as 10-seed ensemble; grid-edge and regime-specific configs confound R2-R1,open,,review_R04.md
+R04-05,R04,MODERATE,Bootstrap clusters only by country; release/year dependence ignored; ~30 clusters percentile CIs,open,,review_R04.md
+R04-06,R04,MODERATE,Trend reclassification near-trivial by construction; direction from OLS slope not CA statistic (8 sign mismatches),open,,review_R04.md
+R04-07,R04,MODERATE,VB mixed model over-confident (146 events); Discussion relies on non-robust P. aeruginosa association,open,,review_R04.md
+R04-08,R04,MODERATE,Test lock is a CLI convention; post hoc unadjusted analyses on test predictions contradict evaluated once,open,,review_R04.md
+R04-09,R04,MODERATE,Sampling-noise section: significance share is power-driven; target floor biased and not persistence floor; MDC approximations,open,,review_R04.md
+R04-10,R04,MINOR,Prediction intervals additive homoscedastic unbounded; coverage not conditional; WIS only for R1,open,,review_R04.md
+R04-11,R04,MINOR,Series with gaps treated as annual; ARIMA AIC compared across differencing orders,open,,review_R04.md
+R04-12,R04,MINOR,Withdrawn conflates withdrawal and suppression; ties in top-5 ranking,open,,review_R04.md
+R04-13,R04,MINOR,Unrecorded deviations from pre-registration (M6 GLMM to EB; M7 country; M3 window; tuning budget; EPS smoothing; seed aggregation),open,,review_R04.md
+R04-14,R04,MINOR,Unit tests do not test leakage by perturbation or WIS/MDC/Holm/R3 identity,open,,review_R04.md
