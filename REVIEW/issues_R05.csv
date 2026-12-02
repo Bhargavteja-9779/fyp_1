@@ -1,0 +1,13 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+R05-01,R05,MAJOR,Pooled 1.6% hides systematic downward revision pocket in P. aeruginosa pip-taz and combined groups (24-26% >1pp for 2014-2020; 10% threshold exceeded; all 47 large pip-taz revisions negative),open,,review_R05.md
+R05-02,R05,MAJOR,Revisions occur at two release events (2019 and 2021; 75% of >1pp revisions); low later rates reflect ECDC extraction practice; years-since-first-release is confounded with events,open,,review_R05.md
+R05-03,R05,MAJOR,Withdrawn cells are administrative: suppression threshold rose from 10 to 20 in 2021 release and two S. pneumoniae groups discontinued; S3 sensitivity vacuous; n 10-19 cells excluded from primary (3.2% >1pp CI 0-9.5%),open,,review_R05.md
+R05-04,R05,MAJOR,Snapshot validity not demonstrated; duplicate versions (2021 V1=V2; CURRENT=2023); 2018 V2 drops 389 cells present in V1; need spot-check against published reports,open,,review_R05.md
+R05-05,R05,MAJOR,FWD-AMR replication is effectively one re-extraction event (2020->2021 changed 0 cells); 228 dropped cells unreported; cannot establish generalisation,open,,review_R05.md
+R05-06,R05,MODERATE,Absolute 1 pp margin only; add relative revisions SE-scaled isolate-weighted and per-country results (ES 5.6% IT 4.4% EL 3.9%),open,,review_R05.md
+R05-07,R05,MODERATE,Mixed model misspecified (group x release-event mechanism) and unstable across specifications; replace with stratified estimates,open,,review_R05.md
+R05-08,R05,MODERATE,First-isolate rule and cross-country sampling/testing bias asserted not checked; stable does not mean representative; use stable not reliable,open,,review_R05.md
+R05-09,R05,MODERATE,Trend agreement dominated by null class (68%); among non-null assessments 2% change; Cochran-Armitage ignores overdispersion,open,,review_R05.md
+R05-10,R05,MODERATE,Generalisation overstated: first-release years 2014-2020 give 2.5% vs 0.3% for 2021-2024; recent stability rests on no re-extraction since 2021,open,,review_R05.md
+R05-11,R05,MINOR,Subgroup rates lack intervals/multiplicity control; boundary CIs near zero,open,,review_R05.md
+R05-12,R05,MINOR,Terminology errors: CURRENT not current; <10 threshold statement wrong for latest; withdrawn/suppressed/discontinued conflated,open,,review_R05.md
