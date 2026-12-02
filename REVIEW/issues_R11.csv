@@ -1,0 +1,13 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+R11-01,R11,MAJOR,Archive provenance of first/latest release unverifiable; anchor 2019/2021 events to independent source,open,,review_R11.md
+R11-02,R11,MAJOR,Mechanism narrative (EUCAST/re-extraction) overreaches; 91% of changed cells have changed n; tabulate by n change and direction,open,,review_R11.md
+R11-03,R11,MAJOR,Decision and forecast invariance largely guaranteed by rarity of revisions; test P. aeruginosa and exposed target years; narrow abstract,open,,review_R11.md
+R11-04,R11,MAJOR,Pre-registered overstated (same-day self-registered); P. aeruginosa finding exploratory subgroup of 58 cells without multiplicity control,open,,review_R11.md
+R11-05,R11,MODERATE,Headline 1.6% excludes 5.3% withdrawn and 6.9% worst case; show together in abstract,open,,review_R11.md
+R11-06,R11,MODERATE,Sampling-variation share is scale-dependent and not identified; MDC is lower bound; tangential,open,,review_R11.md
+R11-07,R11,MODERATE,Forecasting section weak: unequal tuning and constant-width intervals; model-ranking claims unsafe,open,,review_R11.md
+R11-08,R11,MODERATE,Non-independence of cells; report number of distinct revision episodes,open,,review_R11.md
+R11-09,R11,MINOR,Trend emulation low power; high kappa driven by no-trend majority,open,,review_R11.md
+R11-10,R11,MINOR,FWD-AMR replication is one re-extraction; relabel as consistency check,open,,review_R11.md
+R11-11,R11,MINOR,Placeholders (DOI/ethics/CRediT/funding/COI/AI model version); weak ref 36; CURRENT release exclusion unexplained,open,,review_R11.md
+R11-12,R11,MINOR,Practical recommendations partly trivial; noise-as-non-signal advice not tied to any decision rule,open,,review_R11.md
