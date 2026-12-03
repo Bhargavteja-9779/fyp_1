@@ -28,3 +28,4 @@
 - 2026-12-03T06:21:45Z J R08 reproduction: minor revision; all upstream outputs reproduce exactly (VB ~1e-5). Fixed: committed selected predictions, --force, verify without overwrite, fwd verify, README/Makefile, pins.
 - 2026-12-03T12:20:36Z J.5 cycle 1 batch 1: C1R00/03/05/11 all major revision (44 issues: 11 MAJOR). Fixed: exposure-matched lag analysis, P. aeruginosa two events, p-values removed, FWD as consistency check, H2 de-emphasised, structured abstract.
 - 2026-12-03T15:25:33Z J.5 cycle 1 batch 2: C1R02/07/10/12 major; ECDC docs consulted (combined indicator inclusion-rule change documented). Restructured: sampling -> Text S1, forecasting short, release-step analysis, pathogen-level contrast, CC BY attribution, Table S1 scripts/commits.
+- 2026-12-03T15:30:35Z J.5 cycle 1 verification: 75/82 closed; 7 reopened + 8 new fixed (ECDC wording aligned to quotes).

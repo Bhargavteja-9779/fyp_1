@@ -205,3 +205,7 @@ V.update(path_max=pct(C1["path_max_gt1"]), worst_path=pct(C1["worst_case_path_or
 peak = max(C1["release_step_hazard"], key=lambda h: h["gt1"] / max(h["n"], 1))
 V["hz_pre_max"] = pct(max(h["gt1"] / h["n"] for h in C1["release_step_hazard"] if int(h["step"][:4]) < 2021))
 (R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
+
+for k in ["perm_p", "cl_p", "cl_n", "cl_higher", "cl_equal"]:
+    V.pop(k, None)
+(R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))

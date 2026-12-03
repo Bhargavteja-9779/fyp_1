@@ -20,6 +20,7 @@ python scripts/extra_analyses.py                   # post hoc analyses, first se
 python scripts/review_r1_analyses.py               # post hoc analyses, second set  -> results/review_r1.json
 python scripts/review_r1b_analyses.py              # post hoc analyses, third set   -> results/review_r1b.json
 python scripts/review_r2_analyses.py               # post hoc analyses, fourth set  -> results/review_r2.json
+python scripts/cycle1_analyses.py                  # post hoc analyses, fifth set   -> results/cycle1.json
 python scripts/manuscript_values.py                # every manuscript number        -> results/manuscript_values.json
 python scripts/make_tables.py && python scripts/make_figures.py
 python scripts/verify_refs.py                      # reference metadata via Crossref

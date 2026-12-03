@@ -1,0 +1,13 @@
+# Second response for cycle 1 (after REVIEW/verification_C1.md)
+- C1R02-07/08: limitations now state that searches found no analysis of the P. aeruginosa revisions and that screening counts were not recorded.
+- C1R03-11: Table S5 shows "not detectable" instead of nan; region figures are descriptive (no CIs) and SA2 uses the 2014 release as baseline, as stated in Table 2.
+- C1R07-04 / C1R10-04: P. aeruginosa forecasting interval now in the abstract.
+- C1R10-11: Table S9 denominator explained in Results 3.2.
+- C1R12-07: claim-level citation check re-run on the current text (in progress at time of writing; see manuscript/references/claim_check_summary.md).
+- NEW-C1-01: README and Makefile include scripts/cycle1_analyses.py.
+- NEW-C1-02/03: ECDC wording aligned with quotes (footnote-visible inclusion-rule change from the report on 2020 data; 2023 report did not calculate a comparison with 2019); citations split (EUCAST requirement → AER2019; I redefinition → Kahlmeter 2017; 20-isolate threshold → SAR2023, AER2023); "applied to all years" stated as observed in data; unreadable AER2022 and missing protocol stated.
+- NEW-C1-04: "replication" and "correlates" wording removed from Table 4, Figure 1 and Table S1.
+- NEW-C1-05: Table S1 header D8–D19; D19 placed after D18.
+- NEW-C1-06: responses now match the files.
+- NEW-C1-07: Results 3.2 distinguishes cells (largest single change) from release-step counts in Table S4. (The JSON key others_step_2020_2021_nchanged_share refers to E. coli only, as the manuscript says.)
+- NEW-C1-08: superseded p-value keys removed from manuscript_values.json.

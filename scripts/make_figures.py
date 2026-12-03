@@ -128,8 +128,8 @@ def fig_design():
         ax.text(x + w / 2, y + h / 2, txt, ha="center", va="center", fontsize=6.8, color=INK, wrap=True)
     box(0.0, 1.3, 2.4, 1.4, "ECDC Surveillance Atlas\narchived annual releases\nEARS-Net 2014–2025\nFWD-AMR 2019–2021", "#eaf2fc")
     box(2.75, 1.3, 2.0, 1.4, "Cells: country ×\npathogen–antimicrobial\ngroup × data year\nfirst vs latest release", "#eaf2fc")
-    items = [("Revision size and correlates;\nwithdrawn cells", 3.1), ("Real-time trend, map-class\nand ranking decisions", 2.2),
-             ("Forecasts with first-release vs\nrevised data (seven models)", 1.3), ("Replication in food- and\nwaterborne stream; sampling", 0.4)]
+    items = [("Revision size and location;\nwithdrawn cells", 3.1), ("Real-time trend, map-class\nand ranking decisions", 2.2),
+             ("Forecasts with first-release vs\nrevised data (seven models)", 1.3), ("Consistency check (food- and\nwaterborne); sampling", 0.4)]
     for txt, y in items:
         box(5.2, y, 2.9, 0.75, txt, "#fdf0e8")
     box(8.4, 1.3, 1.5, 1.4, "Locked test\n2021–2023\nExternal\n2024–2025\n(forecasts only)", "#e6f7f2")

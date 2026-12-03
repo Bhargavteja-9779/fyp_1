@@ -74,7 +74,7 @@ rows = [
  {"Analysis": "ECDC map-class change, first vs latest release (EARS-Net)", "Result": f"{ci(u1['share_class_changed'], 1, True)} % of {u1['n']:,} cells"},
  {"Analysis": "Country ranking stability, Spearman rho (median; minimum)", "Result": f"{r['median_rho']:.3f}; {r['min_rho']:.3f} over {r['n_group_years']} group-years"},
  {"Analysis": "Change in the five highest-%R countries", "Result": f"{r['n_top5_changed']} of {r['n_group_years']} indicator–years ({100*r['share_top5_changed']:.1f}%)"},
- {"Analysis": "FWD-AMR cells revised > 1 pp (data years 2019–2020)", "Result": f"{ci(f['primary']['share_gt1pp'], 1, True)} % of {f['primary']['n_cells']:,} cells"},
+ {"Analysis": "FWD-AMR consistency check: cells revised > 1 pp (data years 2019–2020)", "Result": f"{ci(f['primary']['share_gt1pp'], 1, True)} % of {f['primary']['n_cells']:,} cells"},
  {"Analysis": "FWD-AMR historical cells (2013–2018) revised > 1 pp", "Result": f"{ci(f['historical']['share_gt1pp'], 1, True)} % of {f['historical']['n_cells']:,} cells"},
  {"Analysis": "FWD-AMR trend assessments reclassified", "Result": f"{ci(f['a3']['share_reclassified'], 1, True)} % of {f['a3']['n']} (kappa {f['a3']['kappa']:.3f})"},
  {"Analysis": "Share of variance of year-on-year change attributable to binomial sampling: z scale (95% CI)", "Result": f"{100*Yz['est']:.0f}% ({100*Yz['lo']:.0f} to {100*Yz['hi']:.0f}%), {u4['n_pairs']:,} pairs"},
@@ -130,7 +130,8 @@ for n_ in (20, 50, 100, 200, 500, 1000, 2000):
     r = {"Isolates per year": n_}
     for p_ in (0.01, 0.05, 0.10, 0.25, 0.50):
         import sys as _s; _s.path.insert(0, str(ROOT / "src")); from amrrev.statistics.power import mdc as _mdc
-        r[f"p = {int(100*p_)}%: binomial / overdispersed (pp)"] = f"{100*_mdc(p_, n_):.1f} / {100*_mdc(p_, n_, phi=phi):.1f}"
+        fm = lambda x: "not detectable" if x != x else f"{100*x:.1f}"
+        r[f"p = {int(100*p_)}%: binomial / overdispersed (pp)"] = f"{fm(_mdc(p_, n_))} / {fm(_mdc(p_, n_, phi=phi))}"
     rows.append(r)
 out(pd.DataFrame(rows), "tableS5_mdc_lookup")
 
