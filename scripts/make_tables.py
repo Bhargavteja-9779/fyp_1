@@ -141,3 +141,8 @@ bt = pd.DataFrame(Q["big_breakdown"]).rename(columns={"grp": "Group", "n_changed
 bt["Number tested changed"] = bt["Number tested changed"].map({True: "yes", False: "no"})
 out(bt, "tableS7_large_revisions")
 out(pd.DataFrame({"Release label (latest data year)": Q["release_labels"], "Year the corresponding ECDC annual data were published": [y + 1 for y in Q["release_labels"]]}), "tableS8_release_labels")
+
+# Supplementary Table S9 (cycle 1): revision by number of releases since first release
+C1 = json.load(open(ROOT / "results/cycle1.json"))
+out(pd.DataFrame([{"Releases after first release": r["lag"], "Data years": r["data_years"], "Cells": r["n"],
+                   "Revised > 1 pp, % (95% CI)": f"{100*r['share']:.1f} ({100*r['lo']:.1f} to {100*r['hi']:.1f})"} for r in C1["revision_by_lag"]]), "tableS9_revision_by_lag")

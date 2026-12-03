@@ -48,5 +48,3 @@ Method: shared 8-word sequences between the manuscript (abstract to discussion) 
 | sentis2026 | checked | 0 |  |
 
 Total shared 8-grams: 6. Any non-zero row must be rewritten unless it is a standard name or title (e.g. a dataset or network name).
-
-Scope and limits: compares the manuscript only with PubMed abstracts of cited papers; cited papers without abstracts (editorials, letters, classic papers, web pages) and full texts are not covered. It is not a substitute for a full-text similarity service (e.g. the publisher's iThenticate check).

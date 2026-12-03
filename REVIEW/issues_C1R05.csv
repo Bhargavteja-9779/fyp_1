@@ -1,0 +1,8 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C1R05-01,C1R05,MAJOR,P. aeruginosa pocket is two separate events (pip-taz 2019 release; combined 2021 release with denominator falling in 84% of cells) - likely definition change not re-extraction,open,,review_C1R05.md
+C1R05-02,C1R05,MAJOR,'Nine in ten unchanged' is pooled; DE 75% / ES 49% / NL 44% changed; four countries hold 65% of changes; mostly denominator drift,open,,review_C1R05.md
+C1R05-03,C1R05,MODERATE,Withdrawal causes classified with inconsistent priority; 'other' = 4 threshold-on-revised-n + 5 unexplained combined P. aeruginosa 2020; 'documented' unsupported,open,,review_C1R05.md
+C1R05-04,C1R05,MAJOR,FWD-AMR 'replication' has 3 releases (CURRENT = 2020 V1) latest is 2021; withdrawals 4.8%/8.2% unreported; all 10 large historical revisions are upward Salmonella gentamicin with unchanged n,open,,review_C1R05.md
+C1R05-05,C1R05,MODERATE,EUCAST-reinterpretation explanation for pip-taz not supported (n unchanged in 83 of 139 cells; R breakpoint change not shown),open,,review_C1R05.md
+C1R05-06,C1R05,MODERATE,Headline statistics not reported without the two P. aeruginosa indicators (0.60% vs 1.64% above 1 pp) and pocket-related withdrawals excluded,open,,review_C1R05.md
+C1R05-07,C1R05,MINOR,Cohort details: 31 vs 30 countries (LI); release-of-record V2 choice for 2018/2021 should be stated,open,,review_C1R05.md

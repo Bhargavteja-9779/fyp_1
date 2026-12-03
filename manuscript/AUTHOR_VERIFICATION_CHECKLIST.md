@@ -19,3 +19,6 @@ The analyses, references and text were produced with the help of an AI assistant
 16. Generative-AI disclosure: the internal reviews described in the manuscript were simulated by an AI assistant; make sure this is stated in the submission system as Frontiers requires.
 17. Run a full-text similarity check (e.g. iThenticate) before submission; REVIEW/similarity_report.md covers only abstracts of cited papers.
 18. manuscript/references/claim_check.csv was produced on an earlier reference numbering; use its `key` column (not ref_number) to match references.
+19. Title page: add word count, figure/table counts and (if requested by the submission system) a scope statement.
+20. Consult ECDC release documentation for the 2019 and 2021 releases (P. aeruginosa piperacillin–tazobactam recalculation; combined-resistance indicator definition) and update the Discussion if it explains the changes.
+21. If ECDC's reuse terms allow, deposit a snapshot of the tidy archived data (data/interim/*.csv.gz) with the code on Zenodo, since the Atlas archive may change.

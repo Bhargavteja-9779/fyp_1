@@ -26,3 +26,4 @@
 - 2026-12-03T03:19:13Z R8 partial (reviewer hit usage limit): independent clone re-download identical in content (1,199,627 rows); a1a3 metrics reproduce (only VB noise ~1e-7, runtime). Fixed: content checksums (gzip timestamps), regenerated S1/S2/S3/S5 runs (no value changes), README full pipeline.
 - 2026-12-03T03:25:27Z J verification R09-R13: 48/58 closed; 10 reopened + 9 new fixed; country-level PA test 26/29 countries (p=4e-6).
 - 2026-12-03T06:21:45Z J R08 reproduction: minor revision; all upstream outputs reproduce exactly (VB ~1e-5). Fixed: committed selected predictions, --force, verify without overwrite, fwd verify, README/Makefile, pins.
+- 2026-12-03T12:20:36Z J.5 cycle 1 batch 1: C1R00/03/05/11 all major revision (44 issues: 11 MAJOR). Fixed: exposure-matched lag analysis, P. aeruginosa two events, p-values removed, FWD as consistency check, H2 de-emphasised, structured abstract.

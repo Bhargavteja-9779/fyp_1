@@ -177,3 +177,21 @@ V.update(cl_n=num(cl["n_countries"]), cl_higher=num(cl["n_higher"]), cl_equal=nu
          u4_cells=num(Q["u4_cells_latest_year"]), pa_lin_dev=f"{Q['dev_r2_minus_r1']['M3_lintrend']['pa']['diff']:+.2f}")
 V["cl_p"] = f"{cl['p_wilcoxon']:.6f}"
 (R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
+
+# ---- cycle 1 (results/cycle1.json) ----
+C1 = json.load(open(R / "cycle1.json"))
+lg = {r["lag"]: r for r in C1["revision_by_lag"]}
+def lc(r): return f"{100*r['share']:.1f}% (95% CI {100*r['lo']:.1f} to {100*r['hi']:.1f}%)"
+V.update(lag1=lc(lg[1]), lag2=lc(lg[2]), lag4=lc(lg[4]), lag2_early=pct(C1["lag2_by_period"]["2014-2020"]), lag2_late=pct(C1["lag2_by_period"]["2021-2023"]))
+ps, cs = C1["pip_step_2018_2019"], C1["comb_step_2020_2021"]
+V.update(pip19_gt1=num(ps["gt1"]), pip19_down=num(ps["gt1_down"]), pip19_n=num(ps["n"]), pip19_nchg=num(ps["n_changed"]), pip19_mean=f"{ps['mean_d_gt1']:.1f}",
+         comb21_n=num(cs["n"]), comb21_changed=num(cs["changed"]), comb21_nchg=num(cs["n_changed"]), comb21_larger=num(cs["n_larger"]),
+         comb21_relN=f"{100*cs['median_rel_n']:.1f}", comb21_gt1=num(cs["gt1"]), others21_nchg=pct(C1["others_step_2020_2021_nchanged_share"]))
+t4 = C1["changed_top4"]
+V.update(top4_names=", ".join(t4.keys()), top4_share=pct(C1["changed_top4_share_of_all"], 0), unchanged_excl_top4=pct(C1["unchanged_excl_top4"]),
+         excl_pa2_gt1=pct(C1["excl_pa2"]["gt1"]), excl_pa2_unch=pct(C1["excl_pa2"]["unchanged"]),
+         fwd_wd=num(C1["fwd_primary_withdrawn"]["withdrawn"]), fwd_first=num(C1["fwd_primary_withdrawn"]["n_first"]),
+         fwd_hist_wd=num(C1["fwd_hist_withdrawn"]["withdrawn"]), fwd_hist_n=num(C1["fwd_hist_withdrawn"]["n"]), fwd_hist_big=num(sum(C1["fwd_hist_big_populations"].values())),
+         exp_max=f"{C1['exposed_max_abs_all']:.2f}", exp_ci=f"{C1['exposed_ci_extreme_all'][0]:.2f} to {C1['exposed_ci_extreme_all'][1]:.2f}",
+         exp_pa_ci=f"{C1['exposed_pa_ci_extreme'][0]:.2f} to {C1['exposed_pa_ci_extreme'][1]:.2f}")
+(R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
