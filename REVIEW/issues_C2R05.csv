@@ -1,0 +1,13 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C2R05-01,C2R05,MAJOR,"'Withdrawn' cells: counts remain published for 369/498; %R recomputes unchanged; mislabel and inflated worst case",open,,review_C2R05.md
+C2R05-02,C2R05,MAJOR,"H1 'not reached under any definition' dilutes exposure; 11.6% withdrawn-or-revised for data years 2014-2017",open,,review_C2R05.md
+C2R05-03,C2R05,MAJOR,"Country bootstrap ignores common release-level shocks; only ~2-4 independent events; CIs too narrow",open,,review_C2R05.md
+C2R05-04,C2R05,MAJOR,"H2 null rests on dilution; P/T indicator MAE changes 6-14%; informative window is the tuning set",open,,review_C2R05.md
+C2R05-05,C2R05,MODERATE,"'External' period is a later-period holdout with identical R1/R2 truth for 2025",open,,review_C2R05.md
+C2R05-06,C2R05,MODERATE,"FWD-AMR replication has 1-2 steps and different pathogens; weak support",open,,review_C2R05.md
+C2R05-07,C2R05,MODERATE,"Non-random retention (Iceland 28% suppressed) and 58 late-appearing cells unreported",open,,review_C2R05.md
+C2R05-08,C2R05,MODERATE,"Release identity: stale CURRENT label, SDW naming change, 2018.V2 as first release",open,,review_C2R05.md
+C2R05-09,C2R05,MODERATE,"Withdrawal cause order contradicts counts (221 vs 210); 'other' is the documented inclusion change",open,,review_C2R05.md
+C2R05-10,C2R05,MINOR,"Breakpoint changes motivate the paper but are invisible to the design",open,,review_C2R05.md
+C2R05-11,C2R05,MINOR,"UK only to data year 2017; '30 countries' heterogeneous",open,,review_C2R05.md
+C2R05-12,C2R05,MINOR,"Mixed-model table unstable across specifications",open,,review_C2R05.md
