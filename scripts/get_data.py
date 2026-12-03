@@ -77,9 +77,22 @@ def main():
                     continue
                 w.writerow([d["Code"], d["Id"], m["population"], m["code"], m["label"], m["unit"],
                             r["GeoCountry"], r["TimeCode"], r["YValue"], r["N"]])
-    with open(ROOT / "data/checksums.sha256", "w") as f:
-        for fn in sorted(RAW.glob("*.json.gz")):
-            f.write(f"{hashlib.sha256(fn.read_bytes()).hexdigest()}  data/raw/{fn.name}\n")
+    write_content_checksum()
+
+def write_content_checksum():
+    """Checksum of the data CONTENT (sorted tidy rows), stable across downloads; gzip byte checksums are not,
+    because gzip stores a timestamp. Verify with: python scripts/get_data.py --verify"""
+    import pandas as pd
+    t = pd.read_csv(INT / "earsnet_vintages.csv.gz", dtype=str, keep_default_na=False)
+    t = t.sort_values(list(t.columns)).reset_index(drop=True)
+    h = hashlib.sha256(t.to_csv(index=False).encode()).hexdigest()
+    (ROOT / "data/checksums.sha256").write_text(f"{h}  data/interim/earsnet_vintages.csv.gz (content: sorted rows, all columns as text)\n")
+    return h
 
 if __name__ == "__main__":
+    if "--verify" in sys.argv:
+        old = (ROOT / "data/checksums.sha256").read_text().split()[0]
+        new = write_content_checksum()
+        print("content checksum", "MATCHES" if old == new else f"DIFFERS (committed {old[:12]}, now {new[:12]})")
+        sys.exit(0 if old == new else 1)
     main()

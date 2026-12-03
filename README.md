@@ -4,17 +4,31 @@ Reproducible analysis of how country-level EARS-Net estimates of the percentage 
 
 ## Reproduce
 ```bash
-bash scripts/setup_env.sh          # pinned Python dependencies
-python scripts/get_data.py          # downloads all archived releases from the ECDC Surveillance Atlas API (~10 min)
-python run_all.py --mode quick      # CPU smoke test touching every code path (~2 min)
-python run_all.py --mode full --only a1a3     # revisions, mechanisms, trend flags, sensitivity analyses (~10 min)
-python run_all.py --mode full --only a4_dev   # forecasting development/tuning (several hours on 4 CPUs; resumable)
+bash scripts/setup_env.sh                         # pinned Python dependencies (Python 3.13 tested)
+python scripts/get_data.py                         # all archived EARS-Net releases from the ECDC Atlas API (~10 min)
+python scripts/get_data.py --verify                # content checksum must MATCH data/checksums.sha256
+python scripts/get_data_fwd.py                     # FWD-AMR releases (replication)
+python run_all.py --mode quick                     # CPU smoke test touching every code path (~2 min)
+pytest -q tests                                    # unit tests (~10 s)
+python run_all.py --mode full --only a1a3          # revisions, trend flags, sensitivity analyses (~5 min)
+python run_all.py --mode full --only amend2        # amendment: map/rank stability, FWD replication, sampling (~1 min)
+python run_all.py --mode full --only a4_dev        # forecasting development (several hours on 4 CPUs; resumable)
 python run_all.py --mode full --only a4_release --release --reason "<why>"   # locked test/external evaluation (logged)
-python scripts/a4_stats.py full && python scripts/collect_results.py
+python scripts/a4_stats.py full                    # forecasting statistics
+python scripts/collect_results.py                  # results/metrics.json, statistics.json
+python scripts/extra_analyses.py                   # post hoc analyses, first set   -> results/extra_r0.json
+python scripts/review_r1_analyses.py               # post hoc analyses, second set  -> results/review_r1.json
+python scripts/review_r1b_analyses.py              # post hoc analyses, third set   -> results/review_r1b.json
+python scripts/review_r2_analyses.py               # post hoc analyses, fourth set  -> results/review_r2.json
+python scripts/manuscript_values.py                # every manuscript number        -> results/manuscript_values.json
 python scripts/make_tables.py && python scripts/make_figures.py
-pytest -q tests
+python scripts/verify_refs.py                      # reference metadata via Crossref
+python scripts/build_manuscript.py                 # manuscript/Final_Manuscript.docx and build/manuscript_filled.md
+python scripts/check_numbers.py && python scripts/style_lint.py && python scripts/similarity_check.py
 ```
-Runs are resumable: finished units have a `DONE` marker under `results/runs/` and are skipped.
+Runs are resumable: finished units have a `DONE` marker under `results/runs/` and are skipped. The forecasting
+release step refuses to run without `--release` and a reason, and logs each access in `results/test_access_log.csv`.
+Gzip files embed a timestamp, so raw-file checksums differ between downloads; the content checksum does not.
 
 ## Layout
 `src/amrrev/` package (data, analysis, models, statistics) · `run_all.py` entry point · `experiments/PREREGISTRATION.md` · `results/` machine-generated outputs (the only source of manuscript numbers) · `tables/`, `figures/` generated from `results/` · `journal_selection/`, `literature/`, `benchmark/`, `REVIEW/` project records · `STATE/` resumable project state.

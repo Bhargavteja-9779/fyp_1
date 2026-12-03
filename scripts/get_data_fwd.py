@@ -44,9 +44,11 @@ def main():
                 if m and r["GeoCountry"]:
                     w.writerow([b["dataset"]["Code"], m["population"], "pct_r" if m["code"].endswith("PROPORTION") else "n_tested",
                                 r["GeoCountry"], r["TimeCode"], r["YValue"]])
-    with open(ROOT / "data/checksums_fwd.sha256", "w") as f:
-        for fn in sorted(RAW.glob("fwd_*.json.gz")):
-            f.write(f"{hashlib.sha256(fn.read_bytes()).hexdigest()}  data/raw/{fn.name}\n")
+    import pandas as pd
+    t = pd.read_csv(INT / "fwd_vintages.csv.gz", dtype=str, keep_default_na=False)
+    t = t.sort_values(list(t.columns)).reset_index(drop=True)
+    h = hashlib.sha256(t.to_csv(index=False).encode()).hexdigest()
+    (ROOT / "data/checksums_fwd.sha256").write_text(f"{h}  data/interim/fwd_vintages.csv.gz (content: sorted rows, all columns as text)\n")
 
 if __name__ == "__main__":
     main()
