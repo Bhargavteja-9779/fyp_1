@@ -1,0 +1,9 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C1R02-01,C1R02,MODERATE,Absolute novelty wording in abstract; no grey-literature search,open,,review_C1R02.md
+C1R02-02,C1R02,MODERATE,Missing prior work on breakpoint/definition changes altering surveillance series (22925456; 25371693; 22677465),open,,review_C1R02.md
+C1R02-03,C1R02,MODERATE,AMR forecasting literature incompletely covered; field-wide claims unverified (Frontiers 2023; China 2025; Cell Genomics 2026),open,,review_C1R02.md
+C1R02-04,C1R02,MODERATE,Real-time/vintage forecast evaluation prior art thin; H2 framing implies gap,open,,review_C1R02.md
+C1R02-05,C1R02,MODERATE,Minimum detectable change prior art not cited and novelty not bounded (Cornaglia 2004; BSAC methods),open,,review_C1R02.md
+C1R02-06,C1R02,MODERATE,Search strategy does not support broader surveillance-system framing (no GLASS/NHSN/GBD revision queries; narrow databases),open,,review_C1R02.md
+C1R02-07,C1R02,MINOR,Absence of literature on the P. aeruginosa revisions not stated as a search result,open,,review_C1R02.md
+C1R02-08,C1R02,MINOR,Table S2 lacks screened/excluded counts,open,,review_C1R02.md
