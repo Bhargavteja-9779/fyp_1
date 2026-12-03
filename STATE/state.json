@@ -1,6 +1,6 @@
 {
   "phase": "P8_review",
-  "step": "9.3_J5_cycle1_batch2_running",
+  "step": "9.5_cycle1_verify_and_claimcheck",
   "status": "in_progress",
   "completed_steps": [
     "0.1",
@@ -17,14 +17,14 @@
     "6.0",
     "7.0"
   ],
-  "next_action": "Collect cycle 1 batch 2 (C1R02, C1R07, C1R10, C1R12); fix; verifier for cycle 1; then cycle 2 with new reviewers (instructions REVIEW/_reviewer_instructions_cycle.md, ROLE CODE C2Rxx)",
+  "next_action": "Collect verification_C1.md and claim_check rerun; fix; then cycle 2 (ROLE CODE C2Rxx, two batches of 4, instructions REVIEW/_reviewer_instructions_cycle.md)",
   "target_journal": "Frontiers in Public Health",
   "publisher": "Frontiers Media SA",
   "topic": "Real-time reliability of European AMR surveillance: revisions of EARS-Net country estimates between annual releases, their mechanisms, and consequences for trend flags and forecast evaluation",
   "datasets": [
     "ECDC Surveillance Atlas EARS-Net (current + archived annual releases 2014-2025)"
   ],
-  "review_round": 13,
+  "review_round": 14,
   "open_fatal": 0,
   "open_major": 0,
   "open_moderate": 0,
