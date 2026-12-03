@@ -1,6 +1,6 @@
 {
   "phase": "P8_review",
-  "step": "8.7_finish_R08_verify_R09_R13",
+  "step": "9.1_J5_cycle1_batch1_running",
   "status": "in_progress",
   "completed_steps": [
     "0.1",
@@ -17,7 +17,7 @@
     "6.0",
     "7.0"
   ],
-  "next_action": "Collect R08 (resumed) and verification_R09_R13; fix reopened; then J.5 full cycle 1 with NEW reviewers (R0,R2,R3,R5,R7,R10,R11,R12) told previous reviewers were too lenient; exit needs two consecutive minor-only cycles",
+  "next_action": "Cycle 1 batch 1 (C1R00, C1R03, C1R05, C1R11) running; then batch 2 (C1R02, C1R07, C1R10, C1R12) using REVIEW/_reviewer_instructions_cycle.md; then fix, verify; count consecutive minor-only cycles",
   "target_journal": "Frontiers in Public Health",
   "publisher": "Frontiers Media SA",
   "topic": "Real-time reliability of European AMR surveillance: revisions of EARS-Net country estimates between annual releases, their mechanisms, and consequences for trend flags and forecast evaluation",
