@@ -66,7 +66,7 @@ def fig_flags():
         for j in range(3):
             ax.text(j, i, f"{int(mat[i, j]):,}", ha="center", va="center", color="white" if mat[i, j] > 300 else INK, fontsize=8)
     ax.set_xticks(range(3), order); ax.set_yticks(range(3), order)
-    ax.set_xlabel("Trend class using latest release"); ax.set_ylabel("Trend class in real time")
+    ax.set_xlabel("Trend class using latest release"); ax.set_ylabel("Trend class, first-release data")
     save(fig, "figS2_trend_flags")
 
 if __name__ == "__main__":
@@ -81,8 +81,8 @@ def fig_forecast():
     order = list(names)
     fig, axs = plt.subplots(1, 2, figsize=(7.2, 2.8), sharey=True)
     for ax, sp, title in zip(axs, ["test", "external"], ["A  Locked test (targets 2021–2023)", "B  External period (targets 2024–2025)"]):
-        for k, (rg, lab, col, off) in enumerate([("R1", "Real-time training and truth (R1)", C[0], -0.15),
-                                                 ("R2", "Latest-release training and truth (R2)", C[1], 0.15)]):
+        for k, (rg, lab, col, off) in enumerate([("R1", "First-release data (R1)", C[0], -0.15),
+                                                 ("R2", "Revised (latest-release) data (R2)", C[1], 0.15)]):
             d = a[(a.split == sp) & (a.regime == rg)].set_index("model").reindex(order)
             y = np.arange(len(order)) + off
             ax.errorbar(d.mae, y, xerr=[d.mae - d.mae_lo, d.mae_hi - d.mae], fmt="o", ms=4, color=col, ecolor=col,
@@ -129,7 +129,7 @@ def fig_design():
     box(0.0, 1.3, 2.4, 1.4, "ECDC Surveillance Atlas\narchived annual releases\nEARS-Net 2014–2025\nFWD-AMR 2019–2021", "#eaf2fc")
     box(2.75, 1.3, 2.0, 1.4, "Cells: country ×\npathogen–antimicrobial\ngroup × data year\nfirst vs latest release", "#eaf2fc")
     items = [("Revision size and correlates;\nwithdrawn cells", 3.1), ("Real-time trend, map-class\nand ranking decisions", 2.2),
-             ("Forecasts under real-time vs\nrevised data (seven models)", 1.3), ("Replication in food- and\nwaterborne stream; sampling", 0.4)]
+             ("Forecasts with first-release vs\nrevised data (seven models)", 1.3), ("Replication in food- and\nwaterborne stream; sampling", 0.4)]
     for txt, y in items:
         box(5.2, y, 2.9, 0.75, txt, "#fdf0e8")
     box(8.4, 1.3, 1.5, 1.4, "Locked test\n2021–2023\nExternal\n2024–2025\n(forecasts only)", "#e6f7f2")

@@ -17,3 +17,5 @@ The analyses, references and text were produced with the help of an AI assistant
 14. Confirm no simultaneous submission elsewhere.
 15. Citations whose support could not be checked from abstracts (manuscript/references/claim_check.csv, verdict UNCHECKABLE: editorials, letters, classic papers, the ECDC Atlas) must be checked against full text, in particular the EUCAST 'susceptible, increased exposure' references used in the Introduction and Discussion.
 16. Generative-AI disclosure: the internal reviews described in the manuscript were simulated by an AI assistant; make sure this is stated in the submission system as Frontiers requires.
+17. Run a full-text similarity check (e.g. iThenticate) before submission; REVIEW/similarity_report.md covers only abstracts of cited papers.
+18. manuscript/references/claim_check.csv was produced on an earlier reference numbering; use its `key` column (not ref_number) to match references.

@@ -81,3 +81,15 @@ out["loader_equiv"] = dict(rows_new=int(len(w)), rows_old_country=int(len(w_old)
 out["release_labels"] = sorted(int(x) for x in w.v.unique())
 (ROOT / "results/review_r2.json").write_text(json.dumps(out, indent=1, default=float))
 print(json.dumps({k: v for k, v in out.items() if k not in ("big_breakdown",)}, indent=0, default=float)[:3000]); print(tab.to_string())
+
+# 7 cluster-respecting check (after verification): per country, share >1pp in the two P. aeruginosa indicators vs all other groups, data years 2014-2020; Wilcoxon signed-rank across countries
+from scipy.stats import wilcoxon
+e2 = prim[prim.t <= 2020].copy()
+e2["pa2"] = e2.group.str.contains("PiperacillinTazobactam") | e2.group.str.startswith("Pseudomonas aeruginosa|Combined")
+cc = e2.groupby(["country", "pa2"]).big.mean().unstack().dropna()
+wst = wilcoxon(cc[True], cc[False], alternative="greater")
+out["country_level_pa_vs_other"] = dict(n_countries=int(len(cc)), n_higher=int((cc[True] > cc[False]).sum()), n_equal=int((cc[True] == cc[False]).sum()),
+                                        median_pa=float(cc[True].median()), median_other=float(cc[False].median()), p_wilcoxon=float(wst.pvalue))
+out["u4_cells_latest_year"] = int(json.load(open(ROOT / "results/metrics.json"))["amend2"]["u4"]["n_cells_latest_year"])
+(ROOT / "results/review_r2.json").write_text(json.dumps(out, indent=1, default=float))
+print(out["country_level_pa_vs_other"])

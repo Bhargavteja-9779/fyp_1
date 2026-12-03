@@ -170,3 +170,10 @@ V.update(big_nchg_pct=pct(Q["big_n_changed_share"], 0), pip_nchg_pct=pct(Q["pip_
          dev_max_all=f"{max(abs(v['all']['diff']) for v in dv.values()):.2f}",
          dev_pa_range=f"{min(v['pa']['lo'] for v in dv.values()):.2f} to {max(v['pa']['hi'] for v in dv.values()):.2f}")
 (R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
+
+# ---- verification of R09–R13 ----
+Q = json.load(open(R / "review_r2.json")); cl = Q["country_level_pa_vs_other"]
+V.update(cl_n=num(cl["n_countries"]), cl_higher=num(cl["n_higher"]), cl_equal=num(cl["n_equal"]), cl_p=f"{cl['p_wilcoxon']:.1e}".replace("e-0", " × 10^-"),
+         u4_cells=num(Q["u4_cells_latest_year"]), pa_lin_dev=f"{Q['dev_r2_minus_r1']['M3_lintrend']['pa']['diff']:+.2f}")
+V["cl_p"] = f"{cl['p_wilcoxon']:.6f}"
+(R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))

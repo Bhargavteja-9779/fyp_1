@@ -139,5 +139,14 @@
   2023,
   2024,
   2025
- ]
+ ],
+ "country_level_pa_vs_other": {
+  "n_countries": 29,
+  "n_higher": 26,
+  "n_equal": 3,
+  "median_pa": 0.21428571428571427,
+  "median_other": 0.0,
+  "p_wilcoxon": 4.128230415855183e-06
+ },
+ "u4_cells_latest_year": 855
 }

@@ -1,5 +1,5 @@
-# Supplementary Table S1. Deviations from and amendments to the pre-registered protocol
-Source: the protocol file in the code repository (version-controlled). Protocol version 1: commit 36d91d1 (2026-12-01). Amendment v2 registered in commit 8cf69dc (2026-12-02 08:21 UTC); its results were committed in aaf3204 (08:25 UTC). Deviation D7 was written into the protocol file before the replication was run but was committed together with the results (aaf3204), so its timing rests on the in-file timestamp only. Deviations D1–D7 are recorded in the protocol file with dates (D6 and D7 with times); D8–D18 were identified later and are recorded only in this table.
+# Supplementary Table S1. Deviations from and amendments to the pre-specified protocol
+Source: the protocol file in the code repository (version-controlled). Protocol version 1: commit 36d91d1 (2026-12-01). Amendment v2 registered in commit 8cf69dc (2026-12-02 08:21 UTC); its results were committed in aaf3204 (08:25 UTC). Deviation D7 was written into the protocol file before the replication was run but was committed together with the results (aaf3204), so its timing rests on the in-file timestamp only. Deviations D1–D7 are recorded in the protocol file with dates (D5–D7 with times); D8–D18 were identified later and are recorded only in this table. The test-access log records, for each locked evaluation, the code commit checked out when the evaluation ran; the external evaluation therefore lists a commit made before its own timestamp.
 
 | ID | When (relative to results) | Change | Reason | Effect on conclusions |
 |---|---|---|---|---|
@@ -10,9 +10,9 @@ Source: the protocol file in the code repository (version-controlled). Protocol 
 | D5 | After primary descriptive results | Sensitivity analysis S3 (include cells with < 10 isolates) is vacuous | First releases never contain %R for cells with fewer than 10 isolates (from the 2021 release the threshold is 20 and applies to all years) | None; reported as vacuous |
 | D6 | Recorded in the protocol before R3 summaries were inspected; partial development runs had been committed 13 seconds earlier, so the timing cannot be independently verified | R3 development forecasts reuse R1 point forecasts | Identical training data by construction | None on point forecasts; R3 cells restricted to those with truth in both releases |
 | D7 | Before the replication was run | FWD-AMR replication restricted to releases 2019–2021 | Later archived releases contain no data | Shorter replication; stated as limitation |
-| Amendment v2 | After primary results and benchmark scoring | Added decision-level stability (map classes, rankings), FWD-AMR replication, sampling-noise floor and minimum detectable change | Independent scoring identified a largely null headline, single data source and no decision-level consequences | Adds analyses; primary results unchanged. Amendment analyses are reported as post hoc additions registered before being run |
-| D8 | After primary results (identified during internal review) | Correlates model used pathogen (not pathogen–antimicrobial group) as fixed effect, fitted as a Bayesian binomial mixed model by variational Bayes with default priors | Several groups had no revised cells, making group effects inestimable | Interpretation at pathogen level only |
-| D9 | Identified during internal review | Pre-registered description of %I+R vs %R around 2019 not possible: %I+R published only for data years 2014–2017 | Data availability | Described for 2014–2017 only |
+| Amendment v2 | After primary results and benchmark scoring | Added decision-level stability (map classes, rankings), FWD-AMR replication, sampling-noise floor and minimum detectable change | AI-generated benchmark scoring (not journal peer review) identified a largely null headline, single data source and no decision-level consequences | Adds analyses; primary results unchanged. Amendment analyses are reported as post hoc additions registered before being run |
+| D8 | After primary results (identified during AI-simulated internal review) | Correlates model used pathogen (not pathogen–antimicrobial group) as fixed effect, fitted as a Bayesian binomial mixed model by variational Bayes with default priors | Several groups had no revised cells, making group effects inestimable | Interpretation at pathogen level only |
+| D9 | Identified during AI-simulated internal review | Pre-registered description of %I+R vs %R around 2019 not possible: %I+R published only for data years 2014–2017 | Data availability | Described for 2014–2017 only |
 
 ## Model implementation details (pre-registered descriptions made precise)
 | Model | Implementation |
@@ -23,7 +23,7 @@ Source: the protocol file in the code repository (version-controlled). Protocol 
 | ARIMA | Lowest AIC among (0,1,0)+drift, (1,1,0)+drift, (0,1,1)+drift, (1,0,0)+mean, (0,1,0); window 6, 8 or 10 years |
 | Gradient boosting | LightGBM regression of the one-year change in logit %R on lags 1–3, last change, 3-year mean, log tested isolates, series length and group; trained on all within-vintage pairs; 12 configurations; 10 seeds |
 
-## Further differences between protocol and implementation (identified by code audit)
+## Further differences between protocol and implementation (identified by an AI-simulated code audit)
 | ID | Change | Effect |
 |---|---|---|
 | D10 | Empirical-Bayes model (M6) implemented as per-series logit-linear slopes shrunk to the group mean, not a binomial GLMM | Different model class from protocol; it was neither best nor worst |
@@ -31,10 +31,10 @@ Source: the protocol file in the code repository (version-controlled). Protocol 
 | D12 | Linear-trend window (M3) tuned over 3–8 years rather than fixed at 5 | Tuning favours M3 slightly |
 | D13 | Tuning budgets differed between models (1 to 12 configurations) | Unequal tuning; persistence (untuned) was not beaten |
 | D14 | Persistence and mean of last 3 years computed after a continuity correction (0.5 isolates) on the logit scale | MAE differs from the raw last value by about 0.01 pp |
-| D16 | Minimum detectable change recomputed with the two-proportion formula including the variance under the alternative (the first version used the null variance only and gave about 73% rather than 80% power in simulation); identified by a unit test during review | Minimum detectable changes about 10–20% larger than in the first version |
+| D15 | R3 development forecasts reuse R1 point forecasts; for M6 the shrinkage pool depends on the target set, so the reuse is not exactly identical for M6 | Affects only R3 hyperparameter selection for M6; R3 release forecasts were refitted |
+| D16 | Minimum detectable change recomputed with the two-proportion formula including the variance under the alternative (the first version used the null variance only and gave about 73% rather than 80% power in simulation); identified by a unit test added after AI-simulated internal review | Minimum detectable changes about 10–20% larger than in the first version |
 | D17 | Region subgroup: the protocol said 'ECDC geographic groupings'; the code used the United Nations geoscheme (Northern, Western, Southern, Eastern Europe). The region results were computed but omitted from earlier drafts; now reported in Results 3.2 | Wording and grouping only |
 | D18 | Data loader changed after the release run to drop 7 rows without a country code; a check showed identical analysis tables (0 cells differ; scripts/review_r2_analyses.py) | None |
-| D15 | R3 development forecasts reuse R1 point forecasts; for M6 the shrinkage pool depends on the target set, so the reuse is not exactly identical for M6 | Affects only R3 hyperparameter selection for M6; R3 release forecasts were refitted |
 
 ## Analyses added after AI-simulated internal review (post hoc; not pre-specified)
 First set committed in b723f6b (scripts/review_r1_analyses.py); second set (variance share on the percentage-point scale, robust share, piperacillin–tazobactam step, S. pneumoniae measure change, baseline-year revisions, raw versus logit trend, list of withdrawn cells) in the commit following it (scripts/review_r1b_analyses.py).

@@ -73,7 +73,7 @@ Yz = json.load(open(ROOT / "results/review_r1.json"))["variance_share_z"]; Yr = 
 rows = [
  {"Analysis": "ECDC map-class change, first vs latest release (EARS-Net)", "Result": f"{ci(u1['share_class_changed'], 1, True)} % of {u1['n']:,} cells"},
  {"Analysis": "Country ranking stability, Spearman rho (median; minimum)", "Result": f"{r['median_rho']:.3f}; {r['min_rho']:.3f} over {r['n_group_years']} group-years"},
- {"Analysis": "Change in the five highest-%R countries", "Result": f"{100*r['share_top5_changed']:.1f} % of group-years ({r['n_top5_changed']})"},
+ {"Analysis": "Change in the five highest-%R countries", "Result": f"{r['n_top5_changed']} of {r['n_group_years']} indicator–years ({100*r['share_top5_changed']:.1f}%)"},
  {"Analysis": "FWD-AMR cells revised > 1 pp (data years 2019–2020)", "Result": f"{ci(f['primary']['share_gt1pp'], 1, True)} % of {f['primary']['n_cells']:,} cells"},
  {"Analysis": "FWD-AMR historical cells (2013–2018) revised > 1 pp", "Result": f"{ci(f['historical']['share_gt1pp'], 1, True)} % of {f['historical']['n_cells']:,} cells"},
  {"Analysis": "FWD-AMR trend assessments reclassified", "Result": f"{ci(f['a3']['share_reclassified'], 1, True)} % of {f['a3']['n']} (kappa {f['a3']['kappa']:.3f})"},

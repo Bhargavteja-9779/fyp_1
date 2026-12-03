@@ -1,4 +1,4 @@
-# Real-time reliability of European antimicrobial-resistance surveillance (EARS-Net)
+# Between-release stability of European antimicrobial-resistance surveillance estimates (EARS-Net)
 
 Reproducible analysis of how country-level EARS-Net estimates of the percentage of resistant invasive isolates change between ECDC's archived annual releases (2014–2025), and what those changes mean for real-time trend assessment and for evaluating forecasts.
 

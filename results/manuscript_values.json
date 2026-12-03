@@ -194,5 +194,11 @@
  "pa_big_countries": "26",
  "pa_top_country": "12",
  "dev_max_all": "0.03",
- "dev_pa_range": "-0.13 to 0.41"
+ "dev_pa_range": "-0.13 to 0.41",
+ "cl_n": "29",
+ "cl_higher": "26",
+ "cl_equal": "3",
+ "cl_p": "0.000004",
+ "u4_cells": "855",
+ "pa_lin_dev": "+0.10"
 }
