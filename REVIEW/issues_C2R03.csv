@@ -1,0 +1,13 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C2R03-01,C2R03,MAJOR,Pooled share of cells mixes exposure; 63 episodes in 2 indicators; country-only clustering ignores indicator clustering (indicator-clustered CI 0.5-3.3%); Wilson CIs in Fig 2B,open,,review_C2R03.md
+C2R03-02,C2R03,MAJOR,H2 locked test unexposed by design; exposed analysis post hoc on tuning targets; at most 0.03 is a point estimate; PA interval exceeds post hoc margin; Holm-significant EB result neutralised,open,,review_C2R03.md
+C2R03-03,C2R03,MAJOR,Unadjusted post hoc 'significantly worse than persistence' (8/12) contradicts stated Holm and no-p-value policy; no equivalence test; unequal tuning,open,,review_C2R03.md
+C2R03-04,C2R03,MAJOR,Correlates model (VB) has implausibly narrow CrIs and opposite direction vs frequentist; collinear terms; no release-event structure; RQ2 unanswered,open,,review_C2R03.md
+C2R03-05,C2R03,MODERATE,Sampling variance share non-identifiable (36/50/~100%); zero-SE handling; overdispersion ignored in 16.3%; MDC not tied to hypothesis,open,,review_C2R03.md
+C2R03-06,C2R03,MODERATE,FWD-AMR check compares 1-2 release steps (4 events) with an 11-step estimand; not a replication,open,,review_C2R03.md
+C2R03-07,C2R03,MODERATE,Trend reclassification: overlapping dependent windows; 68% none-none; kappa uninformative; overdispersion ignored; low-power 4-point test,open,,review_C2R03.md
+C2R03-08,C2R03,MODERATE,Self-registration diverges from supplementary deviation log; post hoc finding in abstract; causal 'through' wording; unreported number of analyses,open,,review_C2R03.md
+C2R03-09,C2R03,MODERATE,Primary conditional on survival (5.3% withdrawn); 'never changed' wording vs first-versus-latest and tolerance 1e-6,open,,review_C2R03.md
+C2R03-10,C2R03,MINOR,Map class and rank metrics dominated by unchanged cells; not reported for exposed indicators,open,,review_C2R03.md
+C2R03-11,C2R03,MINOR,Inconsistent n (groups 29/30/31; paired n 2478 vs 2482; 36% vs 37%); bootstrap CIs truncated at 0 with few events,open,,review_C2R03.md
+C2R03-12,C2R03,MINOR,Raw-pp MAE heterogeneous; persistence untuned vs up to 12 configs; EB/GBM differ from protocol,open,,review_C2R03.md
