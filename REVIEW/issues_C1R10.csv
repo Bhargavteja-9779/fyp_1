@@ -1,0 +1,13 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C1R10-01,C1R10,MAJOR,"Three papers in one: MDC/sampling variance and forecasting dilute the stability message; refocus title/abstract/intro",open,,review_C1R10.md
+C1R10-02,C1R10,MAJOR,"'especially recent ones' unsupported: confounded with calendar events and contradicted by Table S3 (data year>=2019 OR 1.92)",open,,review_C1R10.md
+C1R10-03,C1R10,MAJOR,"Mechanisms of the two P. aeruginosa events asserted while ECDC release documentation was not consulted",open,,review_C1R10.md
+C1R10-04,C1R10,MAJOR,"H2 is not a real test; abstract understates forecast interval and P. aeruginosa exception; equivalence margin post hoc",open,,review_C1R10.md
+C1R10-05,C1R10,MODERATE,"Benchmark and 'unchanged' undefined; 8.8% small changes unexplained; 1 pp margin unjustified vs MDC",open,,review_C1R10.md
+C1R10-06,C1R10,MODERATE,"Trend/map/ranking results follow mechanically from primary result; trend test ignores overdispersion",open,,review_C1R10.md
+C1R10-07,C1R10,MODERATE,"Pre-registration narrative heavy and partly unverifiable; separate pre-specified from exploratory in main text",open,,review_C1R10.md
+C1R10-08,C1R10,MODERATE,"Padding in Table 2 (SA3, SA5); SA7 headline indicators should be in text",open,,review_C1R10.md
+C1R10-09,C1R10,MODERATE,"Practical recommendations generic; MDC-flagging advice contradicts MDC caveats",open,,review_C1R10.md
+C1R10-10,C1R10,MINOR,"Placeholders in data availability, ethics, funding, COI, contributions, AI statement",open,,review_C1R10.md
+C1R10-11,C1R10,MINOR,"Denominators in S9 (9,306) vs Table 1 unexplained",open,,review_C1R10.md
+C1R10-12,C1R10,MINOR,"Release label versus publication year ambiguous ('2025 release' published 2026)",open,,review_C1R10.md
