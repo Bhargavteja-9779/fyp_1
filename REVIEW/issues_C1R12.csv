@@ -1,0 +1,9 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C1R12-01,C1R12,FATAL,Table S1 and Methods omit cycle1_analyses.py and extra_analyses.py; set counts and commit-identifier claim wrong,open,,review_C1R12.md
+C1R12-02,C1R12,FATAL,Post hoc 2020/2021 period split not logged as deviation from prereg 2018/2019; lag-2 recent-years claim confounded by release exposure,open,,review_C1R12.md
+C1R12-03,C1R12,FATAL,Pre-registration feasibility probe (cell counts) not disclosed in manuscript or S1,open,,review_C1R12.md
+C1R12-04,C1R12,FATAL,"""Evaluated once each"" overstates lock; stored test predictions reanalysed post hoc and reads unlogged",open,,review_C1R12.md
+C1R12-05,C1R12,FATAL,Generative AI statement lacks model/version and Methods/Acknowledgements content required by Frontiers; attestation is a placeholder,open,,review_C1R12.md
+C1R12-06,C1R12,FATAL,ECDC required acknowledgement wording and adaptation statement missing; README says no raw data but predictions files hold cell values incl. 24 withdrawn cells,open,,review_C1R12.md
+C1R12-07,C1R12,FATAL,Claim check stale and abstract-only (14 uncheckable incl. refs 13-15); single-series sentence unverified,open,,review_C1R12.md
+C1R12-08,C1R12,FATAL,Supplementary file labels inconsistent (RECORD titled File 2 but cited S1; File S2 vs Table S2),open,,review_C1R12.md
