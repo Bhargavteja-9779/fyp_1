@@ -194,6 +194,9 @@ def run_amend2(w, mode, b=2000):
     r = RV.primary_cells(revision_table(w), min_n=10)
     m = dict(u1_map=AM.u1_map_classes(r, b=b), u1_rank=AM.u1_rankings(r), u4=AM.u4_noise(w, b=b))
     fwd = ROOT / "data/interim/fwd_vintages.csv.gz"
+    if not fwd.exists():
+        print("WARNING: data/interim/fwd_vintages.csv.gz missing - run scripts/get_data_fwd.py; FWD-AMR replication (u2_fwd) skipped", flush=True)
+        m["u2_fwd_missing"] = True
     if fwd.exists():
         m["u2_fwd"] = AM.u2_fwd(pd.read_csv(fwd, dtype={"country": str}, keep_default_na=False, na_values={"value": [""]}), b=b)
     m["runtime_s"] = time.time() - t0
@@ -206,7 +209,15 @@ def main():
     ap.add_argument("--only", default=None)
     ap.add_argument("--release", action="store_true")
     ap.add_argument("--reason", default=None)
+    ap.add_argument("--force", action="store_true", help="recompute units even if a DONE marker exists (a1a3, amend2)")
     a = ap.parse_args()
+    if a.force:
+        import shutil
+        for exp in ("a1a3", "amend2"):
+            for d in (RES / "runs" / exp).glob("*/seed_*"):
+                cfg = yaml.safe_load(open(d / "config.yaml")) if (d / "config.yaml").exists() else {}
+                if cfg.get("mode") == a.mode and (a.only in (None, exp)):
+                    shutil.rmtree(d)
     tidy = load_tidy()
     if a.mode == "quick":  # every code path on a small subset
         keep = tidy["population"].str.startswith(("Escherichia coli", "Klebsiella pneumoniae"))

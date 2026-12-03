@@ -11,3 +11,4 @@ data/interim/
 .ipynb_checkpoints/
 results/runs/a4_dev/*/seed_*/predictions.csv.gz
 !results/runs/a4_release/**/predictions.csv.gz
+!results/a4_release_predictions_full.csv.gz

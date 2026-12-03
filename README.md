@@ -7,11 +7,11 @@ Reproducible analysis of how country-level EARS-Net estimates of the percentage 
 bash scripts/setup_env.sh                         # pinned Python dependencies (Python 3.13 tested)
 python scripts/get_data.py                         # all archived EARS-Net releases from the ECDC Atlas API (~10 min)
 python scripts/get_data.py --verify                # content checksum must MATCH data/checksums.sha256
-python scripts/get_data_fwd.py                     # FWD-AMR releases (replication)
-python run_all.py --mode quick                     # CPU smoke test touching every code path (~2 min)
+python scripts/get_data_fwd.py                     # FWD-AMR releases (replication); --verify checks its content checksum
+python run_all.py --mode quick                     # CPU smoke test touching every code path (~6 min; writes to results/runs, quick-mode outputs are not committed)
 pytest -q tests                                    # unit tests (~10 s)
-python run_all.py --mode full --only a1a3          # revisions, trend flags, sensitivity analyses (~5 min)
-python run_all.py --mode full --only amend2        # amendment: map/rank stability, FWD replication, sampling (~1 min)
+python run_all.py --mode full --only a1a3 --force  # revisions, trend flags, sensitivity analyses (~5 min); --force recomputes committed runs
+python run_all.py --mode full --only amend2 --force # amendment: map/rank stability, FWD replication, sampling (~1 min; needs get_data_fwd.py)
 python run_all.py --mode full --only a4_dev        # forecasting development (several hours on 4 CPUs; resumable)
 python run_all.py --mode full --only a4_release --release --reason "<why>"   # locked test/external evaluation (logged)
 python scripts/a4_stats.py full                    # forecasting statistics
@@ -26,9 +26,14 @@ python scripts/verify_refs.py                      # reference metadata via Cros
 python scripts/build_manuscript.py                 # manuscript/Final_Manuscript.docx and build/manuscript_filled.md
 python scripts/check_numbers.py && python scripts/style_lint.py && python scripts/similarity_check.py
 ```
+Committed results include the forecasting predictions needed downstream (results/a4_release_predictions_full.csv.gz and the development predictions of the selected configurations), so a4_stats.py and review_r2_analyses.py run from a clean clone without the multi-hour development step. The mixed model (variational Bayes) reproduces to a relative tolerance of about 1e-5; everything else reproduces exactly. Run folders are keyed by configuration, not code version; use --force after changing code.
+
 Runs are resumable: finished units have a `DONE` marker under `results/runs/` and are skipped. The forecasting
 release step refuses to run without `--release` and a reason, and logs each access in `results/test_access_log.csv`.
 Gzip files embed a timestamp, so raw-file checksums differ between downloads; the content checksum does not.
+
+## Other scripts
+Project-process scripts (not needed to reproduce results): `journal_timelines.py`, `journal_timelines_topic.py`, `score_journals.py`, `make_journal_comparison.py` (journal selection); `lit_search.py`, `pm_search.py` (literature search logging); `benchmark_compare.py` (benchmark gate); `verify_state.py` (project state check).
 
 ## Layout
 `src/amrrev/` package (data, analysis, models, statistics) · `run_all.py` entry point · `experiments/PREREGISTRATION.md` · `results/` machine-generated outputs (the only source of manuscript numbers) · `tables/`, `figures/` generated from `results/` · `journal_selection/`, `literature/`, `benchmark/`, `REVIEW/` project records · `STATE/` resumable project state.

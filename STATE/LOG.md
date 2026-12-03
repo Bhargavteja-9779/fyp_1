@@ -25,3 +25,4 @@
 - 2026-12-02T18:22:32Z J R09-R13 addressed (restructure, terminology, permutation p=0.0005, 63 episodes, AI disclosure of internal reviews, D17-D18); R08 resumed; claim-level citation check running.
 - 2026-12-03T03:19:13Z R8 partial (reviewer hit usage limit): independent clone re-download identical in content (1,199,627 rows); a1a3 metrics reproduce (only VB noise ~1e-7, runtime). Fixed: content checksums (gzip timestamps), regenerated S1/S2/S3/S5 runs (no value changes), README full pipeline.
 - 2026-12-03T03:25:27Z J verification R09-R13: 48/58 closed; 10 reopened + 9 new fixed; country-level PA test 26/29 countries (p=4e-6).
+- 2026-12-03T06:21:45Z J R08 reproduction: minor revision; all upstream outputs reproduce exactly (VB ~1e-5). Fixed: committed selected predictions, --force, verify without overwrite, fwd verify, README/Makefile, pins.

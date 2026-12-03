@@ -180,3 +180,12 @@ NEW-R2-06,R2-verify,MINOR,see verification_R09_R13.md,fixed_pending_verification
 NEW-R2-07,R2-verify,MINOR,see verification_R09_R13.md,fixed_pending_verification_v2,,verification_R09_R13.md
 NEW-R2-08,R2-verify,MINOR,see verification_R09_R13.md,fixed_pending_verification_v2,,verification_R09_R13.md
 NEW-R2-09,R2-verify,MINOR,see verification_R09_R13.md,fixed_pending_verification_v2,,verification_R09_R13.md
+R08-01,R08,MAJOR,a4_release and a4_stats fail from a clean clone: a4_release_predictions_full.csv.gz and a4_dev predictions are gitignored,fixed_pending_verification,,review_R08.md
+R08-02,R08,MAJOR,review_r2_analyses.py needs a4_dev predictions not in git; review_r2.json not reproducible,fixed_pending_verification,,review_R08.md
+R08-03,R08,MODERATE,Committed DONE markers make README a1a3/amend2 commands no-ops; run hash ignores code version,fixed_pending_verification,,review_R08.md
+R08-04,R08,MODERATE,get_data.py --verify overwrites the committed checksum; hashes only derived table; no verify for FWD,fixed_pending_verification,,review_R08.md
+R08-05,R08,MODERATE,quick mode takes 5.6 min not 2; pollutes results/; missing FWD data silently drops u2_fwd,fixed_pending_verification,,review_R08.md
+R08-06,R08,MINOR,a2_model differs up to 6.5e-6 relative on regeneration; no tolerance test,fixed_pending_verification,,review_R08.md
+R08-07,R08,MINOR,Scripts and Makefile targets not covered by README; setup_env.sh swallows errors,fixed_pending_verification,,review_R08.md
+R08-08,R08,MINOR,tabulate/requests unpinned; no lock file; only Python 3.13 tested,fixed_pending_verification,,review_R08.md
+R08-09,R08,MINOR,verify_refs/style_lint/similarity_check not run; docx not byte-reproducible,fixed_pending_verification,,review_R08.md

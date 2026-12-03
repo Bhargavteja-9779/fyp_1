@@ -50,5 +50,15 @@ def main():
     h = hashlib.sha256(t.to_csv(index=False).encode()).hexdigest()
     (ROOT / "data/checksums_fwd.sha256").write_text(f"{h}  data/interim/fwd_vintages.csv.gz (content: sorted rows, all columns as text)\n")
 
+def content_hash():
+    import pandas as pd
+    t = pd.read_csv(INT / "fwd_vintages.csv.gz", dtype=str, keep_default_na=False)
+    t = t.sort_values(list(t.columns)).reset_index(drop=True)
+    return hashlib.sha256(t.to_csv(index=False).encode()).hexdigest()
+
 if __name__ == "__main__":
+    if "--verify" in sys.argv:
+        old = (ROOT / "data/checksums_fwd.sha256").read_text().split()[0]; new = content_hash()
+        print("content checksum", "MATCHES" if old == new else f"DIFFERS (committed {old[:12]}, now {new[:12]})")
+        sys.exit(0 if old == new else 1)
     main()
