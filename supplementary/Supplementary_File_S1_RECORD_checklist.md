@@ -1,4 +1,4 @@
-# Supplementary File 2. RECORD (STROBE extension for routinely collected data) checklist
+# Supplementary File S1. RECORD (STROBE extension for routinely collected data) checklist
 Locations refer to sections of the manuscript. Items marked RECORD are the extension items.
 
 | Item | Recommendation (abbreviated) | Where addressed |

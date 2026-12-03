@@ -31,6 +31,7 @@ Source: the protocol file in the code repository (version-controlled). Protocol 
 | D12 | Linear-trend window (M3) tuned over 3–8 years rather than fixed at 5 | Tuning favours M3 slightly |
 | D13 | Tuning budgets differed between models (1 to 12 configurations) | Unequal tuning; persistence (untuned) was not beaten |
 | D14 | Persistence and mean of last 3 years computed after a continuity correction (0.5 isolates) on the logit scale | MAE differs from the raw last value by about 0.01 pp |
+| D19 | Post hoc period split of data years (2014–2020 vs 2021–2024; lag analysis 2014–2020 vs 2021–2023) differs from the protocol's period variable (data year ≤ 2018 vs ≥ 2019, used only in the mixed model) | Descriptive; the contrast is confounded with exposure to the 2019 and 2021 releases, as stated in the manuscript |
 | D15 | R3 development forecasts reuse R1 point forecasts; for M6 the shrinkage pool depends on the target set, so the reuse is not exactly identical for M6 | Affects only R3 hyperparameter selection for M6; R3 release forecasts were refitted |
 | D16 | Minimum detectable change recomputed with the two-proportion formula including the variance under the alternative (the first version used the null variance only and gave about 73% rather than 80% power in simulation); identified by a unit test added after AI-simulated internal review | Minimum detectable changes about 10–20% larger than in the first version |
 | D17 | Region subgroup: the protocol said 'ECDC geographic groupings'; the code used the United Nations geoscheme (Northern, Western, Southern, Eastern Europe). The region results were computed but omitted from earlier drafts; now reported in Results 3.2 | Wording and grouping only |
@@ -41,3 +42,17 @@ First set committed in b723f6b (scripts/review_r1_analyses.py); second set (vari
 Revision proportions by pathogen–antimicrobial group and period, by country and by release transition; release of the largest jump for each large revision; withdrawal causes; inclusion of withdrawn cells using latest-release counts; worst-case bound; alternative margins (0.25 and 0.5 pp, relative 10%, one binomial standard error, isolate-weighted); trend agreement among assessments with a trend in either version and a bootstrap interval for kappa; variance share from the z-statistic; minimum detectable change with overdispersion and by prevalence; within-series step for P. aeruginosa; comparison of archived versions; frequentist refit of the correlates model; paired comparisons of each model with persistence (Holm-adjusted), isolate-weighted differences, external contrast restricted to 2024 targets, equivalence margin of ±0.1 pp, and target-year sampling floor. The forecasting additions re-used stored predictions from the single locked test and external evaluations; no model was refitted or re-selected.
 
 Third set (after internal review rounds R08–R13; scripts/review_r2_analyses.py): breakdown of large revisions by change in tested isolates and direction, revision episodes, permutation test, first-release versus revised forecasts on 2016–2020 targets, loader equivalence check, release-label mapping.
+
+## Pre-protocol data access
+Before the protocol was committed, the data were accessed once to count cells present in more than one release (17,524 of 18,380 cells with a published %R; STATE/DECISIONS.md D-007). This count bears on the feasibility of the revision and withdrawal outcomes; no revision magnitude, direction or withdrawal count was computed before the protocol.
+
+## Scripts implementing post hoc analyses (first commit)
+| Script | First commit | Content |
+|---|---|---|
+| scripts/extra_analyses.py | 6472390 | cell flow, withdrawal composition, I+R description, 2024-only contrast, model-vs-persistence, dispersion, frequentist refit |
+| scripts/review_r1_analyses.py | b723f6b | per-indicator, per-release, per-country breakdowns; withdrawal causes; margins; trend agreement among trend-showing windows; z-scale variance share; MDC by prevalence |
+| scripts/review_r1b_analyses.py | caef201 | percentage-point variance share; piperacillin–tazobactam step; measure change; baseline-year revisions; raw vs logit; withdrawn-cell list |
+| scripts/review_r2_analyses.py | becf248 | breakdown by change in tested isolates; episodes; permutation and country-level tests (no longer reported as p-values); exposed-period forecasts for four models; loader check |
+| scripts/cycle1_analyses.py | 6306655 | revision by number of later releases; exposed-period forecasts for all seven models; release-step changes; path maximum; pathogen-level contrast; floor effect; windows containing changed cells; verification of reviewer claims |
+
+The locked test and external predictions were scored once each by run_all.py (two logged accesses). The stored predictions were later re-read by scripts/extra_analyses.py, review_r1_analyses.py, review_r2_analyses.py and cycle1_analyses.py for post hoc summaries; these reads were not logged, and no model was refitted or reselected.

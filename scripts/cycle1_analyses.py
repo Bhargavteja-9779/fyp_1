@@ -100,3 +100,46 @@ out["fwd_hist_big_populations"] = bigh.population.value_counts().to_dict(); out[
 (ROOT / "results/cycle1.json").write_text(json.dumps(out, indent=1, default=float))
 for k in ["pip_step_2018_2019", "comb_step_2020_2021", "others_step_2020_2021_nchanged_share", "changed_top4", "changed_top4_share_of_all", "unchanged_excl_top4", "excl_pa2", "unchanged_by_tol", "fwd_primary_withdrawn", "fwd_withdrawn_populations", "fwd_hist_withdrawn", "fwd_hist_big_populations", "fwd_hist_big_up", "lag2_by_period", "exposed_max_abs_all", "exposed_ci_extreme_all", "exposed_pa_ci_extreme"]:
     print(k, json.dumps(out[k], default=float)[:400])
+
+# 5 controls after C1R07 (recomputed by the authors)
+# path maximum: largest deviation from first release over any later release
+fr = w[(w.v == w.t) & w.pct_r.notna() & (w.n_tested >= 10) & w.t.between(2014, 2024)][key + ["pct_r"]].rename(columns={"pct_r": "f"})
+lt = w[(w.v > w.t) & w.pct_r.notna()][key + ["v", "pct_r"]]
+m = lt.merge(fr, on=key)
+pm = m.assign(d=(m.pct_r - m.f).abs()).groupby(key).d.max()
+prim_keys = prim.set_index(key).index
+pm_p = pm.reindex(prim_keys)
+out["path_max_gt1"] = float((pm_p > 1).mean())
+out["worst_case_path_or_withdrawn"] = float(((pm_p > 1).sum() + C["withdrawn"]) / C["n_first"]) if False else None
+nfirst = int(len(fr)); nwd = nfirst - int(len(prim))
+out["worst_case_path_or_withdrawn"] = float(((pm_p > 1).sum() + nwd) / nfirst)
+# calendar hazard: share of cells changing > 1 pp at each release step (data years >= 2014, present in both releases)
+haz = []
+for a in sorted(w.v.unique())[:-1]:
+    A = w[(w.v == a) & w.t.between(2014, a) & w.pct_r.notna()].set_index(key)["pct_r"]
+    Bq = w[(w.v == a + 1) & w.t.between(2014, a) & w.pct_r.notna()].set_index(key)["pct_r"]
+    jj = pd.concat([A.rename("a"), Bq.rename("b")], axis=1).dropna()
+    haz.append(dict(step=f"{a}-{a+1}", n=int(len(jj)), gt1=int(((jj.b - jj.a).abs() > 1).sum())))
+out["release_step_hazard"] = haz
+late = [h for h in haz if int(h["step"][:4]) >= 2021]
+out["hazard_since_2021_release"] = dict(n=int(sum(h["n"] for h in late)), gt1=int(sum(h["gt1"] for h in late)))
+# pathogen-level contrast (less selected than two indicators)
+pp_ = prim.assign(big=prim.delta.abs() > 1, pa=prim.pathogen == "Pseudomonas aeruginosa")
+out["pa_all_groups_gt1"] = float(pp_[pp_.pa].big.mean()); out["non_pa_gt1"] = float(pp_[~pp_.pa].big.mean())
+# floor effect: cells with first-release %R >= 5%
+out["gt1_among_first_ge5"] = float((prim[prim.pct_r_first >= 5].delta.abs() > 1).mean())
+out["share_first_lt1"] = float((prim.pct_r_first < 1).mean())
+# trend windows containing a revised cell
+import glob as _g, yaml as _y
+fl = pd.read_csv(ROOT / "results/runs/a1a3/16f052fb66/seed_0/predictions.csv.gz") if (ROOT / "results/runs/a1a3/16f052fb66/seed_0/predictions.csv.gz").exists() else None
+if fl is not None:
+    revised = set(map(tuple, prim[prim.delta.abs() > 1e-6][["country", "group", "t"]].values))
+    def exposed(r):
+        return any((r.country, r.group, t) in revised for t in range(r.v - 3, r.v + 1))
+    fl["exposed"] = [exposed(r) for r in fl.itertuples()]
+    ex_ = fl[fl.exposed]
+    out["trend_exposed"] = dict(n=int(len(ex_)), n_total=int(len(fl)), changed=float((ex_.realtime != ex_.latest).mean()))
+(ROOT / "results/cycle1.json").write_text(json.dumps(out, indent=1, default=float))
+for k in ["path_max_gt1", "worst_case_path_or_withdrawn", "hazard_since_2021_release", "pa_all_groups_gt1", "non_pa_gt1", "gt1_among_first_ge5", "share_first_lt1", "trend_exposed"]:
+    print(k, out.get(k))
+print([ (h["step"], h["gt1"], h["n"]) for h in haz])

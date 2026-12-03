@@ -230,5 +230,16 @@
  "fwd_hist_big": "10",
  "exp_max": "0.03",
  "exp_ci": "-0.06 to 0.03",
- "exp_pa_ci": "-0.13 to 0.41"
+ "exp_pa_ci": "-0.13 to 0.41",
+ "path_max": "2.0",
+ "worst_path": "7.2",
+ "hz_n": "30,977",
+ "hz_gt1": "11",
+ "pa_all": "5.5",
+ "non_pa": "0.7",
+ "ge5_gt1": "2.2",
+ "lt1_share": "12.5",
+ "trend_exp_n": "1,270",
+ "trend_exp_changed": "2.8",
+ "hz_pre_max": "1.7"
 }

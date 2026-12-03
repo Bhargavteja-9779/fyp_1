@@ -233,3 +233,41 @@ C1R11-10,C1R11,MODERATE,Withdrawal figure mixes definitional artefacts; risk of 
 C1R11-11,C1R11,MINOR,Placeholders remain (DOI CRediT funding COI AI model),fixed_pending_verification,,review_C1R11.md
 C1R11-12,C1R11,MINOR,AI-review disclosure adequate; clarify no external review,fixed_pending_verification,,review_C1R11.md
 C1R11-13,C1R11,MINOR,Overlapping trend windows weaken bootstrap CI validity,fixed_pending_verification,,review_C1R11.md
+C1R02-01,C1R02,MODERATE,Absolute novelty wording in abstract; no grey-literature search,fixed_pending_verification,,review_C1R02.md
+C1R02-02,C1R02,MODERATE,Missing prior work on breakpoint/definition changes altering surveillance series (22925456; 25371693; 22677465),fixed_pending_verification,,review_C1R02.md
+C1R02-03,C1R02,MODERATE,AMR forecasting literature incompletely covered; field-wide claims unverified (Frontiers 2023; China 2025; Cell Genomics 2026),fixed_pending_verification,,review_C1R02.md
+C1R02-04,C1R02,MODERATE,Real-time/vintage forecast evaluation prior art thin; H2 framing implies gap,fixed_pending_verification,,review_C1R02.md
+C1R02-05,C1R02,MODERATE,Minimum detectable change prior art not cited and novelty not bounded (Cornaglia 2004; BSAC methods),fixed_pending_verification,,review_C1R02.md
+C1R02-06,C1R02,MODERATE,Search strategy does not support broader surveillance-system framing (no GLASS/NHSN/GBD revision queries; narrow databases),fixed_pending_verification,,review_C1R02.md
+C1R02-07,C1R02,MINOR,Absence of literature on the P. aeruginosa revisions not stated as a search result,fixed_pending_verification,,review_C1R02.md
+C1R02-08,C1R02,MINOR,Table S2 lacks screened/excluded counts,fixed_pending_verification,,review_C1R02.md
+C1R07-01,C1R07,MAJOR,Recency stability claim is calendar-confounded (no recalculation since 2021 release),fixed_pending_verification,,review_C1R07.md
+C1R07-02,C1R07,MAJOR,Trend/map stability diluted: only 12% of windows exposed; 5.2% change among exposed; most not P. aeruginosa,fixed_pending_verification,,review_C1R07.md
+C1R07-03,C1R07,MAJOR,0.6% without two P. aeruginosa indicators is the minimum over 465 pairs by construction,fixed_pending_verification,,review_C1R07.md
+C1R07-04,C1R07,MAJOR,Forecast null near-structural; post hoc margin wider than model gaps; PA CI outside margin; ranking changes externally,fixed_pending_verification,,review_C1R07.md
+C1R07-05,C1R07,MODERATE,Pooled 1.6% is exposure mixture; lag curve rises to 2.25%; path-max 2.02%,fixed_pending_verification,,review_C1R07.md
+C1R07-06,C1R07,MODERATE,Absolute 1 pp margin has floor effect at low prevalence; cells >=5% give 2.2%,fixed_pending_verification,,review_C1R07.md
+C1R07-07,C1R07,MODERATE,No model beats persistence is non-significance; CI includes 0.14 pp gains,fixed_pending_verification,,review_C1R07.md
+C1R07-08,C1R07,MINOR,Add trend robustness table (windows/alpha/overdispersion all 0.45-0.79%),fixed_pending_verification,,review_C1R07.md
+C1R07-09,C1R07,MINOR,Tolerance harmless but document rounding and 29 n-only changes,fixed_pending_verification,,review_C1R07.md
+C1R07-10,C1R07,MINOR,2017/2018 duplicate-version counts not reproducible from %R rows alone,fixed_pending_verification,,review_C1R07.md
+C1R10-01,C1R10,MAJOR,Three papers in one: MDC/sampling variance and forecasting dilute the stability message; refocus title/abstract/intro,fixed_pending_verification,,review_C1R10.md
+C1R10-02,C1R10,MAJOR,'especially recent ones' unsupported: confounded with calendar events and contradicted by Table S3 (data year>=2019 OR 1.92),fixed_pending_verification,,review_C1R10.md
+C1R10-03,C1R10,MAJOR,Mechanisms of the two P. aeruginosa events asserted while ECDC release documentation was not consulted,fixed_pending_verification,,review_C1R10.md
+C1R10-04,C1R10,MAJOR,H2 is not a real test; abstract understates forecast interval and P. aeruginosa exception; equivalence margin post hoc,fixed_pending_verification,,review_C1R10.md
+C1R10-05,C1R10,MODERATE,Benchmark and 'unchanged' undefined; 8.8% small changes unexplained; 1 pp margin unjustified vs MDC,fixed_pending_verification,,review_C1R10.md
+C1R10-06,C1R10,MODERATE,Trend/map/ranking results follow mechanically from primary result; trend test ignores overdispersion,fixed_pending_verification,,review_C1R10.md
+C1R10-07,C1R10,MODERATE,Pre-registration narrative heavy and partly unverifiable; separate pre-specified from exploratory in main text,fixed_pending_verification,,review_C1R10.md
+C1R10-08,C1R10,MODERATE,"Padding in Table 2 (SA3, SA5); SA7 headline indicators should be in text",fixed_pending_verification,,review_C1R10.md
+C1R10-09,C1R10,MODERATE,Practical recommendations generic; MDC-flagging advice contradicts MDC caveats,fixed_pending_verification,,review_C1R10.md
+C1R10-10,C1R10,MINOR,"Placeholders in data availability, ethics, funding, COI, contributions, AI statement",fixed_pending_verification,,review_C1R10.md
+C1R10-11,C1R10,MINOR,"Denominators in S9 (9,306) vs Table 1 unexplained",fixed_pending_verification,,review_C1R10.md
+C1R10-12,C1R10,MINOR,Release label versus publication year ambiguous ('2025 release' published 2026),fixed_pending_verification,,review_C1R10.md
+C1R12-01,C1R12,FATAL,Table S1 and Methods omit cycle1_analyses.py and extra_analyses.py; set counts and commit-identifier claim wrong,fixed_pending_verification,,review_C1R12.md
+C1R12-02,C1R12,FATAL,Post hoc 2020/2021 period split not logged as deviation from prereg 2018/2019; lag-2 recent-years claim confounded by release exposure,fixed_pending_verification,,review_C1R12.md
+C1R12-03,C1R12,FATAL,Pre-registration feasibility probe (cell counts) not disclosed in manuscript or S1,fixed_pending_verification,,review_C1R12.md
+C1R12-04,C1R12,FATAL,"""Evaluated once each"" overstates lock; stored test predictions reanalysed post hoc and reads unlogged",fixed_pending_verification,,review_C1R12.md
+C1R12-05,C1R12,FATAL,Generative AI statement lacks model/version and Methods/Acknowledgements content required by Frontiers; attestation is a placeholder,fixed_pending_verification,,review_C1R12.md
+C1R12-06,C1R12,FATAL,ECDC required acknowledgement wording and adaptation statement missing; README says no raw data but predictions files hold cell values incl. 24 withdrawn cells,fixed_pending_verification,,review_C1R12.md
+C1R12-07,C1R12,FATAL,Claim check stale and abstract-only (14 uncheckable incl. refs 13-15); single-series sentence unverified,fixed_pending_verification,,review_C1R12.md
+C1R12-08,C1R12,FATAL,Supplementary file labels inconsistent (RECORD titled File 2 but cited S1; File S2 vs Table S2),fixed_pending_verification,,review_C1R12.md

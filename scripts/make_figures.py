@@ -115,7 +115,7 @@ def fig_noise_paired():
     ax[1].set_xlim(-0.13, 0.13); ax[1].text(0.1, -0.55, "±0.1 pp margin", fontsize=6, color=INK2, ha="center", va="bottom"); ax[1].set_yticks(range(len(names)), list(names.values())); ax[1].invert_yaxis()
     ax[1].set_xlabel("Paired MAE difference, R2 − R1 (pp)"); ax[1].set_title("B", loc="left", fontweight="bold")
     ax[1].legend(frameon=False, fontsize=6.5, loc="upper center", bbox_to_anchor=(0.45, -0.22), ncol=2)
-    fig.tight_layout(); save(fig, "fig3_noise_and_paired")
+    fig.tight_layout(); save(fig, "figS3_noise_and_paired")
 
 if __name__ == "__main__":
     fig_forecast(); fig_noise_paired()

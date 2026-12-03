@@ -39,7 +39,7 @@ Project-process scripts (not needed to reproduce results): `journal_timelines.py
 `src/amrrev/` package (data, analysis, models, statistics) · `run_all.py` entry point · `experiments/PREREGISTRATION.md` · `results/` machine-generated outputs (the only source of manuscript numbers) · `tables/`, `figures/` generated from `results/` · `journal_selection/`, `literature/`, `benchmark/`, `REVIEW/` project records · `STATE/` resumable project state.
 
 ## Data
-ECDC Surveillance Atlas of Infectious Diseases (EARS-Net), reused with acknowledgement of the source. No raw data are stored in this repository; see `data/DATASETS.md`.
+ECDC Surveillance Atlas of Infectious Diseases (EARS-Net), reused with acknowledgement of the source. Raw downloads are not stored in this repository (re-download with scripts/get_data.py); committed derived results include published country-level percentages (for example forecast truth values), reused under ECDC's CC BY 4.0 terms with the attribution given in the manuscript. See `data/DATASETS.md`.
 
 ## Licence
 Code: MIT (see LICENSE). Derived tables follow the ECDC reuse conditions.

@@ -195,3 +195,13 @@ V.update(top4_names=", ".join(t4.keys()), top4_share=pct(C1["changed_top4_share_
          exp_max=f"{C1['exposed_max_abs_all']:.2f}", exp_ci=f"{C1['exposed_ci_extreme_all'][0]:.2f} to {C1['exposed_ci_extreme_all'][1]:.2f}",
          exp_pa_ci=f"{C1['exposed_pa_ci_extreme'][0]:.2f} to {C1['exposed_pa_ci_extreme'][1]:.2f}")
 (R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
+
+# ---- cycle 1 batch 2 ----
+C1 = json.load(open(R / "cycle1.json"))
+hz = C1["hazard_since_2021_release"]
+V.update(path_max=pct(C1["path_max_gt1"]), worst_path=pct(C1["worst_case_path_or_withdrawn"]), hz_n=num(hz["n"]), hz_gt1=num(hz["gt1"]),
+         pa_all=pct(C1["pa_all_groups_gt1"]), non_pa=pct(C1["non_pa_gt1"]), ge5_gt1=pct(C1["gt1_among_first_ge5"]), lt1_share=pct(C1["share_first_lt1"]),
+         trend_exp_n=num(C1["trend_exposed"]["n"]), trend_exp_changed=pct(C1["trend_exposed"]["changed"]))
+peak = max(C1["release_step_hazard"], key=lambda h: h["gt1"] / max(h["n"], 1))
+V["hz_pre_max"] = pct(max(h["gt1"] / h["n"] for h in C1["release_step_hazard"] if int(h["step"][:4]) < 2021))
+(R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))

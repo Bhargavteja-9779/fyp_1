@@ -1,0 +1,11 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C1R07-01,C1R07,MAJOR,Recency stability claim is calendar-confounded (no recalculation since 2021 release),open,,review_C1R07.md
+C1R07-02,C1R07,MAJOR,Trend/map stability diluted: only 12% of windows exposed; 5.2% change among exposed; most not P. aeruginosa,open,,review_C1R07.md
+C1R07-03,C1R07,MAJOR,0.6% without two P. aeruginosa indicators is the minimum over 465 pairs by construction,open,,review_C1R07.md
+C1R07-04,C1R07,MAJOR,Forecast null near-structural; post hoc margin wider than model gaps; PA CI outside margin; ranking changes externally,open,,review_C1R07.md
+C1R07-05,C1R07,MODERATE,Pooled 1.6% is exposure mixture; lag curve rises to 2.25%; path-max 2.02%,open,,review_C1R07.md
+C1R07-06,C1R07,MODERATE,Absolute 1 pp margin has floor effect at low prevalence; cells >=5% give 2.2%,open,,review_C1R07.md
+C1R07-07,C1R07,MODERATE,No model beats persistence is non-significance; CI includes 0.14 pp gains,open,,review_C1R07.md
+C1R07-08,C1R07,MINOR,Add trend robustness table (windows/alpha/overdispersion all 0.45-0.79%),open,,review_C1R07.md
+C1R07-09,C1R07,MINOR,Tolerance harmless but document rounding and 29 n-only changes,open,,review_C1R07.md
+C1R07-10,C1R07,MINOR,2017/2018 duplicate-version counts not reproducible from %R rows alone,open,,review_C1R07.md

@@ -16,7 +16,7 @@ TABLES = [("Table 1", "table1_data", "First-release cells by data year (at least
           ("Table 2", "table2_revisions", "Revisions of EARS-Net resistance percentages between first and latest release: primary and pre-specified sensitivity analyses (SA). CI, 95% confidence interval from resampling countries; pp, percentage points; trend class change from Cochran–Armitage classification of four-year windows."),
           ("Table 3", "table3_revision_by_group", "Percentage of cells revised by more than 1 percentage point, by pathogen–antimicrobial group and period of data year (added after the primary results). Confidence intervals (resampling countries) where at least five cells were revised."),
           ("Table 4", "table4_decisions_sampling", "Stability of map classes and country rankings, replication in the food- and waterborne stream, and sampling variation (amendment analyses).")]
-FIGS = ["fig1_design", "fig2_revisions", "fig3_noise_and_paired"]
+FIGS = ["fig1_design", "fig2_revisions"]
 
 def fill(text):
     missing = sorted({k for k in re.findall(r"\{\{(\w+)\}\}", text) if k not in V})
@@ -108,6 +108,8 @@ def main():
         doc.add_paragraph(f"Figure {i}")
     doc.save(ROOT / "manuscript/Final_Manuscript.docx")
     words = len(re.sub(r"#.*", "", body.split("# Data availability")[0]).split())
+    st1 = (ROOT / "manuscript/source/supplementary_text_S1.md").read_text()
+    (ROOT / "supplementary/Supplementary_Text_S1_sampling.md").write_text(fill(st1))
     print(f"built: {len(order)} references cited, ~{words} words main text (abstract to discussion)")
 
 if __name__ == "__main__":

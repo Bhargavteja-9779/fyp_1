@@ -18,6 +18,9 @@ Method: shared 8-word sequences between the manuscript (abstract to discussion) 
 | cooke2025 | empty abstract | 0 |  |
 | kahlmeter2017 | empty abstract | 0 |  |
 | aupaix2024 | empty abstract | 0 |  |
+| muller2013 | checked | 1 | the european antimicrobial resistance surveillance network ears net |
+| vanderhoeven2012 | checked | 0 |  |
+| sentry2014 | checked | 0 |  |
 | brown2015 | checked | 2 | the european antimicrobial resistance surveillance network ears net; the european committee on antimicrobial susceptibility testing eucast |
 | cusack2019 | empty abstract | 0 |  |
 | karagiannidou2023 | checked | 0 |  |
@@ -28,8 +31,12 @@ Method: shared 8-word sequences between the manuscript (abstract to discussion) 
 | sergounioti2026 | checked | 0 |  |
 | jeffrey2020 | abstract not in PubMed | 0 |  |
 | alvarezuria2018 | checked | 0 |  |
+| lin2023 | checked | 0 |  |
 | gagliotti2021 | checked | 1 | the european antimicrobial resistance surveillance network ears net |
-| kalanxhi2021 | checked | 0 |  |
+| ecdc_aer2019 | no DOI | 0 |  |
+| ecdc_aer2020 | no DOI | 0 |  |
+| ecdc_aer2023 | no DOI | 0 |  |
+| ecdc_sar2023 | no DOI | 0 |  |
 | armitage1955 | abstract not in PubMed | 0 |  |
 | hyndman2008 | abstract not in PubMed | 0 |  |
 | gneiting2007 | abstract not in PubMed | 0 |  |
@@ -43,8 +50,9 @@ Method: shared 8-word sequences between the manuscript (abstract to discussion) 
 | reich2019 | checked | 0 |  |
 | cramer2022 | checked | 0 |  |
 | mathis2024 | checked | 0 |  |
+| kalanxhi2021 | checked | 0 |  |
 | sarhan2025 | checked | 0 |  |
 | penalva2022 | checked | 0 |  |
 | sentis2026 | checked | 0 |  |
 
-Total shared 8-grams: 6. Any non-zero row must be rewritten unless it is a standard name or title (e.g. a dataset or network name).
+Total shared 8-grams: 7. Any non-zero row must be rewritten unless it is a standard name or title (e.g. a dataset or network name).

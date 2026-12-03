@@ -45,7 +45,7 @@ croushore2001,10.1016/S0304-4076(01)00072-0,,
 armitage1955,10.2307/3001775,,
 fieldwelsh2007,10.1111/j.1467-9868.2007.00593.x,,
 hyndman2008,10.18637/jss.v027.i03,,
-ecdcatlas,,https://atlas.ecdc.europa.eu/public/index.aspx,"European Centre for Disease Prevention and Control. Surveillance Atlas of Infectious Diseases. Stockholm: ECDC; 2026"
+ecdcatlas,,https://atlas.ecdc.europa.eu/public/index.aspx,"European Centre for Disease Prevention and Control. Surveillance Atlas of Infectious Diseases. Stockholm: ECDC; 2026 (data retrieved 1 December 2026)"
 jeffrey2020,10.12688/wellcomeopenres.16153.1,,
 kalanxhi2021,10.1186/s13756-021-00960-5,,
 sarhan2025,10.1016/j.mgmed.2025.100046,,
@@ -53,3 +53,7 @@ muller2013,10.1017/S0950268812001057,,
 vanderhoeven2012,10.1111/j.1469-0691.2012.03996.x,,
 sentry2014,10.1155/2014/265981,,
 lin2023,10.3389/fmicb.2023.1160224,,
+ecdc_aer2019,,https://www.ecdc.europa.eu/en/publications-data/surveillance-antimicrobial-resistance-europe-2019,"European Centre for Disease Prevention and Control. Antimicrobial resistance in the EU/EEA (EARS-Net) – Annual Epidemiological Report 2019. Stockholm: ECDC; 2020. doi:10.2900/10103"
+ecdc_aer2020,,https://www.ecdc.europa.eu/en/publications-data/antimicrobial-resistance-eueea-ears-net-annual-epidemiological-report-2020,"European Centre for Disease Prevention and Control. Antimicrobial resistance in the EU/EEA (EARS-Net) – Annual Epidemiological Report 2020. Stockholm: ECDC; 2022"
+ecdc_aer2023,,https://www.ecdc.europa.eu/sites/default/files/documents/antimicrobial-resistance-annual-epidemiological-report-EARS-Net-2023.pdf,"European Centre for Disease Prevention and Control. Antimicrobial resistance in the EU/EEA (EARS-Net) – Annual Epidemiological Report 2023. Stockholm: ECDC; 2024"
+ecdc_sar2023,,https://www.ecdc.europa.eu/sites/default/files/documents/Antimicrobial%20resistance%20surveillance%20in%20Europe%202023%20-%202021%20data.pdf,"European Centre for Disease Prevention and Control, WHO Regional Office for Europe. Antimicrobial resistance surveillance in Europe 2023 – 2021 data. Stockholm: ECDC and WHO; 2023. doi:10.2900/63495"

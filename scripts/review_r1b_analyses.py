@@ -52,7 +52,7 @@ latest_groups = set(w[w.v == lat].group.unique())
 wd["cause"] = np.select([~wd.group.isin(latest_groups), wd.n_tested_first < 20, wd.group == "Streptococcus pneumoniae|Penicillins"],
                         ["group discontinued", "below publication threshold of 20 isolates (from 2021 release)", "measure changed to non-wild-type percentage"], "other")
 wd = wd.drop(columns="n_tested_first")  # identifiers and cause only; withdrawn values are not republished
-wd.to_csv(ROOT / "supplementary/withdrawn_cells.csv", index=False)
+wd.to_csv(ROOT / "supplementary/Supplementary_File_S2_withdrawn_cells.csv", index=False)
 out["withdrawn_list_rows"] = int(len(wd))
 # 6 baseline year 2019 revisions for headline combinations relevant to targets
 b19 = prim[(prim.t == 2019) & prim.group.isin(["Staphylococcus aureus|Meticillin (MRSA)", "Escherichia coli|Third-generation cephalosporins", "Klebsiella pneumoniae|Carbapenems"])]

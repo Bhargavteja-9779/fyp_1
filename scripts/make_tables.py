@@ -16,7 +16,7 @@ def out(df, name):
 # Table 2: revision summary, primary and sensitivity analyses
 rows = []
 for tag, lab in [("main", "Primary analysis"), ("S1", "SA1 first archived version per year"),
-                 ("S3", "SA3 include cells with < 10 isolates (identical; none published)"), ("S5", "SA5 five-year trend window"),
+                 ("S5", "SA5 five-year trend window"),
                  ("S6", "SA6 exclude 12 countries with > 50% change in tested isolates"), ("S7", "SA7 eight headline pathogen–antimicrobial combinations")]:
     x = m[f"a1a3_{tag}"]; a = x["a1"]
     rows.append({"Analysis": lab, "Cells": a["n_cells"],

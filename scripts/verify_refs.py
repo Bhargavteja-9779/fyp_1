@@ -20,6 +20,7 @@ def vancouver(m):
     if vol: s += f";{vol}"
     if iss: s += f"({iss})"
     if pg: s += f":{pg}"
+    s = s.replace("\u039a", "K")  # Greek capital kappa in some Crossref author names
     return s + f". doi:{m['DOI']}"
 def main():
     rows, out = [], {}
@@ -46,7 +47,7 @@ def main():
                     break
                 time.sleep(10 * (k + 1))
             rec.update(status="verified_url_200" if x.status_code == 200 else f"FAILED_url_{x.status_code}", title=r["note"])
-            out[r["key"]] = f"{r['note']}. Available from: {r['url']} [accessed {dt.date.today():%d %B %Y}]"
+            out[r["key"]] = f"{r['note']}. Available from: {r['url']}"
         rows.append(rec); print(rec["key"], rec["status"], str(rec.get("title", ""))[:70])
     with open(R / "verification.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["key", "doi", "url", "status", "title", "year", "journal", "first_author", "checked_utc"])
