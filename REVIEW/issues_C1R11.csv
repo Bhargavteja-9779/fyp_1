@@ -1,0 +1,14 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C1R11-01,C1R11,MAJOR,Thin contribution; only non-null finding is post hoc and mechanism unexplained,open,,review_C1R11.md
+C1R11-02,C1R11,MAJOR,Combined-resistance changes may be definition change not revision; ECDC documentation not consulted,open,,review_C1R11.md
+C1R11-03,C1R11,MAJOR,MDC decision rule unvalidated and overreaching; median MDC poor headline,open,,review_C1R11.md
+C1R11-04,C1R11,MAJOR,Headline stability pooled over unequal exposure; recent-data stability untested,open,,review_C1R11.md
+C1R11-05,C1R11,MODERATE,Circular Wilcoxon; permutation p at floor; clustered logistic CI includes 1,open,,review_C1R11.md
+C1R11-06,C1R11,MODERATE,Counts of when large revisions occurred inconsistent between text and Table S4,open,,review_C1R11.md
+C1R11-07,C1R11,MODERATE,Forecast model-ranking result unrelated to data version distracts in abstract,open,,review_C1R11.md
+C1R11-08,C1R11,MODERATE,Self-registration same day as retrieval; 10% threshold arbitrary,open,,review_C1R11.md
+C1R11-09,C1R11,MODERATE,First release defined as last archived version for multi-version years; SA1 limited,open,,review_C1R11.md
+C1R11-10,C1R11,MODERATE,Withdrawal figure mixes definitional artefacts; risk of misreading as unreliability,open,,review_C1R11.md
+C1R11-11,C1R11,MINOR,Placeholders remain (DOI CRediT funding COI AI model),open,,review_C1R11.md
+C1R11-12,C1R11,MINOR,AI-review disclosure adequate; clarify no external review,open,,review_C1R11.md
+C1R11-13,C1R11,MINOR,Overlapping trend windows weaken bootstrap CI validity,open,,review_C1R11.md
