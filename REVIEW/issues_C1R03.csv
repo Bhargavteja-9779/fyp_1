@@ -1,0 +1,12 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C1R03-01,C1R03,MAJOR,H2 tested on periods with almost no revisions; equivalence margin post hoc and unjustified; exposed period only 4 of 7 models,open,,review_C1R03.md
+C1R03-02,C1R03,MAJOR,MDC (80% power) misused as signal threshold; observed-p post hoc; phi absorbs real change; NaN dropped,open,,review_C1R03.md
+C1R03-03,C1R03,MAJOR,Variance share estimand unstable (36% / 49% / 50% / 100% with phi); single value reported,open,,review_C1R03.md
+C1R03-04,C1R03,MODERATE,Pooled 1.6% mixes 1-11 years of exposure; need lag-stratified or censored analysis,open,,review_C1R03.md
+C1R03-05,C1R03,MODERATE,Dependence: release-level events and episodes; composite indicators; Wilson CIs in Fig 2B; rare-event bootstrap CIs in FWD,open,,review_C1R03.md
+C1R03-06,C1R03,MODERATE,Permutation p at floor; Wilcoxon asymptotic on post hoc selected groups with non-independent countries,open,,review_C1R03.md
+C1R03-07,C1R03,MODERATE,Abstract lacks post hoc labels; 77% sentence ambiguous,open,,review_C1R03.md
+C1R03-08,C1R03,MODERATE,Trend test ignores overdispersion; overlapping windows; kappa dominated by none class,open,,review_C1R03.md
+C1R03-09,C1R03,MODERATE,VB correlates model anti-conservative and contradicts GLM; mechanism language lacks base-rate comparison,open,,review_C1R03.md
+C1R03-10,C1R03,MINOR,Holm family inconsistently described; unequal tuning; 4 of 7 models in dev analysis,open,,review_C1R03.md
+C1R03-11,C1R03,MINOR,Table S4 vs text counts; SA2 baseline not first release; region without CIs; nan in Table S5,open,,review_C1R03.md
