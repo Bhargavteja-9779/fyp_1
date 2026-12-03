@@ -1,0 +1,14 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C1R00-01,C1R00,MAJOR,Forecasting H2 nearly uninformative by construction; over-weighted in abstract,open,,review_C1R00.md
+C1R00-02,C1R00,MODERATE,Abstract says pre-specified; amendments and P. aeruginosa finding are post hoc/self-registered,open,,review_C1R00.md
+C1R00-03,C1R00,MODERATE,Concentration significance overstated; revisions cluster in few re-extraction episodes,open,,review_C1R00.md
+C1R00-04,C1R00,MODERATE,EUCAST 2019 mechanism speculative and possibly inconsistent with R-only percentages; check ECDC documentation,open,,review_C1R00.md
+C1R00-05,C1R00,MODERATE,Generative AI use not described in Methods as Frontiers requires,open,,review_C1R00.md
+C1R00-06,C1R00,MODERATE,No deposited snapshot of raw archived data; archive stability and ECDC licence unaddressed,open,,review_C1R00.md
+C1R00-07,C1R00,MODERATE,Frontiers policy on computational studies of public data (validation) not pre-empted,open,,review_C1R00.md
+C1R00-08,C1R00,MINOR,Figure 1 not cited; supplementary file numbering gap; Table 4 heterogeneous,open,,review_C1R00.md
+C1R00-09,C1R00,MINOR,Abstract unstructured and dense (298 words),open,,review_C1R00.md
+C1R00-10,C1R00,MINOR,"Word count, figure/table counts and 200-word scope statement missing from draft and checklist",open,,review_C1R00.md
+C1R00-11,C1R00,MINOR,Novelty claim lacks grey-literature caveat,open,,review_C1R00.md
+C1R00-12,C1R00,MINOR,Abstract overstates forecasting null (no model significantly better),open,,review_C1R00.md
+C1R00-13,C1R00,MINOR,"Practical recommendations (MDC decision rule, P. aeruginosa advice) not evaluated",open,,review_C1R00.md
