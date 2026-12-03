@@ -1,0 +1,13 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C2R00-01,C2R00,MAJOR,Mandatory statements (data/code DOI; CRediT; funding; COI; authors) are placeholders,open,,review_C2R00.md
+C2R00-02,C2R00,MAJOR,Generative AI statement lacks model/version/verification required by Frontiers; accountability sentence conditional,open,,review_C2R00.md
+C2R00-03,C2R00,MAJOR,RECORD checklist stale: cites Figures 2-3 and Sections 3.2-3.5 that do not exist; design not in title,open,,review_C2R00.md
+C2R00-04,C2R00,MODERATE,Title is question-form and states no result; abbreviations,open,,review_C2R00.md
+C2R00-05,C2R00,MODERATE,No word count / figure-table count / scope statement on first page,open,,review_C2R00.md
+C2R00-06,C2R00,MODERATE,Abstract "at most 0.03 pp" contradicts interval to -0.06; cell-step undefined,open,,review_C2R00.md
+C2R00-07,C2R00,MODERATE,Ethics exemption unattributed; public-data-only design may draw editor validation queries,open,,review_C2R00.md
+C2R00-08,C2R00,MODERATE,No full-text similarity check; close paraphrase of ECDC report text; preprint status unstated,open,,review_C2R00.md
+C2R00-09,C2R00,MODERATE,Pre-registration claim overstated; headline recommendation is post hoc and timing unverifiable,open,,review_C2R00.md
+C2R00-10,C2R00,MODERATE,SA2 uses 2014 release as "first release" for 2000-2013; not like-for-like and outside stated window,open,,review_C2R00.md
+C2R00-11,C2R00,MINOR,Figure 1 arrows/legibility and alt text; tables must be editable in DOCX,open,,review_C2R00.md
+C2R00-12,C2R00,MINOR,Reference style unconfirmed; heavy non-standard abbreviations; Figure 2C not cited in text,open,,review_C2R00.md
