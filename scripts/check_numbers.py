@@ -28,6 +28,7 @@ for f in list((ROOT / "tables").glob("*.csv")) + list((ROOT / "supplementary").g
 for line in (ROOT / "manuscript/number_allowlist.txt").read_text().splitlines():
     if line.strip() and not line.startswith("#"):
         allowed.add(line.split()[0])
+text = re.sub(r"(?m)^Word count \(Introduction to Discussion\):.*$", "", text)  # computed by the build from the text itself
 nums = re.findall(r"(?<![\w.])-?\d[\d,]*\.?\d*", text)
 bad = sorted({n.rstrip(".,") for n in nums if n.rstrip(".,") not in allowed and n.rstrip(".,").lstrip("-") not in allowed})
 print(f"numbers checked: {len(nums)}; unmatched: {bad}")

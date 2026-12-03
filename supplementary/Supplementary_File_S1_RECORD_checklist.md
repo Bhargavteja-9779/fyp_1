@@ -4,8 +4,8 @@ Locations refer to sections of the manuscript. Items marked RECORD are the exten
 | Item | Recommendation (abbreviated) | Where addressed |
 |---|---|---|
 | 1 (a,b) | Design in title/abstract; informative abstract | Title; Abstract |
-| RECORD 1.1 | Type of data used | Title ("antimicrobial resistance surveillance estimates", "archived EARS-Net releases"); Abstract |
-| RECORD 1.2 | Geographic region and time frame | Title ("data years 2014–2024"); Abstract (Europe) |
+| RECORD 1.1 | Type of data used | Title ("antimicrobial resistance surveillance estimates", "archived data"); Abstract (EARS-Net archived releases) |
+| RECORD 1.2 | Geographic region and time frame | Title ("Europe", "2014–2024"); Abstract |
 | RECORD 1.3 | Linkage between databases | Not applicable (no linkage) |
 | 2 | Scientific background and rationale | Section 1 |
 | 3 | Objectives | Section 1, final paragraph |
@@ -29,8 +29,8 @@ Locations refer to sections of the manuscript. Items marked RECORD are the exten
 | RECORD 13.1 | Selection of population (flow) | Table 1; Section 3.1 |
 | 14 | Descriptive data | Table 1 |
 | 15 | Outcome data | Tables 2–4 |
-| 16 | Main results with precision | Tables 2–4; Figures 2–3 |
-| 17 | Other analyses | Sections 3.2–3.5; Table 2 (sensitivity analyses SA1–SA7); Supplementary Tables S3–S7 |
+| 16 | Main results with precision | Tables 2–4; Figure 2 |
+| 17 | Other analyses | Sections 3.2–3.4; Table 2 (sensitivity analyses SA1–SA7); Supplementary Tables S3–S9; Supplementary Figures S1–S3 |
 | 18 | Key results | Section 4, first paragraph |
 | 19 | Limitations | Section 4 |
 | RECORD 19.1 | Implications of using data not created for the research question | Section 4, limitations paragraph: unpublished corrections, suppressed small cells, unidentifiable mechanisms |

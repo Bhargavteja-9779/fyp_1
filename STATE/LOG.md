@@ -30,3 +30,4 @@
 - 2026-12-03T15:25:33Z J.5 cycle 1 batch 2: C1R02/07/10/12 major; ECDC docs consulted (combined indicator inclusion-rule change documented). Restructured: sampling -> Text S1, forecasting short, release-step analysis, pathogen-level contrast, CC BY attribution, Table S1 scripts/commits.
 - 2026-12-03T15:30:35Z J.5 cycle 1 verification: 75/82 closed; 7 reopened + 8 new fixed (ECDC wording aligned to quotes).
 - 2026-12-03T21:15:56Z Cycle 2 batch 1 reviewers launched (C2R00, C2R03, C2R05, C2R11); claim-check rerun resumed after usage reset.
+- 2026-12-03T21:27:49Z Cycle 2 batch 1 reviews (all MAJOR revision/reject) addressed: scripts/cycle2_analyses.py (withdrawn counts, data-year periods, indicator/two-way bootstrap, trend reconciliation, per-indicator persistence), text revisions, title, RECORD, claim-check fixes. Response: REVIEW/response_C2_batch1.md.

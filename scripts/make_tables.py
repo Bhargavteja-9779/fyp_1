@@ -70,15 +70,15 @@ print("tables written")
 # Table 5: amendment v2
 a = m["amend2"]; u1, r, u4, f = a["u1_map"], a["u1_rank"], a["u4"], a["u2_fwd"]
 Yz = json.load(open(ROOT / "results/review_r1.json"))["variance_share_z"]; Yr = json.load(open(ROOT / "results/review_r1b.json"))["var_share_raw"]
+L1 = [r for r in json.load(open(ROOT / "results/cycle1.json"))["revision_by_lag"] if r["lag"] == 1][0]
 rows = [
  {"Analysis": "ECDC map-class change, first vs latest release (EARS-Net)", "Result": f"{ci(u1['share_class_changed'], 1, True)} % of {u1['n']:,} cells"},
  {"Analysis": "Country ranking stability, Spearman rho (median; minimum)", "Result": f"{r['median_rho']:.3f}; {r['min_rho']:.3f} over {r['n_group_years']} group-years"},
  {"Analysis": "Change in the five highest-%R countries", "Result": f"{r['n_top5_changed']} of {r['n_group_years']} indicator–years ({100*r['share_top5_changed']:.1f}%)"},
  {"Analysis": "FWD-AMR consistency check: cells revised > 1 pp (data years 2019–2020)", "Result": f"{ci(f['primary']['share_gt1pp'], 1, True)} % of {f['primary']['n_cells']:,} cells"},
+ {"Analysis": "EARS-Net comparator: cells revised > 1 pp one release after first release", "Result": f"{100*L1['share']:.1f} ({100*L1['lo']:.1f} to {100*L1['hi']:.1f}) % of {L1['n']:,} cells"},
  {"Analysis": "FWD-AMR historical cells (2013–2018) revised > 1 pp", "Result": f"{ci(f['historical']['share_gt1pp'], 1, True)} % of {f['historical']['n_cells']:,} cells"},
  {"Analysis": "FWD-AMR trend assessments reclassified", "Result": f"{ci(f['a3']['share_reclassified'], 1, True)} % of {f['a3']['n']} (kappa {f['a3']['kappa']:.3f})"},
- {"Analysis": "Share of variance of year-on-year change attributable to binomial sampling: z scale (95% CI)", "Result": f"{100*Yz['est']:.0f}% ({100*Yz['lo']:.0f} to {100*Yz['hi']:.0f}%), {u4['n_pairs']:,} pairs"},
- {"Analysis": "Same, percentage-point scale (95% CI)", "Result": f"{100*Yr['est']:.0f}% ({100*Yr['lo']:.0f} to {100*Yr['hi']:.0f}%)"},
  {"Analysis": "Year-on-year changes distinguishable from noise (z-test, 5%)", "Result": f"{ci(u4['share_changes_significant'], 1, True)} %"},
  {"Analysis": f"Minimum detectable change, data year {u4['latest_data_year']} (median, IQR, pp)", "Result": f"{u4['mdc_median_pp']:.1f} ({u4['mdc_iqr'][0]:.1f} to {u4['mdc_iqr'][1]:.1f})"},
 ]

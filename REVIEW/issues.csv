@@ -279,3 +279,54 @@ NEW-C1-05,C1-verify,MINOR,see verification_C1.md,fixed_pending_verification_v2,,
 NEW-C1-06,C1-verify,MINOR,see verification_C1.md,fixed_pending_verification_v2,,verification_C1.md
 NEW-C1-07,C1-verify,MINOR,see verification_C1.md,fixed_pending_verification_v2,,verification_C1.md
 NEW-C1-08,C1-verify,MINOR,see verification_C1.md,fixed_pending_verification_v2,,verification_C1.md
+C2R00-01,C2R00,MAJOR,Mandatory statements (data/code DOI; CRediT; funding; COI; authors) are placeholders,open,,review_C2R00.md
+C2R00-02,C2R00,MAJOR,Generative AI statement lacks model/version/verification required by Frontiers; accountability sentence conditional,open,,review_C2R00.md
+C2R00-03,C2R00,MAJOR,RECORD checklist stale: cites Figures 2-3 and Sections 3.2-3.5 that do not exist; design not in title,open,,review_C2R00.md
+C2R00-04,C2R00,MODERATE,Title is question-form and states no result; abbreviations,open,,review_C2R00.md
+C2R00-05,C2R00,MODERATE,No word count / figure-table count / scope statement on first page,open,,review_C2R00.md
+C2R00-06,C2R00,MODERATE,Abstract "at most 0.03 pp" contradicts interval to -0.06; cell-step undefined,open,,review_C2R00.md
+C2R00-07,C2R00,MODERATE,Ethics exemption unattributed; public-data-only design may draw editor validation queries,open,,review_C2R00.md
+C2R00-08,C2R00,MODERATE,No full-text similarity check; close paraphrase of ECDC report text; preprint status unstated,open,,review_C2R00.md
+C2R00-09,C2R00,MODERATE,Pre-registration claim overstated; headline recommendation is post hoc and timing unverifiable,open,,review_C2R00.md
+C2R00-10,C2R00,MODERATE,SA2 uses 2014 release as "first release" for 2000-2013; not like-for-like and outside stated window,open,,review_C2R00.md
+C2R00-11,C2R00,MINOR,Figure 1 arrows/legibility and alt text; tables must be editable in DOCX,open,,review_C2R00.md
+C2R00-12,C2R00,MINOR,Reference style unconfirmed; heavy non-standard abbreviations; Figure 2C not cited in text,open,,review_C2R00.md
+C2R03-01,C2R03,MAJOR,Pooled share of cells mixes exposure; 63 episodes in 2 indicators; country-only clustering ignores indicator clustering (indicator-clustered CI 0.5-3.3%); Wilson CIs in Fig 2B,open,,review_C2R03.md
+C2R03-02,C2R03,MAJOR,H2 locked test unexposed by design; exposed analysis post hoc on tuning targets; at most 0.03 is a point estimate; PA interval exceeds post hoc margin; Holm-significant EB result neutralised,open,,review_C2R03.md
+C2R03-03,C2R03,MAJOR,Unadjusted post hoc 'significantly worse than persistence' (8/12) contradicts stated Holm and no-p-value policy; no equivalence test; unequal tuning,open,,review_C2R03.md
+C2R03-04,C2R03,MAJOR,Correlates model (VB) has implausibly narrow CrIs and opposite direction vs frequentist; collinear terms; no release-event structure; RQ2 unanswered,open,,review_C2R03.md
+C2R03-05,C2R03,MODERATE,Sampling variance share non-identifiable (36/50/~100%); zero-SE handling; overdispersion ignored in 16.3%; MDC not tied to hypothesis,open,,review_C2R03.md
+C2R03-06,C2R03,MODERATE,FWD-AMR check compares 1-2 release steps (4 events) with an 11-step estimand; not a replication,open,,review_C2R03.md
+C2R03-07,C2R03,MODERATE,Trend reclassification: overlapping dependent windows; 68% none-none; kappa uninformative; overdispersion ignored; low-power 4-point test,open,,review_C2R03.md
+C2R03-08,C2R03,MODERATE,Self-registration diverges from supplementary deviation log; post hoc finding in abstract; causal 'through' wording; unreported number of analyses,open,,review_C2R03.md
+C2R03-09,C2R03,MODERATE,Primary conditional on survival (5.3% withdrawn); 'never changed' wording vs first-versus-latest and tolerance 1e-6,open,,review_C2R03.md
+C2R03-10,C2R03,MINOR,Map class and rank metrics dominated by unchanged cells; not reported for exposed indicators,open,,review_C2R03.md
+C2R03-11,C2R03,MINOR,Inconsistent n (groups 29/30/31; paired n 2478 vs 2482; 36% vs 37%); bootstrap CIs truncated at 0 with few events,open,,review_C2R03.md
+C2R03-12,C2R03,MINOR,Raw-pp MAE heterogeneous; persistence untuned vs up to 12 configs; EB/GBM differ from protocol,open,,review_C2R03.md
+C2R05-01,C2R05,MAJOR,"'Withdrawn' cells: counts remain published for 369/498; %R recomputes unchanged; mislabel and inflated worst case",open,,review_C2R05.md
+C2R05-02,C2R05,MAJOR,"H1 'not reached under any definition' dilutes exposure; 11.6% withdrawn-or-revised for data years 2014-2017",open,,review_C2R05.md
+C2R05-03,C2R05,MAJOR,"Country bootstrap ignores common release-level shocks; only ~2-4 independent events; CIs too narrow",open,,review_C2R05.md
+C2R05-04,C2R05,MAJOR,"H2 null rests on dilution; P/T indicator MAE changes 6-14%; informative window is the tuning set",open,,review_C2R05.md
+C2R05-05,C2R05,MODERATE,"'External' period is a later-period holdout with identical R1/R2 truth for 2025",open,,review_C2R05.md
+C2R05-06,C2R05,MODERATE,"FWD-AMR replication has 1-2 steps and different pathogens; weak support",open,,review_C2R05.md
+C2R05-07,C2R05,MODERATE,"Non-random retention (Iceland 28% suppressed) and 58 late-appearing cells unreported",open,,review_C2R05.md
+C2R05-08,C2R05,MODERATE,"Release identity: stale CURRENT label, SDW naming change, 2018.V2 as first release",open,,review_C2R05.md
+C2R05-09,C2R05,MODERATE,"Withdrawal cause order contradicts counts (221 vs 210); 'other' is the documented inclusion change",open,,review_C2R05.md
+C2R05-10,C2R05,MINOR,"Breakpoint changes motivate the paper but are invisible to the design",open,,review_C2R05.md
+C2R05-11,C2R05,MINOR,"UK only to data year 2017; '30 countries' heterogeneous",open,,review_C2R05.md
+C2R05-12,C2R05,MINOR,"Mixed-model table unstable across specifications",open,,review_C2R05.md
+C2R11-01,C2R11,MAJOR,H2 not supported is uninformative: locked/external targets essentially unrevised; exposed analysis post hoc; PA interval exceeds margin,open,,review_C2R11.md
+C2R11-02,C2R11,MAJOR,Holm-significant R2-R1 contrast (EB trend p=0.021) omitted from text,open,,review_C2R11.md
+C2R11-03,C2R11,MAJOR,Headline stable conflates revision with definitional change; denominator/margin choice drives conclusion,open,,review_C2R11.md
+C2R11-04,C2R11,MAJOR,Heterogeneous exposure; cell-step hazard non-independent without CI; recent years not assessable,open,,review_C2R11.md
+C2R11-05,C2R11,MAJOR,Trend exposure count 35 vs 41 reclassifications irreconcilable; first-release trend definition ambiguous,open,,review_C2R11.md
+C2R11-06,C2R11,MAJOR,Post hoc dominance; locked/external labels overstated; unlogged reads; AI-only validation,open,,review_C2R11.md
+C2R11-07,C2R11,MODERATE,Mechanism attribution speculative; abstract vs results wording inconsistent,open,,review_C2R11.md
+C2R11-08,C2R11,MODERATE,Archive integrity and first-release validity not independently checked,open,,review_C2R11.md
+C2R11-09,C2R11,MODERATE,Forecasting and noise analyses weakly informative and dilute paper,open,,review_C2R11.md
+C2R11-10,C2R11,MODERATE,Country bootstrap CIs inappropriate for single-release systematic recalculations; ~30 clusters,open,,review_C2R11.md
+C2R11-11,C2R11,MODERATE,Thin novelty/practical value; search counts unrecorded,open,,review_C2R11.md
+C2R11-12,C2R11,MINOR,"Placeholders (DOI, CRediT, funding, COI, AI model version)",open,,review_C2R11.md
+C2R11-13,C2R11,MINOR,"Table 3 CIs partial, small counts; Wilson vs bootstrap inconsistency Fig 2B",open,,review_C2R11.md
+C2R11-14,C2R11,MINOR,Group count 31 vs 29 unexplained in Table 1,open,,review_C2R11.md
+C2R11-15,C2R11,MINOR,Abstract forecast sentence conflates point maximum with interval,open,,review_C2R11.md

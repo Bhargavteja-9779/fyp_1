@@ -209,3 +209,25 @@ V["hz_pre_max"] = pct(max(h["gt1"] / h["n"] for h in C1["release_step_hazard"] i
 for k in ["perm_p", "cl_p", "cl_n", "cl_higher", "cl_equal"]:
     V.pop(k, None)
 (R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
+
+# ---- cycle 2 (results/cycle2.json) ----
+C2 = json.load(open(R / "cycle2.json"))
+def ci3(x, d=1): return f"{100*x[0]:.{d}f}% (95% CI {100*x[1]:.{d}f} to {100*x[2]:.{d}f}%)"
+wc = C2["withdrawn_counts"]; bp = C2["by_period"]; cl = C2["gt1_clustering"]; td = C2["trend_data_differs"]; pe = C2["persistence_exposed_by_indicator"]
+V.update(wd_counts=num(wc["with_counts"]), wd_nocounts=num(wc["without_counts"]), wd_recomp_le1=num(wc["recomp_within_1pp"]), wd_recomp_gt1=num(wc["recomp_gt1"]),
+         worst_counts=pct(C2["worst_case_counts_aware"]),
+         p1417_gt1=ci3(bp["2014-2017"]["gt1"]), p1820_gt1=ci3(bp["2018-2020"]["gt1"]), p2124_gt1=ci3(bp["2021-2024"]["gt1"]),
+         p1417_wd=ci3(bp["2014-2017"]["wd_or_gt1"]), p1417_gone=ci3(bp["2014-2017"]["gone_or_gt1"]), p1820_wd=ci3(bp["2018-2020"]["wd_or_gt1"]),
+         p1417_nfirst=num(bp["2014-2017"]["n_first"]),
+         gt1_ci_ind=f"{100*cl['indicator'][1]:.1f} to {100*cl['indicator'][2]:.1f}%", gt1_ci_two=f"{100*cl['two-way'][1]:.1f} to {100*cl['two-way'][2]:.1f}%",
+         n_ind_prim=num(C2["n_indicators_prim"]), excl_pa2_two=ci3(C2["gt1_excl_pa2_twoway"]),
+         trend_diff_n=num(td["n_differs"]), trend_diff_changed=pct(td["changed_share_in_differs"]), trend_changed_total=num(td["changed_total"]),
+         trend_changed_in_diff=num(td["changed_in_differs"]),
+         pip_pers=f"{pe['pa_pip']['diff']:.2f} pp (95% CI {pe['pa_pip']['lo']:.2f} to {pe['pa_pip']['hi']:.3f})", pip_pers_rel=pct(abs(pe['pa_pip']['diff']) / pe['pa_pip']['mae_r1'], 0),
+         pip_pers_n=num(pe["pa_pip"]["n"]),
+         comb_pers=f"{pe['pa_combined']['diff']:.2f} pp (95% CI {pe['pa_combined']['lo']:.2f} to {pe['pa_combined']['hi']:.2f})",
+         all_pers=f"{pe['all']['diff']:.2f} pp (95% CI {pe['all']['lo']:.2f} to {pe['all']['hi']:.2f})",
+         wd_top3=", ".join(f"{x['country']} {100*x['share']:.0f}%" for x in C2["withdrawn_by_country_top3"]), late_appearing=num(C2["late_appearing"]),
+         uk_last=str(C2["uk_last_data_year"]), spn_total=num(wc["by_pathogen_group"]["S. pneumoniae penicillin"]["n"]),
+         spn_thr=num(wc["by_pathogen_group"]["S. pneumoniae penicillin"]["n"] - int(str(V["wd_spn_pen"]).replace(",", ""))))
+(R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))

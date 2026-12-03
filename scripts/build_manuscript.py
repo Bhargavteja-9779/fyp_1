@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "manuscript/source/manuscript.md"; OUT = ROOT / "manuscript/build"; OUT.mkdir(parents=True, exist_ok=True)
 V = json.load(open(ROOT / "results/manuscript_values.json"))
 REFS = json.load(open(ROOT / "manuscript/references/formatted.json"))
-TABLES = [("Table 1", "table1_data", "First-release cells by data year (at least 10 tested isolates). Withdrawn cells are counted here but excluded from revision estimates."),
+TABLES = [("Table 1", "table1_data", "First-release cells by data year (at least 10 tested isolates). Withdrawn cells are counted here but excluded from revision estimates; the groups include two *Streptococcus pneumoniae* groups with no %R in the latest release, so revision analyses cover {{n_ind_prim}} groups."),
           ("Table 2", "table2_revisions", "Revisions of EARS-Net resistance percentages between first and latest release: primary and pre-specified sensitivity analyses (SA). CI, 95% confidence interval from resampling countries; pp, percentage points; trend class change from Cochran–Armitage classification of four-year windows."),
           ("Table 3", "table3_revision_by_group", "Percentage of cells revised by more than 1 percentage point, by pathogen–antimicrobial group and period of data year (added after the primary results). Confidence intervals (resampling countries) where at least five cells were revised."),
           ("Table 4", "table4_decisions_sampling", "Stability of map classes and country rankings, replication in the food- and waterborne stream, and sampling variation (amendment analyses).")]
@@ -61,15 +61,17 @@ def main():
     md = dict(re.findall(r"^(\w+): \"?(.*?)\"?$", meta, re.M))
     body, order = cite(fill(body))
     refs = "\n".join(f"{i+1}. {REFS[k]}" for i, k in enumerate(order))
-    tabs = "\n\n# Tables\n\n" + "\n\n".join(f"**{lab}.** {cap}\n\n" + (ROOT / f"tables/{name}.md").read_text() for lab, name, cap in TABLES)
-    filled = f"# {md['title']}\n\nRunning title: {md['running_title']}\n\nKeywords: {md['keywords']}\n\n" + body + "\n\n# References\n\n" + refs + tabs + "\n"
+    tabs = "\n\n# Tables\n\n" + "\n\n".join(f"**{lab}.** {fill(cap)}\n\n" + (ROOT / f"tables/{name}.md").read_text() for lab, name, cap in TABLES)
+    main_words = len(re.sub(r"(?m)^#.*$", "", body[body.index("# 1 Introduction"):body.index("# Data availability")]).split())
+    counts = f"Word count (Introduction to Discussion): {main_words}; figures: {len(FIGS)}; tables: {len(TABLES)}"
+    filled = f"# {md['title']}\n\nRunning title: {md['running_title']}\n\nKeywords: {md['keywords']}\n\n{counts}\n\n" + body + "\n\n# References\n\n" + refs + tabs + "\n"
     (OUT / "manuscript_filled.md").write_text(filled)
     (OUT / "citation_order.json").write_text(json.dumps(order))
     doc = Document()
     st = doc.styles["Normal"]; st.font.name = "Times New Roman"; st.font.size = Pt(12)
     doc.add_heading(md["title"], level=0)
     for line in ["[Author names and affiliations — to be completed by the authors]", "[Corresponding author: name, email — to be completed]",
-                 f"Running title: {md['running_title']}", f"Keywords: {md['keywords']}"]:
+                 f"Running title: {md['running_title']}", f"Keywords: {md['keywords']}", counts]:
         doc.add_paragraph(line)
     figs_section = False
     for block in re.split(r"\n\s*\n", body.strip()):
@@ -87,7 +89,7 @@ def main():
     doc.add_page_break(); doc.add_heading("Tables", level=1)
     for lab, name, cap in TABLES:
         df = pd.read_csv(ROOT / f"tables/{name}.csv").fillna("")
-        doc.add_paragraph().add_run(f"{lab}. {cap}").bold = True
+        doc.add_paragraph().add_run(f"{lab}. {fill(cap).replace('*', '')}").bold = True
         t = doc.add_table(rows=1, cols=len(df.columns)); t.style = "Table Grid"
         for j, c in enumerate(df.columns):
             t.rows[0].cells[j].text = str(c)
