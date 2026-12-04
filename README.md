@@ -31,7 +31,7 @@ Committed results include the forecasting predictions needed downstream (results
 
 Runs are resumable: finished units have a `DONE` marker under `results/runs/` and are skipped. The forecasting
 release step refuses to run without `--release` and a reason, and logs each access in `results/test_access_log.csv`.
-Gzip files embed a timestamp, so raw-file checksums differ between downloads; the content checksum does not.
+Gzip files embed a timestamp, so checksums of the downloaded files differ between downloads; the committed checksum covers the derived tidy table, not the raw API responses.
 
 ## Other scripts
 Project-process scripts (not needed to reproduce results): `journal_timelines.py`, `journal_timelines_topic.py`, `score_journals.py`, `make_journal_comparison.py` (journal selection); `lit_search.py`, `pm_search.py` (literature search logging); `benchmark_compare.py` (benchmark gate); `verify_state.py` (project state check).

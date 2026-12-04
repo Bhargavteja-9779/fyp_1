@@ -310,5 +310,21 @@
  "xc_art": "1",
  "xc_sub": "11",
  "xc_groups": "20",
- "xc_agree_pct": "99.3"
+ "xc_agree_pct": "99.3",
+ "ser_n": "920",
+ "ser_big": "77",
+ "ser_big_pct": "8.4",
+ "ser_bigwd": "191",
+ "ser_bigwd_pct": "20.8",
+ "ser_any_pct": "39.6",
+ "pool_n": "327",
+ "pool_gt1": "9",
+ "pool_max": "1.5",
+ "pool_pip": "5",
+ "pool_acb": "4",
+ "late_n": "60",
+ "cty3_n": "30",
+ "cty3_zero": "4",
+ "cty3_max": "5.6",
+ "cty3_top": "5.6%, 4.4% and 3.9%"
 }

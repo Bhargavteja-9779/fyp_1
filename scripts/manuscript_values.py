@@ -271,3 +271,15 @@ V.update(big_outside_ci=num(vh["big_outside"]), big_n3=num(vh["n_big"]), chg_n=n
          xc_art=num(XC["disagreement_classes"]["text_extraction_artefact"]), xc_sub=num(XC["disagreement_classes"]["substantive"]),
          xc_groups=num(len(XC["groups"])), xc_agree_pct=pct(XC["both_agree"] / XC["n_matched"]))
 (R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
+
+# ---- cycle 3 batch 1b (results/cycle3b.json; review C3R05) ----
+C3B = json.load(open(R / "cycle3b.json"))
+se, po, le, cs = C3B["series"], C3B["pooled"], C3B["late_entries"], C3B["by_country_summary"]
+V.update(ser_n=num(se["n"]), ser_big=num(se["big"]), ser_big_pct=pct(se["big"] / se["n"]), ser_bigwd=num(se["big_or_wd"]),
+         ser_bigwd_pct=pct(se["big_or_wd"] / se["n"]), ser_any_pct=pct(se["any_change"] / se["n"]),
+         pool_n=num(po["n"]), pool_gt1=num(po["gt1"]), pool_max=f"{po['max_abs']:.1f}",
+         pool_pip=num(sum(1 for x in po["gt1_list"] if x["group"].startswith("Pseudomonas"))),
+         pool_acb=num(sum(1 for x in po["gt1_list"] if x["group"].startswith("Acinetobacter"))),
+         late_n=num(le["n"]), cty3_n=num(cs["n_countries"]), cty3_zero=num(cs["n_zero"]), cty3_max=pct(cs["max_share"]),
+         cty3_top=" and ".join(f"{100*v:.1f}%" for v in list(cs["top5"].values())[:3]).replace(" and ", ", ", 1))
+(R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
