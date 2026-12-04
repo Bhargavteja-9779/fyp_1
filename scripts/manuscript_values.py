@@ -254,3 +254,20 @@ V.update(pc_f5=pc_min(5.0), pc_f2=pc_min(2.0), pc_f1=pc_min(1.0), pc_n=num(PC["n
          pip19_pers=f"{C2['persistence_exposed_by_indicator']['pa_pip']['target2019']['diff']:.2f}",
          pip19_pers_n=num(C2["persistence_exposed_by_indicator"]["pa_pip"]["target2019"]["n"]))
 (R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
+
+# ---- cycle 3 (results/cycle3.json, results/report_crosscheck.json) ----
+C3 = json.load(open(R / "cycle3.json")); XC = json.load(open(R / "report_crosscheck.json"))
+vh, mr, lr, et = C3["vs_ci_halfwidth"], C3["mean_revision"], C3["late_rate"], C3["external_targets"]
+def pcf(mode, d):
+    ok = [g["fraction"] for g in C3["positive_control_fine"]["grid"] if g["mode"] == mode and g["delta_pp"] == d and g["detect_share"] >= 0.8]
+    return f"{100*min(ok):g}" if ok else "none tested"
+V.update(big_outside_ci=num(vh["big_outside"]), big_n3=num(vh["n_big"]), chg_n=num(vh["n_changed"]), chg_outside_ci=num(vh["changed_outside"]),
+         mean_rev_two=f"{mr['two-way'][1]:.3f} to {mr['two-way'][2]:.3f} pp",
+         late_upper=f"{100*lr['upper95']:.2f}", late_rate=f"{100*lr['rate']:.2f}",
+         holm14_n=num(C3["n_sig_holm14"]), ext_n=num(et["n"]), ext_2025=num(et["n_2025"]), ext_ident=num(et["identical_truth"]),
+         pcd_f5=pcf("downward", 5.0), pcd_f2=pcf("downward", 2.0), pcd_f1=pcf("downward", 1.0), pc_sims=num(C3["positive_control_fine"]["sims"]),
+         big_n_unch=num(C3["big_n_unchanged"]["n_unchanged"]),
+         xc_n=num(XC["n_matched"]), xc_agree=num(XC["both_agree"]), xc_small=num(XC["disagreement_classes"]["small_n_same_pct"]),
+         xc_art=num(XC["disagreement_classes"]["text_extraction_artefact"]), xc_sub=num(XC["disagreement_classes"]["substantive"]),
+         xc_groups=num(len(XC["groups"])), xc_agree_pct=pct(XC["both_agree"] / XC["n_matched"]))
+(R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
