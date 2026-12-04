@@ -1,0 +1,102 @@
+{
+ "n": 2478,
+ "observed": {
+  "diff": -0.0026437317035473704,
+  "ci": [
+   -0.01748938571472401,
+   0.011280942501263299
+  ]
+ },
+ "grid": [
+  {
+   "fraction": 0.01,
+   "delta_pp": 1.0,
+   "mean_diff": 6.157531759723002e-06,
+   "detect_share": 0.0
+  },
+  {
+   "fraction": 0.01,
+   "delta_pp": 2.0,
+   "mean_diff": 0.00517087226899047,
+   "detect_share": 0.0
+  },
+  {
+   "fraction": 0.01,
+   "delta_pp": 5.0,
+   "mean_diff": 0.026655251215263253,
+   "detect_share": 0.64
+  },
+  {
+   "fraction": 0.02,
+   "delta_pp": 1.0,
+   "mean_diff": 0.0021029769996432253,
+   "detect_share": 0.0
+  },
+  {
+   "fraction": 0.02,
+   "delta_pp": 2.0,
+   "mean_diff": 0.012011751265292017,
+   "detect_share": 0.08
+  },
+  {
+   "fraction": 0.02,
+   "delta_pp": 5.0,
+   "mean_diff": 0.05646838601911965,
+   "detect_share": 1.0
+  },
+  {
+   "fraction": 0.05,
+   "delta_pp": 1.0,
+   "mean_diff": 0.008572561269247565,
+   "detect_share": 0.04
+  },
+  {
+   "fraction": 0.05,
+   "delta_pp": 2.0,
+   "mean_diff": 0.03282635402341858,
+   "detect_share": 0.94
+  },
+  {
+   "fraction": 0.05,
+   "delta_pp": 5.0,
+   "mean_diff": 0.14490448825193222,
+   "detect_share": 1.0
+  },
+  {
+   "fraction": 0.1,
+   "delta_pp": 1.0,
+   "mean_diff": 0.021567207313484008,
+   "detect_share": 0.54
+  },
+  {
+   "fraction": 0.1,
+   "delta_pp": 2.0,
+   "mean_diff": 0.07442829234322038,
+   "detect_share": 1.0
+  },
+  {
+   "fraction": 0.1,
+   "delta_pp": 5.0,
+   "mean_diff": 0.29437884949076504,
+   "detect_share": 1.0
+  },
+  {
+   "fraction": 0.2,
+   "delta_pp": 1.0,
+   "mean_diff": 0.046043679462101694,
+   "detect_share": 1.0
+  },
+  {
+   "fraction": 0.2,
+   "delta_pp": 2.0,
+   "mean_diff": 0.14610774184563688,
+   "detect_share": 1.0
+  },
+  {
+   "fraction": 0.2,
+   "delta_pp": 5.0,
+   "mean_diff": 0.5842870552740285,
+   "detect_share": 1.0
+  }
+ ]
+}

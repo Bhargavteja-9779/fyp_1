@@ -244,3 +244,13 @@ V.update(comp_all=ci3(ca["wd_or_gt1"]), comp_gone_all=ci3(ca["gone_or_gt1"]), m0
          large_n=num(C2["large_vs_mdc"]["n"]), large_exceed_mdc=num(C2["large_vs_mdc"]["exceed_mdc"]),
          r3_max=f"{C2['r3_max_abs']:.3f}", r3_ci=f"{C2['r3_ci_extreme'][0]:.3f} to {C2['r3_ci_extreme'][1]:.3f}")
 (R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
+
+# ---- positive control (results/positive_control.json) ----
+PC = json.load(open(R / "positive_control.json"))
+def pc_min(d):
+    ok = [g["fraction"] for g in PC["grid"] if g["delta_pp"] == d and g["detect_share"] >= 0.8]
+    return pct(min(ok), 0) if ok else "none tested"
+V.update(pc_f5=pc_min(5.0), pc_f2=pc_min(2.0), pc_f1=pc_min(1.0), pc_n=num(PC["n"]),
+         pip19_pers=f"{C2['persistence_exposed_by_indicator']['pa_pip']['target2019']['diff']:.2f}",
+         pip19_pers_n=num(C2["persistence_exposed_by_indicator"]["pa_pip"]["target2019"]["n"]))
+(R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))

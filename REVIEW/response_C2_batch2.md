@@ -35,3 +35,15 @@ New analyses were added to scripts/cycle2_analyses.py (section "batch 2 addition
 | C2R02-07 | The scope is already limited to EARS-Net in the title, Conclusions and Limitations, and transfer to GLASS or national systems is stated as uncertain. |
 | C2R02-03, C2R02-05, C2R10-08, C2R07-10 | Wording has been tightened where noted above. Screening counts for the 1 December searches were not recorded, which remains a stated limitation. |
 | Placeholders (C2R10-09, C2R07-11) | These are author-only items and remain HUMAN BLOCKERS in the checklist. |
+
+## After verification_C2 (re-opened and partially fixed items)
+| Issues | Action |
+|---|---|
+| C2R03-02, C2R07-05, C2R11-01, C2R12-01 | Ran the positive-control simulation: scripts/positive_control.py, results/positive_control.json (D23). On the 2,478 test-period persistence forecasts, injected truth revisions were detected in at least 80% of simulations only when ≥2% of targets were revised by 5 pp, ≥5% by 2 pp or ≥20% by 1 pp. H2 "inconclusive" now rests on this evidence (Results 3.4). |
+| C2R05-04 | The 2019-target piperacillin–tazobactam subset (−0.47 pp, 28 forecasts) is now reported. The Discussion no longer reads the subgroup as support for the vintage argument. |
+| C2R07-03 | "and recent data years" removed from the closing sentence. |
+| New problem 3 (MDC benchmark) | The benchmark is now described as a yardstick of scale, and the abstract and Discussion wording are aligned. |
+| C2R12-03, new problem 5 | Section 2.1 and the protocol note now claim commit identifiers only for the protocol and the post hoc scripts, which Table S1 lists. The note date is corrected to 2026-12-04. |
+| C2R07-04 | Not run: equal tuning budgets and a stronger naive baseline. The paper discloses this and limits its claim to the seven models; forecasting is secondary to the paper's aim. |
+| C2R03-08 | Every post hoc analysis is listed in Table S1 (D8–D23 and the script table), so no separate count is given. |
+| C2R12-02 | The claim re-check on the current text is running; its output replaces claim_check.csv and claim_check_summary.md. |

@@ -67,5 +67,5 @@ Motivation: independent benchmark scoring (benchmark/our_scores.csv) found the m
 - Not adopted: a revision-risk prediction model (scorer's upgrade 3). Reason: outcome prevalence 1.6% and small absolute revisions make a predictor of limited practical use; recorded in DECISIONS.
 - 2026-12-02T08:24:20Z D7 (before running U2): the ECDC atlas archive holds FWD-AMR content only for releases 2019.V2, 2020.V1 and 2021.V2 (2022-2024 archived datasets return no populations; CURRENT duplicates 2020). U2 therefore uses latest = 2021 release; first-release cells for data years 2019-2020; historical revisions of 2013-2018 between the 2019 and 2021 releases; A3 windows for releases 2019 and 2020 vs 2021. CURRENT excluded.
 
-## Note on later deviations (appended 2026-12-03)
-The "(none yet)" line above dates from v1. Deviations D1–D7 are listed in this file; D8 onwards (including all analyses added after AI-simulated internal reviews) are listed with commit identifiers in supplementary/Table_S1_deviations.md.
+## Note on later deviations (appended 2026-12-04)
+The "(none yet)" line above dates from v1. Deviations D1–D7 are listed in this file; D8 onwards (including all analyses added after AI-simulated internal reviews) are listed with their timing in supplementary/Table_S1_deviations.md, which gives commit identifiers for the post hoc analysis scripts.
