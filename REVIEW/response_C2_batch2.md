@@ -28,7 +28,7 @@ New analyses were added to scripts/cycle2_analyses.py (section "batch 2 addition
 ## Not changed, with reasons
 | Issues | Reason |
 |---|---|
-| C2R12-02 | The claim-check files committed as "wip" at 21:18 already held the final output; the next commit found nothing new to commit. The text has changed since then, so a re-check of every changed citation sentence is running as an independent agent. Its results will be in claim_check_cycle2.md. |
+| C2R12-02 | The claim-check files committed as "wip" at 21:18 already held the final output; the next commit found nothing new to commit. The text has changed since then, so a re-check of every changed citation sentence is running as an independent agent. Its results overwrite manuscript/references/claim_check.csv and claim_check_summary.md. |
 | C2R12-05 | Re-reads of stored locked predictions are disclosed in Table S1. No refit or reselection took place. Hashing the prediction file afterwards would not show anything new. |
 | C2R07-05 (positive-control simulation), C2R07-04 (stronger naive baselines) | Not run in this cycle. They are stated as limitations and future work. The forecasting component is secondary, and its results do not change the paper's main conclusions. |
 | C2R07-09 | The difference in trend counts (6,230 vs 6,578) comes from the reviewer's independent emulation, which used different window-eligibility handling. The reclassification share matches (0.64%). Sensitivity to α and window length was confirmed by the reviewer. |
