@@ -60,6 +60,6 @@ Before the protocol was committed, the data were accessed once to count cells pr
 | scripts/cycle1_analyses.py | 6306655 | revision by number of later releases; exposed-period forecasts for all seven models; release-step changes; path maximum; pathogen-level contrast; floor effect; windows containing changed cells; verification of reviewer claims |
 | scripts/cycle2_analyses.py | 90de866 | withdrawn cells with published counts; data-year periods; indicator and two-way resampling; trend windows by data difference; per-indicator persistence on exposed targets; withdrawal by country; late-appearing cells |
 | scripts/search_cycle2.py | 7613015 | supplementary searches in Europe PMC, OpenAlex and Crossref (4 December 2026) |
-| scripts/positive_control.py | (this revision) | H2 positive control: injected truth revisions, detection share by fraction and size |
+| scripts/positive_control.py | 3a04f3b | H2 positive control: injected truth revisions, detection share by fraction and size |
 
 The locked test and external predictions were scored once each by run_all.py (two logged accesses). The stored predictions were later re-read by scripts/extra_analyses.py, review_r1_analyses.py, review_r2_analyses.py, cycle1_analyses.py, cycle2_analyses.py and positive_control.py for post hoc summaries; these reads were not logged, and no model was refitted or reselected.
