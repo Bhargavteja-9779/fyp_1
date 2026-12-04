@@ -1,0 +1,10 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C2R12-01,C2R12,MAJOR,H2 declared not supported with no pre-specified criterion despite Holm-significant contrast and external ranking change,open,,review_C2R12.md
+C2R12-02,C2R12,MAJOR,Claim-level citation check stale/partial (wip commit; predates final wording) yet manuscript asserts references were checked; 13 PARTIAL and 8 UNCHECKABLE,open,,review_C2R12.md
+C2R12-03,C2R12,MODERATE,Registration claims exceed evidence: no per-deviation commits in Table S1; stale D8-D19 text; D1-D4 committed with A1-A3 results; not independently time-stamped,open,,review_C2R12.md
+C2R12-04,C2R12,MODERATE,Pre-protocol data-access probe not reproducible and cited to an internal log; code absent,open,,review_C2R12.md
+C2R12-05,C2R12,MODERATE,Locked test claim rests on log of only first scoring; many unlogged post hoc reads and no prediction hash,open,,review_C2R12.md
+C2R12-06,C2R12,MODERATE,AI statement incomplete (model unnamed; AI role in design decisions omitted) and authorship/funding/COI/ethics/DOI placeholders leave accountability open,open,,review_C2R12.md
+C2R12-07,C2R12,MODERATE,Pre-specified outputs (R3 regime; Kendall tau; O2; reclassification direction) not reported in main text or mapped,open,,review_C2R12.md
+C2R12-08,C2R12,MINOR,CC BY 4.0 licence stated as fact but only AI-verified; authors to confirm,open,,review_C2R12.md
+C2R12-09,C2R12,MINOR,Seeds for post hoc scripts not reported,open,,review_C2R12.md
