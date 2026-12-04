@@ -370,3 +370,51 @@ C2R12-06,C2R12,MODERATE,AI statement incomplete (model unnamed; AI role in desig
 C2R12-07,C2R12,MODERATE,Pre-specified outputs (R3 regime; Kendall tau; O2; reclassification direction) not reported in main text or mapped,closed,,review_C2R12.md;verification_C2.md
 C2R12-08,C2R12,MINOR,CC BY 4.0 licence stated as fact but only AI-verified; authors to confirm,closed_justified,,review_C2R12.md;verification_C2.md
 C2R12-09,C2R12,MINOR,Seeds for post hoc scripts not reported,closed_justified,,review_C2R12.md;verification_C2.md
+C3R00-01,C3R00,MAJOR,"Mandatory author-only items still placeholders (DOI, CRediT, funding, COI, ethics confirmation, AI model version, similarity check, scope statement, alt text)",author_only,,review_C3R00.md;response_C3_batch1.md
+C3R00-02,C3R00,MAJOR,Computational study of public data without independent validation; archive integrity not verified against annual-report annex tables,fixed_pending_verification,,review_C3R00.md;response_C3_batch1.md
+C3R00-03,C3R00,MAJOR,'Self-registered' AI-set protocol without external timestamp presented as pre-specified test; arbitrary 10% threshold,fixed_pending_verification,,review_C3R00.md;response_C3_batch1.md
+C3R00-04,C3R00,MODERATE,Title/abstract conclusion overstate stability: survivors-only denominator and MDC yardstick used as conclusion,fixed_pending_verification,,review_C3R00.md;response_C3_batch1.md
+C3R00-05,C3R00,MODERATE,Final conclusion 'data years before 2018' contradicts Fig 2C and Section 3.1 (2018-2020 revised as often),fixed_pending_verification,,review_C3R00.md;response_C3_batch1.md
+C3R00-06,C3R00,MODERATE,Forecasting arm (H2) untestable by design and dilutes paper; results mostly in supplement,fixed_pending_verification,,review_C3R00.md;response_C3_batch1.md
+C3R00-07,C3R00,MODERATE,Key content in supplements; Fig 1 uninformative; no cell-flow diagram; Table 4 grab-bag; Fig 2C no uncertainty; FWD-AMR years inconsistent,deferred_packaging,,review_C3R00.md;response_C3_batch1.md
+C3R00-08,C3R00,MODERATE,Abstract dense (345-351 words); Section 3.1 is one ~900-word paragraph with 60+ numbers,fixed_pending_verification,,review_C3R00.md;response_C3_batch1.md
+C3R00-09,C3R00,MODERATE,Citations unverified against full text (12 flagged); analogy references pad Introduction,justified_pending_verification,,review_C3R00.md;response_C3_batch1.md
+C3R00-10,C3R00,MODERATE,Novelty-claim literature search not reproducible (no hit counts or screening log),justified_pending_verification,,review_C3R00.md;response_C3_batch1.md
+C3R00-11,C3R00,MINOR,RECORD checklist locations coarse; missing-data item 12(c) not mapped,deferred_packaging,,review_C3R00.md;response_C3_batch1.md
+C3R00-12,C3R00,MINOR,"Formatting: no line numbers in docx, long title, unused keyword, many abbreviations",deferred_packaging,,review_C3R00.md;response_C3_batch1.md
+C3R00-13,C3R00,MINOR,AI disclosure lacks statement on where prompts/AI review texts are retained,fixed_pending_verification,,review_C3R00.md;response_C3_batch1.md
+C3R03-01,C3R03,MAJOR,MDC benchmark invalid for same-year revisions yet used in abstract conclusion,fixed_pending_verification,,review_C3R03.md;response_C3_batch1.md
+C3R03-02,C3R03,MAJOR,H2 untestable by design; external set half identical by construction undisclosed; positive control weak; Discussion overreach,fixed_pending_verification,,review_C3R03.md;response_C3_batch1.md
+C3R03-03,C3R03,MAJOR,Mean revision CI and most intervals country-clustered only; indicator-clustered CI includes zero,fixed_pending_verification,,review_C3R03.md;response_C3_batch1.md
+C3R03-04,C3R03,MAJOR,Pooled estimand mixes exposure and conditions on survival; tolerance post hoc; post-2021 stability is absence of events,fixed_pending_verification,,review_C3R03.md;response_C3_batch1.md
+C3R03-05,C3R03,MAJOR,Confounding unaddressed; correlates model abandoned; VB model implausible; DE/ES/NL/IT 14% of cells 65% of changes,justified_pending_verification,,review_C3R03.md;response_C3_batch1.md
+C3R03-06,C3R03,MODERATE,Pip-tazo forecast subgroup selected on outcome; definitional break; exposed model contrasts excluding zero not reported,fixed_pending_verification,,review_C3R03.md;response_C3_batch1.md
+C3R03-07,C3R03,MODERATE,Rank agreement description incomplete (two swaps of 0.001 pp); no ranking uncertainty,fixed_pending_verification,,review_C3R03.md;response_C3_batch1.md
+C3R03-08,C3R03,MODERATE,Prereg deviations: unequal tuning; Holm per split; tie-prone p-values; post hoc vs pre-specified not labelled in abstract,fixed_pending_verification,,review_C3R03.md;response_C3_batch1.md
+C3R03-09,C3R03,MODERATE,Withdrawal composite counts deterministic threshold and relabelled S. pneumoniae cells as changes,justified_pending_verification,,review_C3R03.md;response_C3_batch1.md
+C3R03-10,C3R03,MODERATE,Trend emulation ignores overdispersion; overlapping windows; kappa high by construction; not validated vs ECDC,justified_pending_verification,,review_C3R03.md;response_C3_batch1.md
+C3R03-11,C3R03,MINOR,Padded Table 2 rows; n 2482 vs 2478; percentile CIs at zero; tolerance artefact unverified,fixed_pending_verification,,review_C3R03.md;response_C3_batch1.md
+C3R03-12,C3R03,MINOR,Causal wording: because of threshold; data years before 2018 conflates exposure,fixed_pending_verification,,review_C3R03.md;response_C3_batch1.md
+C3R05-01,C3R05,MAJOR,Release identity/immutability unverified (no dates; CURRENT lags; SDW codes; checksum only of derived table; no spot check vs ECDC reports),fixed_pending_verification,,review_C3R05.md;response_C3_batch1.md
+C3R05-02,C3R05,MODERATE,Series-level exposure ~4x cell-level headline (8.4% series with >1pp; 20.8% with revision or withdrawal),fixed_pending_verification,,review_C3R05.md;response_C3_batch1.md
+C3R05-03,C3R05,MODERATE,No pooled/aggregate-level stability; 9/319 pooled estimates >1pp (Italy late re-upload),fixed_pending_verification,,review_C3R05.md;response_C3_batch1.md
+C3R05-04,C3R05,MODERATE,Slovenia 2018-2019 absent from first releases (58 cells) excluded from all stability measures,fixed_pending_verification,,review_C3R05.md;response_C3_batch1.md
+C3R05-05,C3R05,MODERATE,MDC yardstick non-sequitur used as headline reassurance,fixed_pending_verification,,review_C3R05.md;response_C3_batch1.md
+C3R05-06,C3R05,MODERATE,Testing/coverage bias not analysed; low testing coverage cells revised ~4x more,justified_pending_verification,,review_C3R05.md;response_C3_batch1.md
+C3R05-07,C3R05,MODERATE,Country heterogeneity under-reported (ES 5.6% IT 4.4% EL 3.9% vs ~0); no country table,fixed_pending_verification,,review_C3R05.md;response_C3_batch1.md
+C3R05-08,C3R05,MODERATE,"Final conclusion ""data years before 2018"" contradicts own per-year rates (flat 2014-2020, drop at 2021)",fixed_pending_verification,,review_C3R05.md;response_C3_batch1.md
+C3R05-09,C3R05,MODERATE,Title/abstract generalise beyond EARS-Net via one portal; post-2021 stability may be process change; 2025 targets uninformative,fixed_pending_verification,,review_C3R05.md;response_C3_batch1.md
+C3R05-10,C3R05,MINOR,Locked test gives no protection for H2 since A1 revisions known beforehand,justified_pending_verification,,review_C3R05.md;response_C3_batch1.md
+C3R05-11,C3R05,MINOR,Withdrawal composite mixes measure/threshold relabelling with data loss; abstract leads with larger figure,justified_pending_verification,,review_C3R05.md;response_C3_batch1.md
+C3R11-01,C3R11,MAJOR,Archived Atlas first releases not validated against printed ECDC reports; silent version replacement and precision artefacts,fixed_pending_verification,,review_C3R11.md;response_C3_batch1.md
+C3R11-02,C3R11,MAJOR,MDC benchmark is a category error for revisions and drives an unhedged abstract conclusion,fixed_pending_verification,,review_C3R11.md;response_C3_batch1.md
+C3R11-03,C3R11,MAJOR,H1 thresholds and denominators make the null near-guaranteed; headline mostly stable depends on pooling and tolerance,justified_pending_verification,,review_C3R11.md;response_C3_batch1.md
+C3R11-04,C3R11,MAJOR,Forecasting arm cannot test H2 and the Discussion overstates it; off-question model comparison with unequal tuning,fixed_pending_verification,,review_C3R11.md;response_C3_batch1.md
+C3R11-05,C3R11,MAJOR,Informative findings are post hoc; final sentence 'before 2018' contradicts the period results; correlates model failed,fixed_pending_verification,,review_C3R11.md;response_C3_batch1.md
+C3R11-06,C3R11,MODERATE,Country-resampling CIs and Wilson intervals understate uncertainty yet are displayed in Tables 2-3 and Fig 2B,fixed_pending_verification,,review_C3R11.md;response_C3_batch1.md
+C3R11-07,C3R11,MODERATE,Mechanism speculative; 86 cells revised with unchanged tested counts contradict re-upload explanation,fixed_pending_verification,,review_C3R11.md;response_C3_batch1.md
+C3R11-08,C3R11,MODERATE,GLOBOCAN comparison not like-for-like,fixed_pending_verification,,review_C3R11.md;response_C3_batch1.md
+C3R11-09,C3R11,MODERATE,AI provenance and unfinished author/COI/funding/DOI/model statements inadequate for submission,author_only,,review_C3R11.md;response_C3_batch1.md
+C3R11-10,C3R11,MODERATE,Withdrawn and late-appearing cells outside primary estimand; late reporting largely invisible,fixed_pending_verification,,review_C3R11.md;response_C3_batch1.md
+C3R11-11,C3R11,MINOR,Fig 1 arrows; test n 2482 vs 2478; word count; FWD called replication; dense Results,fixed_pending_verification,,review_C3R11.md;response_C3_batch1.md
+C3R11-12,C3R11,MINOR,Practical advice duplicates ECDC statement that latest report supersedes; value added unclear,justified_pending_verification,,review_C3R11.md;response_C3_batch1.md

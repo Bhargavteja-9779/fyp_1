@@ -124,7 +124,7 @@ def fig_design():
     def box(x, y, w, h, txt, col):
         ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.05,rounding_size=0.08", fc=col, ec=INK2, lw=0.6))
         ax.text(x + w / 2, y + h / 2, txt, ha="center", va="center", fontsize=6.8, color=INK, wrap=True)
-    box(0.0, 1.3, 2.4, 1.4, "ECDC Surveillance Atlas\narchived annual releases\nEARS-Net 2014–2025\nFWD-AMR 2019–2021", "#eaf2fc")
+    box(0.0, 1.3, 2.4, 1.4, "ECDC Surveillance Atlas\narchived annual releases\nEARS-Net 2014–2025\nFWD-AMR releases 2019–2021", "#eaf2fc")
     box(2.75, 1.3, 2.0, 1.4, "Cells: country ×\npathogen–antimicrobial\ngroup × data year\nfirst vs latest release", "#eaf2fc")
     items = [("Revision size and location;\nwithdrawn cells", 3.1), ("Real-time trend, map-class\nand ranking decisions", 2.2),
              ("Forecasts with first-release vs\nrevised data (seven models)", 1.3), ("Consistency check (food- and\nwaterborne); sampling", 0.4)]
