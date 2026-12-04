@@ -17,7 +17,7 @@
   "6.0",
   "7.0"
  ],
- "next_action": "Cycle 3 batch 1 (C3R00,C3R03,C3R05,C3R11) fixed: response REVIEW/response_C3_batch1.md, issues.csv rows, D24-D26, rebuild 93aff22. Batch 2 reviewers C3R02,C3R07,C3R10,C3R12 launched (instructions REVIEW/_reviewer_instructions_cycle.md); if their review_*.md files are missing on resume, relaunch them. Then fix batch 2, write response_C3_batch2.md, run independent verifier (REVIEW/verification_C3.md), update consecutive_minor_only_rounds.",
+ "next_action": "Cycle 3 batch 1 fixed (93aff22). Batch 2 reviewers C3R02,C3R07,C3R10,C3R12 were launched but stopped at a weekly usage limit (resets 2026-12-10 02:00 UTC) before writing output. After the reset: relaunch them (instructions REVIEW/_reviewer_instructions_cycle.md, model sonnet, 'Previous reviewers were too lenient. Find what they missed.'), fix batch 2, write response_C3_batch2.md, run independent verifier (REVIEW/verification_C3.md), update consecutive_minor_only_rounds.",
  "target_journal": "Frontiers in Public Health",
  "publisher": "Frontiers Media SA",
  "topic": "Real-time reliability of European AMR surveillance: revisions of EARS-Net country estimates between annual releases, their mechanisms, and consequences for trend flags and forecast evaluation",

@@ -1,0 +1,14 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C3R10-01,C3R10,MAJOR,Archive fidelity verified only for 2018 release not 2019/2021 where revisions occur; first release may be retro-processed,open,,review_C3R10.md
+C3R10-02,C3R10,MAJOR,Headline mostly stable uses favourable denominator; about 85% of all first-release estimates unchanged and still published; low-%R dilution,open,,review_C3R10.md
+C3R10-03,C3R10,MAJOR,Mechanism of revision unresolved and pre-specified mechanism analysis dropped; ECDC not asked,open,,review_C3R10.md
+C3R10-04,C3R10,MAJOR,Journal requirements unmet: authors/COI/funding/DOI/AI model version placeholders; human accountability unconfirmed,open,,review_C3R10.md
+C3R10-05,C3R10,MAJOR,Forecasting H2 uninformative by design and dilutes paper; move to supplement,open,,review_C3R10.md
+C3R10-06,C3R10,MODERATE,Within sampling uncertainty framing misrepresents revisions as sampling noise,open,,review_C3R10.md
+C3R10-07,C3R10,MODERATE,Self-set thresholds and self-registered protocol after feasibility count; H1 frame has little weight,open,,review_C3R10.md
+C3R10-08,C3R10,MODERATE,Public-health consequences asserted not shown; no ECDC-method trend or EU-target status comparison,open,,review_C3R10.md
+C3R10-09,C3R10,MODERATE,Proliferation of change definitions and CI methods obscures the message,open,,review_C3R10.md
+C3R10-10,C3R10,MODERATE,Generalisation to AMR surveillance in Europe overstated; one archive and weak FWD-AMR check,open,,review_C3R10.md
+C3R10-11,C3R10,MINOR,Figure 1 uninformative; Fig 2B pathogen level; Table 2 SA5 redundant; Table 3 typo; 3.1 a 900-word paragraph,open,,review_C3R10.md
+C3R10-12,C3R10,MINOR,Word count not reproducible; abstract at 348 words; H2 decision rule absent,open,,review_C3R10.md
+C3R10-13,C3R10,MINOR,No-prior-study claim rests on unscreened searches; ECDC change notes not searched,open,,review_C3R10.md
