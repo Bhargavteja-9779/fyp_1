@@ -1,0 +1,12 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C3R05-01,C3R05,MAJOR,Release identity/immutability unverified (no dates; CURRENT lags; SDW codes; checksum only of derived table; no spot check vs ECDC reports),open,,review_C3R05.md
+C3R05-02,C3R05,MODERATE,Series-level exposure ~4x cell-level headline (8.4% series with >1pp; 20.8% with revision or withdrawal),open,,review_C3R05.md
+C3R05-03,C3R05,MODERATE,No pooled/aggregate-level stability; 9/319 pooled estimates >1pp (Italy late re-upload),open,,review_C3R05.md
+C3R05-04,C3R05,MODERATE,Slovenia 2018-2019 absent from first releases (58 cells) excluded from all stability measures,open,,review_C3R05.md
+C3R05-05,C3R05,MODERATE,MDC yardstick non-sequitur used as headline reassurance,open,,review_C3R05.md
+C3R05-06,C3R05,MODERATE,Testing/coverage bias not analysed; low testing coverage cells revised ~4x more,open,,review_C3R05.md
+C3R05-07,C3R05,MODERATE,Country heterogeneity under-reported (ES 5.6% IT 4.4% EL 3.9% vs ~0); no country table,open,,review_C3R05.md
+C3R05-08,C3R05,MODERATE,"Final conclusion ""data years before 2018"" contradicts own per-year rates (flat 2014-2020, drop at 2021)",open,,review_C3R05.md
+C3R05-09,C3R05,MODERATE,Title/abstract generalise beyond EARS-Net via one portal; post-2021 stability may be process change; 2025 targets uninformative,open,,review_C3R05.md
+C3R05-10,C3R05,MINOR,Locked test gives no protection for H2 since A1 revisions known beforehand,open,,review_C3R05.md
+C3R05-11,C3R05,MINOR,Withdrawal composite mixes measure/threshold relabelling with data loss; abstract leads with larger figure,open,,review_C3R05.md
