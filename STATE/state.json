@@ -17,14 +17,14 @@
     "6.0",
     "7.0"
   ],
-  "next_action": "Collect claim check of changed citation sentences (manuscript/references/claim_check_cycle2.md) and the independent verifier over all C2 issues (REVIEW/verification_C2.md); fix what they flag; consecutive_minor_only_rounds stays 0 (cycle 2 had MAJOR issues); re-run E.6 gate (benchmark/our_scores v3); then cycle 3 (ROLE CODE C3Rxx, two batches of 4).",
+  "next_action": "Re-run E.6 benchmark gate (score current manuscript as benchmark/our_scores v3 with benchmark_compare.py; reference_set unchanged); then cycle 3 with NEW reviewers (ROLE CODE C3Rxx; batch 1: C3R00,C3R03,C3R05,C3R11; batch 2: C3R02,C3R07,C3R10,C3R12; instructions REVIEW/_reviewer_instructions_cycle.md); then verifier (REVIEW/verification_C3.md). Exit needs two consecutive minor-only cycles, all scores >= 7.",
   "target_journal": "Frontiers in Public Health",
   "publisher": "Frontiers Media SA",
   "topic": "Real-time reliability of European AMR surveillance: revisions of EARS-Net country estimates between annual releases, their mechanisms, and consequences for trend flags and forecast evaluation",
   "datasets": [
     "ECDC Surveillance Atlas EARS-Net (current + archived annual releases 2014-2025)"
   ],
-  "review_round": 14,
+  "review_round": 15,
   "open_fatal": 0,
   "open_major": 0,
   "open_moderate": 0,
@@ -38,5 +38,5 @@
   "working_branch": "claude/zealous-shannon-53s4xk",
   "last_commit": null,
   "updated_utc": "2026-12-01T16:14:18Z",
-  "current_step": "9.9_cycle2_batch2_fixed"
+  "current_step": "9.10_cycle2_closed_pending_gate"
 }

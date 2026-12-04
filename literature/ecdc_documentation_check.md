@@ -84,3 +84,6 @@ Not found as a change: the documents searched already use "penicillin non-wild-t
 - AER2019, p. 2: same definition ("... (i.e. >0.06 mg/L)").
 - AER2020, p. 3 and SAR2023, printed p. 8: same definition with "I or R to penicillin". SAR2023 footnote (Table 1): "Penicillin results are based on penicillin or, if unavailable, oxacillin." AER2019/2020 tables label it "Penicillin non-wild-type".
 - Searched: SAR2018, AER2019, AER2020, AER2023, SAR2023, executive summaries; searched for "non-wild-type", "penicillin-resistant". Older reports (pre-2018) were not searched.
+
+## Q9. EARS-Net scope (added 2026-12-04, cycle 2 claim check)
+- ECDC EARS-Net data page (https://www.ecdc.europa.eu/en/about-us/networks/disease-networks-and-laboratory-networks/ears-net-data, read 2026-12-04): "EARS-Net performs surveillance of antimicrobial susceptibility of eight bacterial pathogens commonly causing infections in humans"; "Only data from invasive isolates (blood and cerebrospinal fluid) are included in EARS-Net."

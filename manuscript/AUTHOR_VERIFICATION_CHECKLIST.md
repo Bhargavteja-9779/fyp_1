@@ -24,3 +24,4 @@ The analyses, references and text were produced with the help of an AI assistant
 21. If ECDC's reuse terms allow, deposit a snapshot of the tidy archived data (data/interim/*.csv.gz) with the code on Zenodo, since the Atlas archive may change.
 22. Submission system fields: write the 200-word non-technical scope statement ("contribution to the field") and alt text for Figures 1–2; decide whether to post a preprint and state it.
 23. Check a sample of archived Atlas values against the annex tables of the corresponding ECDC annual reports (archive integrity could not be verified independently).
+24. Verify against full texts the references that had no retrievable abstract in the 4 December 2026 claim check: kahlmeter2017 (EUCAST 'I' redefinition), aupaix2024 (laboratory reporting consequences), croushore2001 (data vintages), cooke2025 (EU 2030 targets).
