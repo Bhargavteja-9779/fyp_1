@@ -1,0 +1,193 @@
+{
+ "source": "https://www.ecdc.europa.eu/sites/default/files/documents/surveillance-antimicrobial-resistance-Europe-2018.pdf",
+ "n_tables": 34,
+ "tables_mapped": 33,
+ "n_report_cells": 2232,
+ "n_matched": 2196,
+ "unmatched": 36,
+ "pct_agree_01": 2187,
+ "n_agree": 2180,
+ "both_agree": 2180,
+ "max_d_pct": 20.299999999999997,
+ "groups": [
+  "Acinetobacter spp.|Aminoglycosides",
+  "Acinetobacter spp.|Carbapenems",
+  "Acinetobacter spp.|Combined resistance (fluoroquinolones, aminoglycosides and carbapenems)",
+  "Acinetobacter spp.|Fluoroquinolones",
+  "Escherichia coli|Aminoglycosides",
+  "Escherichia coli|Aminopenicillins",
+  "Escherichia coli|Carbapenems",
+  "Escherichia coli|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",
+  "Escherichia coli|Fluoroquinolones",
+  "Klebsiella pneumoniae|Aminoglycosides",
+  "Klebsiella pneumoniae|Carbapenems",
+  "Klebsiella pneumoniae|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",
+  "Klebsiella pneumoniae|Fluoroquinolones",
+  "Klebsiella pneumoniae|Third-generation cephalosporins",
+  "Pseudomonas aeruginosa|Aminoglycosides",
+  "Pseudomonas aeruginosa|Carbapenems",
+  "Pseudomonas aeruginosa|Ceftazidime",
+  "Pseudomonas aeruginosa|Fluoroquinolones",
+  "Pseudomonas aeruginosa|PiperacillinTazobactam",
+  "Streptococcus pneumoniae|Macrolides"
+ ],
+ "vs_latest": {
+  "n": 2173,
+  "gt1": 41
+ },
+ "disagreement_classes": {
+  "text_extraction_artefact": 1,
+  "small_n_same_pct": 4,
+  "substantive": 11,
+  "substantive_countries": [
+   "IS",
+   "LV"
+  ]
+ },
+ "disagreements": [
+  {
+   "country": "LV",
+   "group": "Escherichia coli|Aminopenicillins",
+   "t": 2017,
+   "n_report": 202,
+   "n_tested": 25.0,
+   "pct_report": 60.4,
+   "pct_r": 72.0
+  },
+  {
+   "country": "ES",
+   "group": "Escherichia coli|Aminopenicillins",
+   "t": 2016,
+   "n_report": 6791,
+   "n_tested": 6795.0,
+   "pct_report": 64.1,
+   "pct_r": 64.10596026
+  },
+  {
+   "country": "LV",
+   "group": "Escherichia coli|Fluoroquinolones",
+   "t": 2017,
+   "n_report": 201,
+   "n_tested": 25.0,
+   "pct_report": 30.3,
+   "pct_r": 44.0
+  },
+  {
+   "country": "ES",
+   "group": "Escherichia coli|Fluoroquinolones",
+   "t": 2016,
+   "n_report": 6793,
+   "n_tested": 6797.0,
+   "pct_report": 32.8,
+   "pct_r": 32.82330439
+  },
+  {
+   "country": "LV",
+   "group": "Escherichia coli|Aminoglycosides",
+   "t": 2017,
+   "n_report": 201,
+   "n_tested": 21.0,
+   "pct_report": 13.4,
+   "pct_r": 9.52380952
+  },
+  {
+   "country": "ES",
+   "group": "Escherichia coli|Aminoglycosides",
+   "t": 2016,
+   "n_report": 6796,
+   "n_tested": 6800.0,
+   "pct_report": 14.5,
+   "pct_r": 14.52941176
+  },
+  {
+   "country": "IS",
+   "group": "Escherichia coli|Carbapenems",
+   "t": 2018,
+   "n_report": 190,
+   "n_tested": 13.0,
+   "pct_report": 0.0,
+   "pct_r": 0.0
+  },
+  {
+   "country": "LV",
+   "group": "Escherichia coli|Carbapenems",
+   "t": 2017,
+   "n_report": 203,
+   "n_tested": 23.0,
+   "pct_report": 0.0,
+   "pct_r": 0.0
+  },
+  {
+   "country": "ES",
+   "group": "Escherichia coli|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",
+   "t": 2016,
+   "n_report": 6787,
+   "n_tested": 6791.0,
+   "pct_report": 6.2,
+   "pct_r": 6.19938153
+  },
+  {
+   "country": "LV",
+   "group": "Escherichia coli|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",
+   "t": 2017,
+   "n_report": 197,
+   "n_tested": 21.0,
+   "pct_report": 11.2,
+   "pct_r": 4.76190476
+  },
+  {
+   "country": "LV",
+   "group": "Klebsiella pneumoniae|Fluoroquinolones",
+   "t": 2017,
+   "n_report": 116,
+   "n_tested": 16.0,
+   "pct_report": 32.8,
+   "pct_r": 12.5
+  },
+  {
+   "country": "LV",
+   "group": "Klebsiella pneumoniae|Third-generation cephalosporins",
+   "t": 2017,
+   "n_report": 116,
+   "n_tested": 16.0,
+   "pct_report": 33.6,
+   "pct_r": 31.25
+  },
+  {
+   "country": "LV",
+   "group": "Klebsiella pneumoniae|Aminoglycosides",
+   "t": 2017,
+   "n_report": 115,
+   "n_tested": 16.0,
+   "pct_report": 29.6,
+   "pct_r": 31.25
+  },
+  {
+   "country": "LV",
+   "group": "Klebsiella pneumoniae|Carbapenems",
+   "t": 2017,
+   "n_report": 116,
+   "n_tested": 16.0,
+   "pct_report": 1.7,
+   "pct_r": 0.0
+  },
+  {
+   "country": "LV",
+   "group": "Klebsiella pneumoniae|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",
+   "t": 2017,
+   "n_report": 115,
+   "n_tested": 16.0,
+   "pct_report": 24.3,
+   "pct_r": 12.5
+  },
+  {
+   "country": "PT",
+   "group": "Streptococcus pneumoniae|Macrolides",
+   "t": 2017,
+   "n_report": 24,
+   "n_tested": 1024.0,
+   "pct_report": 14.8,
+   "pct_r": 14.84375
+  }
+ ]
+}
