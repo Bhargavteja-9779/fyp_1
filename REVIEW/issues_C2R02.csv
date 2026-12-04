@@ -1,0 +1,10 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C2R02-01,C2R02,MAJOR,"Closest prior art omitted (GLOBOCAN consecutive-release stability, State Cancer Profiles archive, WUENIC revisions); 'no published quantification' framed too broadly",open,,review_C2R02.md
+C2R02-02,C2R02,MAJOR,"Search record misdescribed: no OpenAlex/Crossref queries in Table S2; no Pseudomonas query behind the P. aeruginosa 'no prior analysis' claim; no screening counts; irrelevant queries; single-day search",open,,review_C2R02.md
+C2R02-03,C2R02,MODERATE,"Vintage literature represented by one dataset paper (ref 24); 'in line with vintage argument' overstated for imprecise pip-tazo estimate",open,,review_C2R02.md
+C2R02-04,C2R02,MODERATE,"COVID backfill (refs 22-23) is a mismatched analogue for 'other streams' revisions",open,,review_C2R02.md
+C2R02-05,C2R02,MODERATE,"Claim that EARS-Net forecasting/trend studies did not examine revisions is asserted from six papers without an audit of releases used",open,,review_C2R02.md
+C2R02-06,C2R02,MODERATE,"Motivating premise (first-release use) uncited; ECDC already documents supersession; contribution is magnitude only and mechanism unconfirmed",open,,review_C2R02.md
+C2R02-07,C2R02,MODERATE,"No check of GLASS/CAESAR/ESPAUR/NHSN documentation on resubmission; generalisation and title scope not supported",open,,review_C2R02.md
+C2R02-08,C2R02,MINOR,"Reference fit: ref 36 R package for Python ARIMA, ref 15 lab-testing study for surveillance claim, ref 26 and ref 30 weak support (DOIs all resolve)",open,,review_C2R02.md
+C2R02-09,C2R02,MINOR,"H2 presented as a main aim although untestable and replicates Jeffrey 2020; weight in Abstract too high",open,,review_C2R02.md
