@@ -33,3 +33,4 @@
 - 2026-12-03T21:27:49Z Cycle 2 batch 1 reviews (all MAJOR revision/reject) addressed: scripts/cycle2_analyses.py (withdrawn counts, data-year periods, indicator/two-way bootstrap, trend reconciliation, per-indicator persistence), text revisions, title, RECORD, claim-check fixes. Response: REVIEW/response_C2_batch1.md.
 - 2026-12-04T03:26:55Z Cycle 2 batch 2 reviews (all MAJOR revision) addressed: composite outcome, MDC benchmark, H2 'inconclusive' with R3/tau, pip-taz mechanism softened, new prior art (GLOBOCAN, fiscal revisions) and logged searches, integrity wording. Response: REVIEW/response_C2_batch2.md.
 - 2026-12-04T03:33:13Z Cycle 2 verification: 80/91 closed or justified; reopened/partial items addressed (positive-control simulation D23, wording, claim re-check fixes). Cycle 2 not minor-only (counter 0). Next: E.6 gate, cycle 3.
+- 2026-12-04T15:26:39Z cycle 3 batch 1 fixed and rebuilt (93aff22); batch 2 reviewers launched
