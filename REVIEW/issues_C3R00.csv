@@ -1,0 +1,14 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C3R00-01,C3R00,MAJOR,"Mandatory author-only items still placeholders (DOI, CRediT, funding, COI, ethics confirmation, AI model version, similarity check, scope statement, alt text)",open,,review_C3R00.md
+C3R00-02,C3R00,MAJOR,"Computational study of public data without independent validation; archive integrity not verified against annual-report annex tables",open,,review_C3R00.md
+C3R00-03,C3R00,MAJOR,"'Self-registered' AI-set protocol without external timestamp presented as pre-specified test; arbitrary 10% threshold",open,,review_C3R00.md
+C3R00-04,C3R00,MODERATE,"Title/abstract conclusion overstate stability: survivors-only denominator and MDC yardstick used as conclusion",open,,review_C3R00.md
+C3R00-05,C3R00,MODERATE,"Final conclusion 'data years before 2018' contradicts Fig 2C and Section 3.1 (2018-2020 revised as often)",open,,review_C3R00.md
+C3R00-06,C3R00,MODERATE,"Forecasting arm (H2) untestable by design and dilutes paper; results mostly in supplement",open,,review_C3R00.md
+C3R00-07,C3R00,MODERATE,"Key content in supplements; Fig 1 uninformative; no cell-flow diagram; Table 4 grab-bag; Fig 2C no uncertainty; FWD-AMR years inconsistent",open,,review_C3R00.md
+C3R00-08,C3R00,MODERATE,"Abstract dense (345-351 words); Section 3.1 is one ~900-word paragraph with 60+ numbers",open,,review_C3R00.md
+C3R00-09,C3R00,MODERATE,"Citations unverified against full text (12 flagged); analogy references pad Introduction",open,,review_C3R00.md
+C3R00-10,C3R00,MODERATE,"Novelty-claim literature search not reproducible (no hit counts or screening log)",open,,review_C3R00.md
+C3R00-11,C3R00,MINOR,"RECORD checklist locations coarse; missing-data item 12(c) not mapped",open,,review_C3R00.md
+C3R00-12,C3R00,MINOR,"Formatting: no line numbers in docx, long title, unused keyword, many abbreviations",open,,review_C3R00.md
+C3R00-13,C3R00,MINOR,"AI disclosure lacks statement on where prompts/AI review texts are retained",open,,review_C3R00.md
