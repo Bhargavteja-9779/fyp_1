@@ -1,0 +1,13 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C3R11-01,C3R11,MAJOR,Archived Atlas first releases not validated against printed ECDC reports; silent version replacement and precision artefacts,open,,review_C3R11.md
+C3R11-02,C3R11,MAJOR,MDC benchmark is a category error for revisions and drives an unhedged abstract conclusion,open,,review_C3R11.md
+C3R11-03,C3R11,MAJOR,H1 thresholds and denominators make the null near-guaranteed; headline mostly stable depends on pooling and tolerance,open,,review_C3R11.md
+C3R11-04,C3R11,MAJOR,Forecasting arm cannot test H2 and the Discussion overstates it; off-question model comparison with unequal tuning,open,,review_C3R11.md
+C3R11-05,C3R11,MAJOR,Informative findings are post hoc; final sentence 'before 2018' contradicts the period results; correlates model failed,open,,review_C3R11.md
+C3R11-06,C3R11,MODERATE,Country-resampling CIs and Wilson intervals understate uncertainty yet are displayed in Tables 2-3 and Fig 2B,open,,review_C3R11.md
+C3R11-07,C3R11,MODERATE,Mechanism speculative; 86 cells revised with unchanged tested counts contradict re-upload explanation,open,,review_C3R11.md
+C3R11-08,C3R11,MODERATE,GLOBOCAN comparison not like-for-like,open,,review_C3R11.md
+C3R11-09,C3R11,MODERATE,AI provenance and unfinished author/COI/funding/DOI/model statements inadequate for submission,open,,review_C3R11.md
+C3R11-10,C3R11,MODERATE,Withdrawn and late-appearing cells outside primary estimand; late reporting largely invisible,open,,review_C3R11.md
+C3R11-11,C3R11,MINOR,Fig 1 arrows; test n 2482 vs 2478; word count; FWD called replication; dense Results,open,,review_C3R11.md
+C3R11-12,C3R11,MINOR,Practical advice duplicates ECDC statement that latest report supersedes; value added unclear,open,,review_C3R11.md
