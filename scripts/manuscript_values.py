@@ -231,3 +231,16 @@ V.update(wd_counts=num(wc["with_counts"]), wd_nocounts=num(wc["without_counts"])
          uk_last=str(C2["uk_last_data_year"]), spn_total=num(wc["by_pathogen_group"]["S. pneumoniae penicillin"]["n"]),
          spn_thr=num(wc["by_pathogen_group"]["S. pneumoniae penicillin"]["n"] - int(str(V["wd_spn_pen"]).replace(",", ""))))
 (R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))
+
+# ---- cycle 2 batch 2 ----
+C2 = json.load(open(R / "cycle2.json"))
+ca, ms, tr = C2["composite_all"], C2["margin_shares"], C2["trend_transitions"]
+V.update(comp_all=ci3(ca["wd_or_gt1"]), comp_gone_all=ci3(ca["gone_or_gt1"]), m01=pct(ms["0.1"]), m025=pct(ms["0.25"]),
+         any_diff=pct(C2["share_any_difference_1e6"]), unch_1e12=pct(C2["unchanged_1e12"]), tiny_n=num(C2["tiny_diff"]["n"]),
+         o2_gt5=pct(C2["o2"]["share_abs_gt5pct"]),
+         tr_to_none=num(tr.get("decreasing->none", 0) + tr.get("increasing->none", 0)), tr_from_none=num(tr.get("none->decreasing", 0) + tr.get("none->increasing", 0)),
+         tr_reversed=num(tr.get("increasing->decreasing", 0) + tr.get("decreasing->increasing", 0)),
+         pip19_big=num(C2["pip19_big_n_changed"]["n_big"]), pip19_big_nchg=num(C2["pip19_big_n_changed"]["with_n_change"]),
+         large_n=num(C2["large_vs_mdc"]["n"]), large_exceed_mdc=num(C2["large_vs_mdc"]["exceed_mdc"]),
+         r3_max=f"{C2['r3_max_abs']:.3f}", r3_ci=f"{C2['r3_ci_extreme'][0]:.3f} to {C2['r3_ci_extreme'][1]:.3f}")
+(R / "manuscript_values.json").write_text(json.dumps(V, indent=1, ensure_ascii=False))

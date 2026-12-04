@@ -135,6 +135,51 @@ lw = w[(w.v == lat) & w.t.between(2014, 2024) & w.pct_r.notna()].set_index(key)
 fw = w[(w.v == w.t) & w.t.between(2014, 2024) & w.pct_r.notna()].set_index(key)
 out["late_appearing"] = int(len(lw.index.difference(fw.index)))
 out["uk_last_data_year"] = int(w[w.country == "UK"].t.max()) if (w.country == "UK").any() else None
+
+# ---- batch 2 additions ----
+from amrrev.statistics.power import mdc as _mdc
+# 7 composite outcome (withdrawn or revised > 1 pp) over all data years; counts-aware version
+out["composite_all"] = dict(wd_or_gt1=cluster_boot(first, lambda z: float(z.wd_or_gt1.mean())),
+                            gone_or_gt1=cluster_boot(first, lambda z: float(z.truly_gone_or_gt1.mean())))
+# 8 margins and tolerance
+ad = prim.delta.abs()
+out["margin_shares"] = {str(m): float((ad > m).mean()) for m in [0.1, 0.25, 0.5, 1.0]}
+out["share_any_difference_1e6"] = float((ad > 1e-6).mean())
+out["unchanged_1e12"] = float((ad <= 1e-12).mean())
+tiny = prim[(ad > 1e-12) & (ad <= 1e-6)]
+out["tiny_diff"] = dict(n=int(len(tiny)), data_years=sorted(map(int, tiny.t.unique())), max_abs=float(tiny.delta.abs().max()) if len(tiny) else 0.0)
+# 9 O2: relative change in tested isolates among retained cells
+rn = prim.rel_n.dropna()
+out["o2"] = dict(n=int(len(rn)), share_abs_gt5pct=float((rn.abs() > 0.05).mean()), share_any=float((rn.abs() > 1e-9).mean()), median=float(rn.median()))
+# 10 direction of trend reclassification
+ch = fl[fl.chg]
+out["trend_transitions"] = {f"{a}->{b}": int(n) for (a, b), n in ch.groupby(["realtime", "latest"]).size().items()}
+# 11 piperacillin-tazobactam 2019 step: large changes with and without a change in tested isolates
+st = w[(w.group.str.startswith("Pseudomonas aeruginosa|PiperacillinTazobactam")) & w.t.between(2014, 2018)]  # same cells as cycle1 step()
+a18 = st[st.v == 2018].set_index(key); a19 = st[st.v == 2019].set_index(key)
+jn = a18[["pct_r", "n_tested"]].join(a19[["pct_r", "n_tested"]], lsuffix="_a", rsuffix="_b", how="inner").dropna()
+big = jn[(jn.pct_r_b - jn.pct_r_a).abs() > 1]
+out["pip19_big_n_changed"] = dict(n_big=int(len(big)), with_n_change=int(((big.n_tested_b - big.n_tested_a).abs() > 1e-6).sum()))
+# 12 large revisions compared with the cell's minimum detectable change (binomial, 80% power, first-release p and n)
+lg = prim[ad > 1]
+m = np.array([100 * _mdc(p / 100, n) for p, n in zip(lg.pct_r_first, lg.n_tested_first)])
+out["large_vs_mdc"] = dict(n=int(len(lg)), exceed_mdc=int((lg.delta.abs().values > m).sum()))
+# 13 R3 - R1 (real-time training, scored against latest vs first-release truth) on stored release predictions (post hoc re-read, no refit)
+rp = pd.read_csv(ROOT / "results/a4_release_predictions_full.csv.gz", dtype={"country": str})
+rp = rp.groupby(["split", "regime", "model", "country", "group", "target"], as_index=False)[["pred", "truth"]].mean()
+rp["ae"] = (rp.pred - rp.truth).abs()
+r3 = {}
+for sp in ["test", "external"]:
+    for md_ in sorted(rp.model.unique()):
+        a = rp[(rp.split == sp) & (rp.model == md_)]
+        jj3 = a[a.regime == "R1"].set_index(["country", "group", "target"])[["ae"]].join(
+            a[a.regime == "R3"].set_index(["country", "group", "target"])[["ae"]], lsuffix="_1", rsuffix="_3", how="inner").reset_index()
+        jj3["diff"] = jj3.ae_3 - jj3.ae_1
+        e = cluster_boot(jj3, lambda z: float(z["diff"].mean()))
+        r3[f"{sp}|{md_}"] = dict(n=int(len(jj3)), diff=e[0], lo=e[1], hi=e[2])
+out["r3_minus_r1"] = r3
+out["r3_max_abs"] = float(max(abs(v["diff"]) for v in r3.values()))
+out["r3_ci_extreme"] = [float(min(v["lo"] for v in r3.values())), float(max(v["hi"] for v in r3.values()))]
 # File S2: add whether isolate counts remain published in the latest release (identifiers only, no values)
 s2p = ROOT / "supplementary/Supplementary_File_S2_withdrawn_cells.csv"
 s2 = pd.read_csv(s2p, dtype={"country": str}, keep_default_na=False).drop(columns=["counts_in_latest_release"], errors="ignore")

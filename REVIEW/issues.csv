@@ -330,3 +330,43 @@ C2R11-12,C2R11,MINOR,"Placeholders (DOI, CRediT, funding, COI, AI model version)
 C2R11-13,C2R11,MINOR,"Table 3 CIs partial, small counts; Wilson vs bootstrap inconsistency Fig 2B",open,,review_C2R11.md
 C2R11-14,C2R11,MINOR,Group count 31 vs 29 unexplained in Table 1,open,,review_C2R11.md
 C2R11-15,C2R11,MINOR,Abstract forecast sentence conflates point maximum with interval,open,,review_C2R11.md
+C2R02-01,C2R02,MAJOR,"Closest prior art omitted (GLOBOCAN consecutive-release stability, State Cancer Profiles archive, WUENIC revisions); 'no published quantification' framed too broadly",open,,review_C2R02.md
+C2R02-02,C2R02,MAJOR,"Search record misdescribed: no OpenAlex/Crossref queries in Table S2; no Pseudomonas query behind the P. aeruginosa 'no prior analysis' claim; no screening counts; irrelevant queries; single-day search",open,,review_C2R02.md
+C2R02-03,C2R02,MODERATE,"Vintage literature represented by one dataset paper (ref 24); 'in line with vintage argument' overstated for imprecise pip-tazo estimate",open,,review_C2R02.md
+C2R02-04,C2R02,MODERATE,"COVID backfill (refs 22-23) is a mismatched analogue for 'other streams' revisions",open,,review_C2R02.md
+C2R02-05,C2R02,MODERATE,"Claim that EARS-Net forecasting/trend studies did not examine revisions is asserted from six papers without an audit of releases used",open,,review_C2R02.md
+C2R02-06,C2R02,MODERATE,"Motivating premise (first-release use) uncited; ECDC already documents supersession; contribution is magnitude only and mechanism unconfirmed",open,,review_C2R02.md
+C2R02-07,C2R02,MODERATE,"No check of GLASS/CAESAR/ESPAUR/NHSN documentation on resubmission; generalisation and title scope not supported",open,,review_C2R02.md
+C2R02-08,C2R02,MINOR,"Reference fit: ref 36 R package for Python ARIMA, ref 15 lab-testing study for surveillance claim, ref 26 and ref 30 weak support (DOIs all resolve)",open,,review_C2R02.md
+C2R02-09,C2R02,MINOR,"H2 presented as a main aim although untestable and replicates Jeffrey 2020; weight in Abstract too high",open,,review_C2R02.md
+C2R07-01,C2R07,MAJOR,"H1 cannot fail: 1 pp margin and 10% threshold unanchored; margin sweep 0.1pp 6.4% to 1pp 1.6%; margin below noise floor",open,,review_C2R07.md
+C2R07-02,C2R07,MAJOR,"Withdrawn cells dropped from denominator; composite outcome 6.9% overall and 11.6% for 2014-2017 flips H1 verdict",open,,review_C2R07.md
+C2R07-03,C2R07,MAJOR,"'Stable for recent data years' is an exposure artefact: lag 1-3 releases had no event; lag-matched revision 0-0.1% vs 2.4-2.6% for lag 5-6",open,,review_C2R07.md
+C2R07-04,C2R07,MAJOR,"Forecast challengers unequal tuning budget (1 to 12 configs) violates preregistration; GBM on grid edge; 3-point series for ARIMA/ETS; no stronger naive baseline",open,,review_C2R07.md
+C2R07-05,C2R07,MAJOR,"H2 untestable on locked sets; exposed-period P/T effect is a subgroup with CI touching zero on tuning targets; needs positive-control simulation",open,,review_C2R07.md
+C2R07-06,C2R07,MODERATE,"Headline CI uses country resampling; 66% of large revisions from two indicators at two events; use indicator-level CI",open,,review_C2R07.md
+C2R07-07,C2R07,MODERATE,"Label matching counts documented indicator redefinitions as data revisions; split definition changes from data changes",open,,review_C2R07.md
+C2R07-08,C2R07,MODERATE,"89.6% unchanged depends on 1e-6 tolerance (76.1% at 1e-12); 13.5% of cells in 2014-2015 differ by ~5e-9 storage artefact",open,,review_C2R07.md
+C2R07-09,C2R07,MODERATE,"Trend denominators not reproduced (6230/2014 vs 6578/2101); generic test not ECDC real-time; no overdispersion sensitivity",open,,review_C2R07.md
+C2R07-10,C2R07,MINOR,"Self-set thresholds, vacuous SA3, tuning-budget statement contradicted by code, post hoc headline findings",open,,review_C2R07.md
+C2R07-11,C2R07,MINOR,"Placeholders (repo DOI, CRediT, funding, COI, model version) remain",open,,review_C2R07.md
+C2R10-01,C2R10,MAJOR,Headline CI uses country resampling; indicator-level CI (0.5-3.3%) omitted from abstract,open,,review_C2R10.md
+C2R10-02,C2R10,MAJOR,Primary estimand excludes 5.3% withdrawn; H1 met for 2014-2017 under withdrawal-inclusive definition,open,,review_C2R10.md
+C2R10-03,C2R10,MAJOR,H2 drift: R3 vs R1 not reported; underpowered test called 'not supported'; post hoc pip-taz subgroup in abstract,open,,review_C2R10.md
+C2R10-04,C2R10,MAJOR,Pip-taz mechanism (EUCAST) unsupported; tested counts changed so not pure breakpoint effect,open,,review_C2R10.md
+C2R10-05,C2R10,MODERATE,No benchmark for 'stable': revisions not compared with sampling noise/MDC; kappa/rank stability near-tautological,open,,review_C2R10.md
+C2R10-06,C2R10,MODERATE,Key findings post hoc; nominal lock and unverifiable self-registration; Table 3 selection,open,,review_C2R10.md
+C2R10-07,C2R10,MODERATE,Abstract '11 in 30,977 cell-steps' uninterpretable; shifting denominators; repeated measures,open,,review_C2R10.md
+C2R10-08,C2R10,MODERATE,Novelty claim rests on unlogged searches; limited public-health use shown,open,,review_C2R10.md
+C2R10-09,C2R10,MODERATE,Placeholders (DOI authors CRediT funding COI AI model); code not citable,open,,review_C2R10.md
+C2R10-10,C2R10,MINOR,Reference mismatches (R forecast pkg for Python ARIMA; refs 30 and 49 weak support),open,,review_C2R10.md
+C2R10-11,C2R10,MINOR,R3 undefined; Holm p values not shown; p-value statement inconsistent; SA3 vacuous; word count,open,,review_C2R10.md
+C2R12-01,C2R12,MAJOR,H2 declared not supported with no pre-specified criterion despite Holm-significant contrast and external ranking change,open,,review_C2R12.md
+C2R12-02,C2R12,MAJOR,Claim-level citation check stale/partial (wip commit; predates final wording) yet manuscript asserts references were checked; 13 PARTIAL and 8 UNCHECKABLE,open,,review_C2R12.md
+C2R12-03,C2R12,MODERATE,Registration claims exceed evidence: no per-deviation commits in Table S1; stale D8-D19 text; D1-D4 committed with A1-A3 results; not independently time-stamped,open,,review_C2R12.md
+C2R12-04,C2R12,MODERATE,Pre-protocol data-access probe not reproducible and cited to an internal log; code absent,open,,review_C2R12.md
+C2R12-05,C2R12,MODERATE,Locked test claim rests on log of only first scoring; many unlogged post hoc reads and no prediction hash,open,,review_C2R12.md
+C2R12-06,C2R12,MODERATE,AI statement incomplete (model unnamed; AI role in design decisions omitted) and authorship/funding/COI/ethics/DOI placeholders leave accountability open,open,,review_C2R12.md
+C2R12-07,C2R12,MODERATE,Pre-specified outputs (R3 regime; Kendall tau; O2; reclassification direction) not reported in main text or mapped,open,,review_C2R12.md
+C2R12-08,C2R12,MINOR,CC BY 4.0 licence stated as fact but only AI-verified; authors to confirm,open,,review_C2R12.md
+C2R12-09,C2R12,MINOR,Seeds for post hoc scripts not reported,open,,review_C2R12.md

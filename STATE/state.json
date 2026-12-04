@@ -17,7 +17,7 @@
     "6.0",
     "7.0"
   ],
-  "next_action": "Cycle 2 batch 2 reviewers (C2R02,C2R07,C2R10,C2R12) launched; if review_C2R*.md files are missing on resume, relaunch them. Then fix all, write REVIEW/response_C2_batch2.md, run an independent verifier over all C2 issues (REVIEW/verification_C2.md), keep consecutive_minor_only_rounds at 0 (cycle 2 had MAJOR issues), re-run the E.6 gate, then cycle 3 (ROLE CODE C3Rxx).",
+  "next_action": "Collect claim check of changed citation sentences (manuscript/references/claim_check_cycle2.md) and the independent verifier over all C2 issues (REVIEW/verification_C2.md); fix what they flag; consecutive_minor_only_rounds stays 0 (cycle 2 had MAJOR issues); re-run E.6 gate (benchmark/our_scores v3); then cycle 3 (ROLE CODE C3Rxx, two batches of 4).",
   "target_journal": "Frontiers in Public Health",
   "publisher": "Frontiers Media SA",
   "topic": "Real-time reliability of European AMR surveillance: revisions of EARS-Net country estimates between annual releases, their mechanisms, and consequences for trend flags and forecast evaluation",
@@ -38,5 +38,5 @@
   "working_branch": "claude/zealous-shannon-53s4xk",
   "last_commit": null,
   "updated_utc": "2026-12-01T16:14:18Z",
-  "current_step": "9.8_cycle2_batch2_running"
+  "current_step": "9.9_cycle2_batch2_fixed"
 }

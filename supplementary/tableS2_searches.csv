@@ -1,7 +1,12 @@
 Date,Database,Query,Hits
+2026-12-04,Crossref (relevance),antimicrobial resistance surveillance data revisions between annual reports,8905508
+2026-12-04,Crossref (relevance),stability of estimates across consecutive releases surveillance,1412611
 2026-12-01,EuropePMC (relevance),"""EARS-Net"" AND (""previously published"" OR ""differ from those published"" OR ""retrospectively updated"" OR ""data have been revised"" OR ""late submission"")",96
+2026-12-04,EuropePMC (relevance),"""Pseudomonas aeruginosa"" AND piperacillin AND (""EARS-Net"" OR ""European Antimicrobial Resistance Surveillance"") AND (revision OR recalculat* OR breakpoint*)",178
+2026-12-04,EuropePMC (relevance),"(""EARS-Net"" OR ""antimicrobial resistance surveillance"") AND (revision OR revised OR ""data revision"" OR vintage OR ""previous release"" OR ""consecutive releases"")",1144
 2026-12-01,EuropePMC (relevance),"(""antimicrobial resistance"" AND (surveillance) AND (""first release"" OR ""preliminary data"" OR ""provisional data"" OR ""late-reported"" OR ""late reported"" OR ""subsequently revised""))",955
 2026-12-01,EuropePMC (relevance),"(""antimicrobial resistance"" AND surveillance) AND (backfill OR ""data revisions"" OR ""revised estimates"" OR ""revisions to"" ) AND (ECDC OR EARS-Net OR GLASS OR CAESAR)",397
+2026-12-04,EuropePMC (relevance),"(""surveillance"" OR ""estimates"") AND (""consecutive releases"" OR ""across releases"" OR ""between releases"" OR ""successive editions"") AND (stability OR revision*)",161
 2026-12-01,EuropePMC (relevance),"(TITLE:""antimicrobial resistance"" OR TITLE:""antibiotic resistance"") AND (TITLE:forecast* OR TITLE:projection* OR TITLE:""future"") AND PUB_YEAR:[2019 TO 2026] AND (ABSTRACT:""countries"")",36
 2026-12-01,EuropePMC (relevance),"(TITLE_ABS:""EUCAST"" AND (TITLE_ABS:""breakpoint*"" OR TITLE_ABS:""I category"" OR TITLE_ABS:""susceptible, increased exposure"")) AND (TITLE_ABS:surveillance OR TITLE_ABS:""reported resistance"") AND TITLE_ABS:(impact OR effect OR change*)",14
 2026-12-01,EuropePMC (relevance),"(TITLE_ABS:""antimicrobial resistance"" AND TITLE_ABS:surveillance AND (TITLE_ABS:""data version*"" OR TITLE_ABS:""data release*"" OR TITLE_ABS:""subsequent release*"" OR TITLE_ABS:""previously published"" OR TITLE_ABS:""data revision*""))",36
@@ -10,6 +15,7 @@ Date,Database,Query,Hits
 2026-12-01,EuropePMC (relevance),"(TITLE_ABS:""antimicrobial resistance"" OR TITLE_ABS:""antibiotic resistance"") AND TITLE_ABS:(EARS-Net OR ""European Antimicrobial Resistance Surveillance Network"") AND (TITLE_ABS:forecast* OR TITLE_ABS:project* OR TITLE_ABS:""time series"") AND PUB_YEAR:[2019 TO 2026]",3
 2026-12-01,EuropePMC (relevance),"(TITLE_ABS:""blood culture"" AND (TITLE_ABS:rate* OR TITLE_ABS:""testing intensity"")) AND TITLE_ABS:""surveillance"" AND TITLE_ABS:resistance AND (TITLE_ABS:bias OR TITLE_ABS:representativ*)",3
 2026-12-01,EuropePMC (relevance),"(TITLE_ABS:""surveillance"" AND TITLE_ABS:(backfill OR ""reporting delay*"" OR ""data revision*"" OR vintage*)) AND TITLE_ABS:(forecast* OR nowcast*) AND TITLE_ABS:(evaluat* OR ""real-time"") AND PUB_YEAR:[2020 TO 2026]",23
+2026-12-04,EuropePMC (relevance),"(WUENIC OR ""immunization coverage estimates"" OR ""immunisation coverage estimates"") AND (revision* OR revised)",199
 2026-12-01,EuropePMC (relevance),"ABSTRACT:(""2030"" AND ""target*"" AND (MRSA OR ""meticillin-resistant"") AND (""third-generation cephalosporin"" OR ""carbapenem-resistant Klebsiella"")) AND PUB_YEAR:[2022 TO 2026]",2
 2026-12-01,EuropePMC (relevance),"TITLE:""consumption"" AND TITLE:""resistance"" AND TITLE_ABS:(""EARS-Net"" AND ""ESAC-Net"") AND PUB_YEAR:[2020 TO 2026]",2
 2026-12-01,EuropePMC (relevance),"TITLE_ABS:(""Antimicrobial Resistance Surveillance"" AND ""EU/EEA"") AND TITLE_ABS:(coverage OR representativeness OR ""population coverage"" OR incidence) AND PUB_YEAR:[2018 TO 2026]",2
@@ -18,6 +24,8 @@ Date,Database,Query,Hits
 2026-12-01,EuropePMC (sort=cited),"(""antibiotic consumption"" OR ""antimicrobial use"") AND resistance AND (panel OR ""time series"" OR ""ecological"") AND (countries OR European) AND PUB_YEAR:[2020 TO 2026]",4164
 2026-12-01,EuropePMC (sort=cited),"(""antimicrobial resistance"" OR ""antibiotic resistance"") AND (forecast* OR predict*) AND (""EARS-Net"" OR ""European Antimicrobial Resistance Surveillance"") AND PUB_YEAR:[2018 TO 2026]",523
 2026-12-01,EuropePMC (sort=cited),"(""antimicrobial resistance"") AND (""2030 target*"" OR ""Council Recommendation"") AND (Europe OR EU) AND PUB_YEAR:[2023 TO 2026]",51
+2026-12-04,OpenAlex (relevance),EARS-Net data revision antimicrobial resistance,1909
+2026-12-04,OpenAlex (relevance),revision of published surveillance estimates between releases,60875
 2026-12-01,PubMed (relevance),"""A large-scale evaluation of ensemble"" OR (""Evaluation of individual and ensemble probabilistic forecasts"") OR (""A collaborative multiyear, multimodel assessment of seasonal influenza forecasting"")",478
 2026-12-01,PubMed (relevance),"""Antimicrobial resistance"" AND (""Council Recommendation"" OR ""2030 targets"") AND ECDC AND progress",1
 2026-12-01,PubMed (relevance),"""CLSI""[tiab] AND ""EUCAST""[tiab] AND (breakpoint*[tiab]) AND (surveillance[tiab]) AND (reported[tiab] OR reporting[tiab])",19

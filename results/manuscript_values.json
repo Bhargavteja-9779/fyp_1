@@ -266,5 +266,21 @@
  "late_appearing": "58",
  "uk_last": "2019",
  "spn_total": "221",
- "spn_thr": "11"
+ "spn_thr": "11",
+ "comp_all": "6.9% (95% CI 5.5 to 8.6%)",
+ "comp_gone_all": "3.0% (95% CI 2.5 to 3.6%)",
+ "m01": "6.4",
+ "any_diff": "10.4",
+ "unch_1e12": "76.1",
+ "tiny_n": "1,201",
+ "o2_gt5": "5.7",
+ "tr_to_none": "20",
+ "tr_from_none": "20",
+ "tr_reversed": "1",
+ "pip19_big": "47",
+ "pip19_big_nchg": "37",
+ "large_n": "146",
+ "large_exceed_mdc": "3",
+ "r3_max": "0.003",
+ "r3_ci": "-0.004 to 0.007"
 }

@@ -31,3 +31,4 @@
 - 2026-12-03T15:30:35Z J.5 cycle 1 verification: 75/82 closed; 7 reopened + 8 new fixed (ECDC wording aligned to quotes).
 - 2026-12-03T21:15:56Z Cycle 2 batch 1 reviewers launched (C2R00, C2R03, C2R05, C2R11); claim-check rerun resumed after usage reset.
 - 2026-12-03T21:27:49Z Cycle 2 batch 1 reviews (all MAJOR revision/reject) addressed: scripts/cycle2_analyses.py (withdrawn counts, data-year periods, indicator/two-way bootstrap, trend reconciliation, per-indicator persistence), text revisions, title, RECORD, claim-check fixes. Response: REVIEW/response_C2_batch1.md.
+- 2026-12-04T03:26:55Z Cycle 2 batch 2 reviews (all MAJOR revision) addressed: composite outcome, MDC benchmark, H2 'inconclusive' with R3/tau, pip-taz mechanism softened, new prior art (GLOBOCAN, fiscal revisions) and logged searches, integrity wording. Response: REVIEW/response_C2_batch2.md.
