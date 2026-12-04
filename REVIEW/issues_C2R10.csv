@@ -1,0 +1,12 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C2R10-01,C2R10,MAJOR,Headline CI uses country resampling; indicator-level CI (0.5-3.3%) omitted from abstract,open,,review_C2R10.md
+C2R10-02,C2R10,MAJOR,Primary estimand excludes 5.3% withdrawn; H1 met for 2014-2017 under withdrawal-inclusive definition,open,,review_C2R10.md
+C2R10-03,C2R10,MAJOR,H2 drift: R3 vs R1 not reported; underpowered test called 'not supported'; post hoc pip-taz subgroup in abstract,open,,review_C2R10.md
+C2R10-04,C2R10,MAJOR,Pip-taz mechanism (EUCAST) unsupported; tested counts changed so not pure breakpoint effect,open,,review_C2R10.md
+C2R10-05,C2R10,MODERATE,No benchmark for 'stable': revisions not compared with sampling noise/MDC; kappa/rank stability near-tautological,open,,review_C2R10.md
+C2R10-06,C2R10,MODERATE,Key findings post hoc; nominal lock and unverifiable self-registration; Table 3 selection,open,,review_C2R10.md
+C2R10-07,C2R10,MODERATE,Abstract '11 in 30,977 cell-steps' uninterpretable; shifting denominators; repeated measures,open,,review_C2R10.md
+C2R10-08,C2R10,MODERATE,Novelty claim rests on unlogged searches; limited public-health use shown,open,,review_C2R10.md
+C2R10-09,C2R10,MODERATE,Placeholders (DOI authors CRediT funding COI AI model); code not citable,open,,review_C2R10.md
+C2R10-10,C2R10,MINOR,Reference mismatches (R forecast pkg for Python ARIMA; refs 30 and 49 weak support),open,,review_C2R10.md
+C2R10-11,C2R10,MINOR,R3 undefined; Holm p values not shown; p-value statement inconsistent; SA3 vacuous; word count,open,,review_C2R10.md
