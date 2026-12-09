@@ -1,0 +1,11 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C3R02-01,C3R02,MAJOR,"Absence-of-prior-art claim (Abstract/Intro) not auditable: unscreened title/abstract searches, noise rows (Crossref 8.9M hits), no screening counts, no grey-literature or non-ECDC AMR system searches",open,,review_C3R02.md
+C3R02-02,C3R02,MAJOR,"Standard official-statistics revision framework (news/noise, mean absolute/RMS revision; Mankiw-Shapiro, OECD, Croushore 2011) not cited or used; thresholds arbitrary; no external benchmark",open,,review_C3R02.md
+C3R02-03,C3R02,MODERATE,Ref 26 (Croushore & Stark 2001) cited for directional claim it does not support; used to lend weight to post hoc pip-tazo result,open,,review_C3R02.md
+C3R02-04,C3R02,MODERATE,"Backfill/real-time forecast evaluation literature (Beesley 2022, Brooks 2018, Back2Future) omitted; H2 precedent in non-AMR work not compared",open,,review_C3R02.md
+C3R02-05,C3R02,MODERATE,Breakpoint mechanism citations mismatched: ref 14 is a 2017 proposal not 2019 change; refs 16-18 concern other species/drugs and do not show retrospective recalculation,open,,review_C3R02.md
+C3R02-06,C3R02,MODERATE,GLOBOCAN stability paper (closest design precedent) used for one number only; contrast 1.7% vs 62.4% at 10% relative margin not made; no comparator for 'stable',open,,review_C3R02.md
+C3R02-07,C3R02,MINOR,Cochran-Armitage cited to Armitage 1955 only; no source for ECDC's own trend method,open,,review_C3R02.md
+C3R02-08,C3R02,MODERATE,"Mechanism attribution rests on ECDC documents not obtained (AER 2022 unreadable, reporting protocol not located); prose stronger than evidence",open,,review_C3R02.md
+C3R02-09,C3R02,MINOR,"Peripheral citations (refs 8-11, 13, 21, 52-54) add length without supporting the data-revision argument",open,,review_C3R02.md
+C3R02-10,C3R02,MODERATE,Claim that AMR forecasting/trend studies did not examine data revision rests on abstracts only; data vintage of refs 27-32 not checked in methods,open,,review_C3R02.md
