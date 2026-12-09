@@ -1,0 +1,17 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C3R10-01,C3R10,MAJOR,1 pp / 10% yardstick arbitrary and below the paper's own noise floor; no decision-based outcome,open,,review_C3R10.md
+C3R10-02,C3R10,MAJOR,"'Most changes within sampling uncertainty' compares revisions with a binomial CI; misleading reassurance in Abstract/Conclusions",open,,review_C3R10.md
+C3R10-03,C3R10,MAJOR,Headline 'mostly stable' relies on favourable denominator among ~10 competing summaries; no single user-centred primary; pooled across exposure,open,,review_C3R10.md
+C3R10-04,C3R10,MAJOR,Public-health consequence not shown; EU-target test uses %R although targets are incidence-based,open,,review_C3R10.md
+C3R10-05,C3R10,MAJOR,H2 forecasting component uninformative by design; inflates length; model-ranking side claims,open,,review_C3R10.md
+C3R10-06,C3R10,MAJOR,Results 3.1 is one ~900-word paragraph; Abstract 348 words with ~35 numbers,open,,review_C3R10.md
+C3R10-07,C3R10,MAJOR,Self-registered AI-proposed protocol with 26 deviations and unverifiable timings; 'pre-specified' framing; correlates question abandoned,open,,review_C3R10.md
+C3R10-08,C3R10,MAJOR,'First release' validity rests on one printed-report check with discrepancies; release dates unverified,open,,review_C3R10.md
+C3R10-09,C3R10,MODERATE,Table 3 caption states definitional change as fact while text says inference; mechanisms unconfirmed,open,,review_C3R10.md
+C3R10-10,C3R10,MODERATE,S. pneumoniae penicillin withdrawn cells: counts-based 'same percentage' claim unclear for non-wild-type measure,open,,review_C3R10.md
+C3R10-11,C3R10,MODERATE,SA2 not like-for-like; SA1/SA3/SA5 uninformative; robustness claim hollow,open,,review_C3R10.md
+C3R10-12,C3R10,MODERATE,Country/region/episode results and Fig 2B/2C give prominence to clustered or exposure-confounded patterns,open,,review_C3R10.md
+C3R10-13,C3R10,MODERATE,Trend/ranking stability floor effect; 0.6% in Abstract without conditional figure,open,,review_C3R10.md
+C3R10-14,C3R10,MODERATE,Negative-novelty claim with unrecorded search effort; thin generalisation beyond EARS-Net,open,,review_C3R10.md
+C3R10-15,C3R10,MAJOR,Submission package incomplete: no authors; placeholders for DOI CRediT funding COI; AI model/version; licence and ethics unconfirmed,open,,review_C3R10.md
+C3R10-16,C3R10,MINOR,Terminology and number inconsistencies (cell/estimate/step; 31 vs 29 groups; word count; 6.9 vs 7.2%),open,,review_C3R10.md
