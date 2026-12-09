@@ -1,7 +1,7 @@
 {
  "phase": "P8_review",
  "step": "9.5_cycle1_verify_and_claimcheck",
- "status": "in_progress",
+ "status": "ready_pending_human",
  "completed_steps": [
   "0.1",
   "0.2",
@@ -17,7 +17,7 @@
   "6.0",
   "7.0"
  ],
- "next_action": "Wait for C3R02 (novelty) review; fix novelty-related MAJOR issues only; then Part K packaging (cover letter, PDF/DOCX, manifest, final_audit.md, rejection_risk.md) and mark READY FOR SUBMISSION pending HUMAN BLOCKERS.",
+ "next_action": "READY FOR SUBMISSION (J.5 exit waived by user 2026-12-09). Package: Target_Journal_Submission/. Authors must complete manuscript/AUTHOR_VERIFICATION_CHECKLIST.md, rebuild, and upload. Open cycle-3 issues (issues_C3R*.csv, rejection_risk.md) are for journal revision round 1.",
  "target_journal": "Frontiers in Public Health",
  "publisher": "Frontiers Media SA",
  "topic": "Real-time reliability of European AMR surveillance: revisions of EARS-Net country estimates between annual releases, their mechanisms, and consequences for trend flags and forecast evaluation",

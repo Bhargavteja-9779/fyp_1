@@ -11,3 +11,4 @@
 | review-R2 | fa701f3 | 2026-12-03 |
 | review-C1 | 06a15ab | 2026-12-03 |
 - review-C2 -> 277f8f0 (local tag)
+submission-ready -> 989cb47 (local tag)

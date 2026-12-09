@@ -4,7 +4,7 @@ The paper is submitted after AI-simulated review cycle 3 by decision of the auth
 
 | Area | Risk | Evidence | Severity | Mitigation | Fixed? |
 |---|---|---|---|---|---|
-| Novelty | Reviewers may see revision analysis as known from official statistics, or as low-impact for AMR | C3R02 (pending at packaging), C2R02; novelty claim narrowed to EARS-Net/AMR; GLOBOCAN and fiscal-revision prior art cited | Moderate | Claim limited to AMR surveillance; searches logged in literature/search_log.csv | Partly |
+| Novelty | Reviewers may see revision analysis as known from official statistics, or as low-impact for AMR | C3R02 found no prior quantification for EARS-Net, GLASS or CAESAR (9 Dec 2026); claim scoped to database searches; revision literature (Croushore 2011) and GLOBOCAN contrast added; novelty claim narrowed to EARS-Net/AMR; GLOBOCAN and fiscal-revision prior art cited | Moderate | Claim limited to AMR surveillance; searches logged in literature/search_log.csv | Partly |
 | Framing ("mostly stable") | The headline depends on the denominator; withdrawals give 11.6% for 2014–2017 | C3R07-02, C3R10-03 | High | Composite outcome, series-level, pooled and counts-aware figures reported next to the headline | Partly |
 | Methodology: archive validity | First-release values checked against only one printed report (2018) | C3R07-01, C3R10-08, C3R12-03 | High | 99.3% agreement reported with its 11 discrepancies; extending the check to more reports is the first revision task | No |
 | Statistics | Clustering is two-way, and country-resampling intervals are narrower | C3R03-03, C3R11-06 | Moderate | Two-way intervals reported for the headline and the mean; Table 2 caption flags this | Yes |
