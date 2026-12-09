@@ -1,0 +1,499 @@
+country,group,data_year,cause,counts_in_latest_release
+AT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+AT,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+BE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+BE,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+BG,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+BG,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+CY,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+CY,Streptococcus pneumoniae|Macrolides,2014,below publication threshold of 20 isolates (from 2021 release),True
+CY,Streptococcus pneumoniae|Penicillins,2014,below publication threshold of 20 isolates (from 2021 release),True
+CZ,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+CZ,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+DE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+DE,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+DK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+DK,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+EE,Enterococcus faecalis|High-level gentamicin,2014,below publication threshold of 20 isolates (from 2021 release),True
+EE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+EE,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+ES,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+ES,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+FI,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+FI,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+FR,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+FR,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+HR,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+HR,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+HU,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+HU,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+IE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+IE,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+IS,Enterococcus faecalis|Aminopenicillins,2014,below publication threshold of 20 isolates (from 2021 release),True
+IS,Enterococcus faecalis|High-level gentamicin,2014,below publication threshold of 20 isolates (from 2021 release),True
+IS,Enterococcus faecalis|Vancomycin,2014,below publication threshold of 20 isolates (from 2021 release),True
+IS,Enterococcus faecium|Aminopenicillins,2014,below publication threshold of 20 isolates (from 2021 release),True
+IS,Enterococcus faecium|High-level gentamicin,2014,below publication threshold of 20 isolates (from 2021 release),True
+IS,Enterococcus faecium|Vancomycin,2014,below publication threshold of 20 isolates (from 2021 release),True
+IS,Escherichia coli|Carbapenems,2014,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|Aminoglycosides,2014,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|Carbapenems,2014,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|Ceftazidime,2014,below publication threshold of 20 isolates (from 2021 release),True
+IS,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2014,below publication threshold of 20 isolates (from 2021 release),False
+IS,Pseudomonas aeruginosa|Fluoroquinolones,2014,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|PiperacillinTazobactam,2014,below publication threshold of 20 isolates (from 2021 release),False
+IS,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+IS,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+IT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+IT,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+LT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+LT,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+LU,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+LU,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+LV,Enterococcus faecalis|High-level gentamicin,2014,below publication threshold of 20 isolates (from 2021 release),True
+LV,Enterococcus faecalis|Vancomycin,2014,below publication threshold of 20 isolates (from 2021 release),True
+LV,Enterococcus faecium|High-level gentamicin,2014,below publication threshold of 20 isolates (from 2021 release),True
+LV,Enterococcus faecium|Vancomycin,2014,below publication threshold of 20 isolates (from 2021 release),True
+LV,Pseudomonas aeruginosa|Aminoglycosides,2014,below publication threshold of 20 isolates (from 2021 release),True
+LV,Pseudomonas aeruginosa|Carbapenems,2014,below publication threshold of 20 isolates (from 2021 release),True
+LV,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2014,below publication threshold of 20 isolates (from 2021 release),True
+LV,Pseudomonas aeruginosa|Fluoroquinolones,2014,below publication threshold of 20 isolates (from 2021 release),True
+LV,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+LV,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+MT,Acinetobacter spp.|Aminoglycosides,2014,below publication threshold of 20 isolates (from 2021 release),True
+MT,Acinetobacter spp.|Carbapenems,2014,below publication threshold of 20 isolates (from 2021 release),True
+MT,"Acinetobacter spp.|Combined resistance (fluoroquinolones, aminoglycosides and carbapenems)",2014,below publication threshold of 20 isolates (from 2021 release),True
+MT,Acinetobacter spp.|Fluoroquinolones,2014,below publication threshold of 20 isolates (from 2021 release),True
+MT,Enterococcus faecium|Aminopenicillins,2014,below publication threshold of 20 isolates (from 2021 release),True
+MT,Enterococcus faecium|High-level gentamicin,2014,below publication threshold of 20 isolates (from 2021 release),True
+MT,Enterococcus faecium|Vancomycin,2014,below publication threshold of 20 isolates (from 2021 release),True
+NL,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+NL,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+NO,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+NO,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+PL,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+PL,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+PT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+PT,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+RO,Enterococcus faecium|High-level gentamicin,2014,below publication threshold of 20 isolates (from 2021 release),True
+RO,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+RO,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+SE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+SE,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+SI,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+SI,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+SK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+SK,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+UK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2014,group discontinued,False
+UK,Streptococcus pneumoniae|Penicillins,2014,measure changed to non-wild-type percentage,True
+AT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+AT,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+BE,Acinetobacter spp.|Aminoglycosides,2015,below publication threshold of 20 isolates (from 2021 release),True
+BE,"Acinetobacter spp.|Combined resistance (fluoroquinolones, aminoglycosides and carbapenems)",2015,below publication threshold of 20 isolates (from 2021 release),True
+BE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+BE,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+BG,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+BG,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+CZ,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+CZ,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+DE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+DE,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+DK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+DK,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+EE,Enterococcus faecium|Aminopenicillins,2015,below publication threshold of 20 isolates (from 2021 release),True
+EE,Enterococcus faecium|High-level gentamicin,2015,below publication threshold of 20 isolates (from 2021 release),True
+EE,Pseudomonas aeruginosa|Aminoglycosides,2015,below publication threshold of 20 isolates (from 2021 release),True
+EE,Pseudomonas aeruginosa|Carbapenems,2015,below publication threshold of 20 isolates (from 2021 release),True
+EE,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2015,below publication threshold of 20 isolates (from 2021 release),False
+EE,Pseudomonas aeruginosa|Fluoroquinolones,2015,below publication threshold of 20 isolates (from 2021 release),True
+EE,Pseudomonas aeruginosa|PiperacillinTazobactam,2015,below publication threshold of 20 isolates (from 2021 release),True
+EE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+EE,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+ES,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+ES,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+FI,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+FI,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+FR,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+FR,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+HR,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+HR,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+HU,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+HU,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+IE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+IE,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+IS,Enterococcus faecium|High-level gentamicin,2015,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|Aminoglycosides,2015,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|Carbapenems,2015,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|Ceftazidime,2015,below publication threshold of 20 isolates (from 2021 release),True
+IS,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2015,below publication threshold of 20 isolates (from 2021 release),False
+IS,Pseudomonas aeruginosa|Fluoroquinolones,2015,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|PiperacillinTazobactam,2015,below publication threshold of 20 isolates (from 2021 release),False
+IS,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+IS,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+IT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+IT,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+LT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+LT,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+LU,Enterococcus faecium|High-level gentamicin,2015,below publication threshold of 20 isolates (from 2021 release),True
+LU,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+LU,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+LV,Enterococcus faecium|Aminopenicillins,2015,below publication threshold of 20 isolates (from 2021 release),True
+LV,Pseudomonas aeruginosa|Aminoglycosides,2015,below publication threshold of 20 isolates (from 2021 release),True
+LV,Pseudomonas aeruginosa|Carbapenems,2015,below publication threshold of 20 isolates (from 2021 release),True
+LV,Pseudomonas aeruginosa|Ceftazidime,2015,below publication threshold of 20 isolates (from 2021 release),True
+LV,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2015,below publication threshold of 20 isolates (from 2021 release),True
+LV,Pseudomonas aeruginosa|Fluoroquinolones,2015,below publication threshold of 20 isolates (from 2021 release),True
+LV,Pseudomonas aeruginosa|PiperacillinTazobactam,2015,below publication threshold of 20 isolates (from 2021 release),True
+LV,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+LV,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+MT,Acinetobacter spp.|Aminoglycosides,2015,below publication threshold of 20 isolates (from 2021 release),True
+MT,Acinetobacter spp.|Carbapenems,2015,below publication threshold of 20 isolates (from 2021 release),True
+MT,"Acinetobacter spp.|Combined resistance (fluoroquinolones, aminoglycosides and carbapenems)",2015,below publication threshold of 20 isolates (from 2021 release),True
+MT,Acinetobacter spp.|Fluoroquinolones,2015,below publication threshold of 20 isolates (from 2021 release),True
+MT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+MT,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+NL,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+NL,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+NO,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+NO,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+PL,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+PL,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+PT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+PT,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+RO,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+RO,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+SE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+SE,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+SI,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+SI,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+SK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+SK,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+UK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2015,group discontinued,False
+UK,Streptococcus pneumoniae|Penicillins,2015,measure changed to non-wild-type percentage,True
+AT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+AT,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+BE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+BE,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+BG,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+BG,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+CY,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+CY,Streptococcus pneumoniae|Macrolides,2016,below publication threshold of 20 isolates (from 2021 release),True
+CY,Streptococcus pneumoniae|Penicillins,2016,below publication threshold of 20 isolates (from 2021 release),True
+CZ,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+CZ,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+DE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+DE,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+DK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+DK,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+EE,Pseudomonas aeruginosa|Ceftazidime,2016,below publication threshold of 20 isolates (from 2021 release),True
+EE,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2016,other,True
+EE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+EE,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+ES,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+ES,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+FI,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+FI,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+FR,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+FR,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+HR,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+HR,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+HU,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+HU,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+IE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+IE,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+IS,Enterococcus faecium|Aminopenicillins,2016,below publication threshold of 20 isolates (from 2021 release),True
+IS,Enterococcus faecium|High-level gentamicin,2016,below publication threshold of 20 isolates (from 2021 release),True
+IS,Enterococcus faecium|Vancomycin,2016,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|Aminoglycosides,2016,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|Carbapenems,2016,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|Ceftazidime,2016,below publication threshold of 20 isolates (from 2021 release),True
+IS,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2016,below publication threshold of 20 isolates (from 2021 release),False
+IS,Pseudomonas aeruginosa|Fluoroquinolones,2016,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|PiperacillinTazobactam,2016,below publication threshold of 20 isolates (from 2021 release),False
+IS,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+IS,Streptococcus pneumoniae|Macrolides,2016,below publication threshold of 20 isolates (from 2021 release),True
+IS,Streptococcus pneumoniae|Penicillins,2016,below publication threshold of 20 isolates (from 2021 release),True
+IT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+IT,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+LT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+LT,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+LU,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+LU,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+LV,Enterococcus faecium|Aminopenicillins,2016,below publication threshold of 20 isolates (from 2021 release),True
+LV,Pseudomonas aeruginosa|Aminoglycosides,2016,below publication threshold of 20 isolates (from 2021 release),True
+LV,Pseudomonas aeruginosa|Carbapenems,2016,below publication threshold of 20 isolates (from 2021 release),True
+LV,Pseudomonas aeruginosa|Ceftazidime,2016,below publication threshold of 20 isolates (from 2021 release),True
+LV,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2016,below publication threshold of 20 isolates (from 2021 release),True
+LV,Pseudomonas aeruginosa|Fluoroquinolones,2016,below publication threshold of 20 isolates (from 2021 release),True
+LV,Pseudomonas aeruginosa|PiperacillinTazobactam,2016,below publication threshold of 20 isolates (from 2021 release),True
+LV,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+LV,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+MT,Enterococcus faecium|Aminopenicillins,2016,below publication threshold of 20 isolates (from 2021 release),True
+MT,Enterococcus faecium|High-level gentamicin,2016,below publication threshold of 20 isolates (from 2021 release),True
+MT,Enterococcus faecium|Vancomycin,2016,below publication threshold of 20 isolates (from 2021 release),True
+MT,Streptococcus pneumoniae|Penicillins,2016,below publication threshold of 20 isolates (from 2021 release),True
+NL,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+NL,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+NO,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+NO,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+PL,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+PL,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+PT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+PT,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+RO,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+RO,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+SE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+SE,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+SI,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+SI,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+SK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+SK,Streptococcus pneumoniae|Macrolides,2016,below publication threshold of 20 isolates (from 2021 release),True
+SK,Streptococcus pneumoniae|Penicillins,2016,below publication threshold of 20 isolates (from 2021 release),True
+UK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2016,group discontinued,False
+UK,Streptococcus pneumoniae|Penicillins,2016,measure changed to non-wild-type percentage,True
+AT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+AT,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+BE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+BE,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+BG,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+BG,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+CY,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+CY,Streptococcus pneumoniae|Macrolides,2017,below publication threshold of 20 isolates (from 2021 release),True
+CY,Streptococcus pneumoniae|Penicillins,2017,below publication threshold of 20 isolates (from 2021 release),True
+CZ,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+CZ,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+DE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+DE,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+DK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+DK,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+EE,Acinetobacter spp.|Carbapenems,2017,below publication threshold of 20 isolates (from 2021 release),True
+EE,Acinetobacter spp.|Fluoroquinolones,2017,below publication threshold of 20 isolates (from 2021 release),True
+EE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+EE,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+ES,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+ES,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+FI,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+FI,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+FR,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+FR,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+HR,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+HR,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+HU,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+HU,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+IE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+IE,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+IS,Enterococcus faecium|Aminopenicillins,2017,below publication threshold of 20 isolates (from 2021 release),True
+IS,Enterococcus faecium|High-level gentamicin,2017,below publication threshold of 20 isolates (from 2021 release),True
+IS,Enterococcus faecium|Vancomycin,2017,below publication threshold of 20 isolates (from 2021 release),True
+IS,Klebsiella pneumoniae|Aminoglycosides,2017,below publication threshold of 20 isolates (from 2021 release),True
+IS,"Klebsiella pneumoniae|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",2017,below publication threshold of 20 isolates (from 2021 release),True
+IS,Klebsiella pneumoniae|Fluoroquinolones,2017,below publication threshold of 20 isolates (from 2021 release),True
+IS,Klebsiella pneumoniae|Third-generation cephalosporins,2017,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|Aminoglycosides,2017,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|Carbapenems,2017,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|Ceftazidime,2017,below publication threshold of 20 isolates (from 2021 release),True
+IS,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2017,below publication threshold of 20 isolates (from 2021 release),False
+IS,Pseudomonas aeruginosa|Fluoroquinolones,2017,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|PiperacillinTazobactam,2017,below publication threshold of 20 isolates (from 2021 release),False
+IS,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+IS,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+IT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+IT,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+LT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+LT,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+LU,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+LU,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+LV,Pseudomonas aeruginosa|Aminoglycosides,2017,below publication threshold of 20 isolates (from 2021 release),True
+LV,Pseudomonas aeruginosa|Carbapenems,2017,below publication threshold of 20 isolates (from 2021 release),True
+LV,Pseudomonas aeruginosa|Ceftazidime,2017,below publication threshold of 20 isolates (from 2021 release),True
+LV,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2017,below publication threshold of 20 isolates (from 2021 release),True
+LV,Pseudomonas aeruginosa|Fluoroquinolones,2017,below publication threshold of 20 isolates (from 2021 release),True
+LV,Pseudomonas aeruginosa|PiperacillinTazobactam,2017,below publication threshold of 20 isolates (from 2021 release),True
+LV,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+LV,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+MT,Enterococcus faecium|Aminopenicillins,2017,below publication threshold of 20 isolates (from 2021 release),True
+MT,Enterococcus faecium|High-level gentamicin,2017,below publication threshold of 20 isolates (from 2021 release),True
+MT,Enterococcus faecium|Vancomycin,2017,below publication threshold of 20 isolates (from 2021 release),True
+MT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+MT,Streptococcus pneumoniae|Macrolides,2017,below publication threshold of 20 isolates (from 2021 release),True
+MT,Streptococcus pneumoniae|Penicillins,2017,below publication threshold of 20 isolates (from 2021 release),True
+NL,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+NL,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+NO,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+NO,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+PL,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+PL,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+PT,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+PT,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+RO,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+RO,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+SE,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+SE,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+SI,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+SI,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+SK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+SK,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+UK,Streptococcus pneumoniae|Combined non-susceptibility (penicillins and macrolides),2017,group discontinued,False
+UK,Streptococcus pneumoniae|Penicillins,2017,measure changed to non-wild-type percentage,True
+AT,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+BE,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+BG,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+CY,Streptococcus pneumoniae|Macrolides,2018,below publication threshold of 20 isolates (from 2021 release),True
+CY,Streptococcus pneumoniae|Penicillins,2018,below publication threshold of 20 isolates (from 2021 release),True
+CZ,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+DE,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+DK,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+EE,Acinetobacter spp.|Aminoglycosides,2018,below publication threshold of 20 isolates (from 2021 release),True
+EE,Acinetobacter spp.|Carbapenems,2018,below publication threshold of 20 isolates (from 2021 release),True
+EE,"Acinetobacter spp.|Combined resistance (fluoroquinolones, aminoglycosides and carbapenems)",2018,below publication threshold of 20 isolates (from 2021 release),True
+EE,Acinetobacter spp.|Fluoroquinolones,2018,below publication threshold of 20 isolates (from 2021 release),True
+EE,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+ES,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+FI,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+FR,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+HR,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+HU,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+IE,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+IS,Enterococcus faecium|Aminopenicillins,2018,below publication threshold of 20 isolates (from 2021 release),True
+IS,Enterococcus faecium|High-level gentamicin,2018,below publication threshold of 20 isolates (from 2021 release),True
+IS,Enterococcus faecium|Vancomycin,2018,below publication threshold of 20 isolates (from 2021 release),True
+IS,Escherichia coli|Carbapenems,2018,below publication threshold of 20 isolates (from 2021 release),True
+IS,Klebsiella pneumoniae|Aminoglycosides,2018,below publication threshold of 20 isolates (from 2021 release),True
+IS,"Klebsiella pneumoniae|Combined resistance (third-generation cephalosporin, fluoroquinolones and aminoglycoside)",2018,below publication threshold of 20 isolates (from 2021 release),True
+IS,Klebsiella pneumoniae|Fluoroquinolones,2018,below publication threshold of 20 isolates (from 2021 release),True
+IS,Klebsiella pneumoniae|Third-generation cephalosporins,2018,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|Aminoglycosides,2018,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|Carbapenems,2018,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|Ceftazidime,2018,below publication threshold of 20 isolates (from 2021 release),True
+IS,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2018,below publication threshold of 20 isolates (from 2021 release),False
+IS,Pseudomonas aeruginosa|Fluoroquinolones,2018,below publication threshold of 20 isolates (from 2021 release),True
+IS,Pseudomonas aeruginosa|PiperacillinTazobactam,2018,below publication threshold of 20 isolates (from 2021 release),False
+IS,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+IT,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+LT,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+LU,Acinetobacter spp.|Aminoglycosides,2018,below publication threshold of 20 isolates (from 2021 release),True
+LU,Acinetobacter spp.|Fluoroquinolones,2018,below publication threshold of 20 isolates (from 2021 release),True
+LU,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+LV,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+MT,Enterococcus faecium|Aminopenicillins,2018,below publication threshold of 20 isolates (from 2021 release),True
+MT,Enterococcus faecium|High-level gentamicin,2018,below publication threshold of 20 isolates (from 2021 release),True
+MT,Enterococcus faecium|Vancomycin,2018,below publication threshold of 20 isolates (from 2021 release),True
+MT,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+NL,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+NO,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+PL,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+PT,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+RO,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+SE,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+SK,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+UK,Streptococcus pneumoniae|Penicillins,2018,measure changed to non-wild-type percentage,True
+AT,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+BE,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+BG,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+CZ,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+DE,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+DK,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+EE,Acinetobacter spp.|Carbapenems,2019,below publication threshold of 20 isolates (from 2021 release),True
+EE,Acinetobacter spp.|Fluoroquinolones,2019,below publication threshold of 20 isolates (from 2021 release),True
+EE,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+ES,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+FI,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+FR,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+HR,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+HU,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+IE,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+IS,Enterococcus faecium|Aminopenicillins,2019,below publication threshold of 20 isolates (from 2021 release),True
+IS,Enterococcus faecium|High-level gentamicin,2019,below publication threshold of 20 isolates (from 2021 release),True
+IS,Enterococcus faecium|Vancomycin,2019,below publication threshold of 20 isolates (from 2021 release),True
+IS,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2019,other,True
+IS,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+IT,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+LT,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+LU,Acinetobacter spp.|Aminoglycosides,2019,below publication threshold of 20 isolates (from 2021 release),True
+LU,Acinetobacter spp.|Fluoroquinolones,2019,below publication threshold of 20 isolates (from 2021 release),True
+LU,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2019,other,True
+LU,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+LV,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+MT,Acinetobacter spp.|Aminoglycosides,2019,below publication threshold of 20 isolates (from 2021 release),True
+MT,Acinetobacter spp.|Carbapenems,2019,below publication threshold of 20 isolates (from 2021 release),True
+MT,"Acinetobacter spp.|Combined resistance (fluoroquinolones, aminoglycosides and carbapenems)",2019,below publication threshold of 20 isolates (from 2021 release),True
+MT,Acinetobacter spp.|Fluoroquinolones,2019,below publication threshold of 20 isolates (from 2021 release),True
+MT,Enterococcus faecium|Aminopenicillins,2019,below publication threshold of 20 isolates (from 2021 release),True
+MT,Enterococcus faecium|High-level gentamicin,2019,below publication threshold of 20 isolates (from 2021 release),True
+MT,Enterococcus faecium|Vancomycin,2019,below publication threshold of 20 isolates (from 2021 release),True
+MT,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+NL,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+NO,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+PL,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+PT,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+RO,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+SE,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+SK,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+UK,Enterococcus faecalis|High-level gentamicin,2019,below publication threshold of 20 isolates (from 2021 release),True
+UK,Streptococcus pneumoniae|Penicillins,2019,measure changed to non-wild-type percentage,True
+AT,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+BE,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+BG,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+CY,Streptococcus pneumoniae|Macrolides,2020,below publication threshold of 20 isolates (from 2021 release),True
+CY,Streptococcus pneumoniae|Penicillins,2020,below publication threshold of 20 isolates (from 2021 release),True
+CZ,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+DE,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+DK,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+EE,Acinetobacter spp.|Carbapenems,2020,below publication threshold of 20 isolates (from 2021 release),True
+EE,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2020,other,False
+EE,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+ES,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+FI,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+FR,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+HR,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2020,other,False
+HR,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+HU,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+IE,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+IS,Enterococcus faecium|Aminopenicillins,2020,below publication threshold of 20 isolates (from 2021 release),True
+IS,Enterococcus faecium|High-level gentamicin,2020,below publication threshold of 20 isolates (from 2021 release),True
+IS,Enterococcus faecium|Vancomycin,2020,below publication threshold of 20 isolates (from 2021 release),True
+IS,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2020,other,False
+IS,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+IT,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2020,other,False
+IT,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+LT,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2020,other,False
+LT,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+LU,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+LV,"Pseudomonas aeruginosa|Combined resistance (at least three of piperac. and tazob., fluoroq., ceftaz., aminogl. and carbapenems)",2020,other,True
+LV,Pseudomonas aeruginosa|PiperacillinTazobactam,2020,below publication threshold of 20 isolates (from 2021 release),True
+LV,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+MT,Streptococcus pneumoniae|Macrolides,2020,below publication threshold of 20 isolates (from 2021 release),True
+MT,Streptococcus pneumoniae|Penicillins,2020,below publication threshold of 20 isolates (from 2021 release),True
+NL,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+NO,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+PL,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+PT,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+RO,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+SE,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+SI,Streptococcus pneumoniae|Penicillins,2020,measure changed to non-wild-type percentage,True
+SK,Streptococcus pneumoniae|Macrolides,2020,below publication threshold of 20 isolates (from 2021 release),True
+SK,Streptococcus pneumoniae|Penicillins,2020,below publication threshold of 20 isolates (from 2021 release),True
+AT,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+BE,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+CZ,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+DE,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+DK,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+EE,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+ES,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+FI,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+FR,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+HR,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+HU,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+IE,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+IT,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+LT,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+LU,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+LV,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+NL,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+NO,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+PL,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+PT,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+RO,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+SE,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+SI,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
+SK,Streptococcus pneumoniae|Penicillins,2021,measure changed to non-wild-type percentage,True
