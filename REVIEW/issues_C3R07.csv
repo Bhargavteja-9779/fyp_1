@@ -1,0 +1,14 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C3R07-01,C3R07,MAJOR,Archive provenance of 2014-2017 releases not validated; 1e-8 artefacts and missing publication dates suggest retrospective reprocessing,open,,review_C3R07.md
+C3R07-02,C3R07,MAJOR,Stable headline depends on survivor-only denominator; withdrawal-inclusive result crosses 10% for 2014-2017 and any-change is 10.4%,open,,review_C3R07.md
+C3R07-03,C3R07,MAJOR,Most changes within sampling uncertainty is a non sequitur for systematic directional revisions (Wald half-width),open,,review_C3R07.md
+C3R07-04,C3R07,MAJOR,H2 untestable by design on locked periods; significant +0.012 pp contrast is ornamental; need rolling-origin design,open,,review_C3R07.md
+C3R07-05,C3R07,MAJOR,Pooled 1.6% is a function of lag exposure and two overlapping PA indicators; 2023 and 2024 steps unexamined,open,,review_C3R07.md
+C3R07-06,C3R07,MODERATE,Lost-percentage 5.3% inflated by relabelled S. pneumoniae penicillin and retroactive threshold; three inconsistent bounds,open,,review_C3R07.md
+C3R07-07,C3R07,MODERATE,1 pp and 10% margins arbitrary; verdict only holds for margins >= 0.5 pp; no margin curve,open,,review_C3R07.md
+C3R07-08,C3R07,MODERATE,Forecast choices unvaried (unweighted MAE; unequal tuning; persistence with correction); model-vs-persistence tests labelled pre-specified but are post hoc,open,,review_C3R07.md
+C3R07-09,C3R07,MODERATE,Trend/map/rank agreement near-trivial by construction and not ECDC's own trend method,open,,review_C3R07.md
+C3R07-10,C3R07,MODERATE,FWD-AMR consistency check over-read as replication,open,,review_C3R07.md
+C3R07-11,C3R07,MINOR,Overlapping combined-resistance indicators counted as independent cells,open,,review_C3R07.md
+C3R07-12,C3R07,MINOR,RQ2 unanswered; S3 odds ratios unstable (log-n OR 0.76 vs 1.11),open,,review_C3R07.md
+C3R07-13,C3R07,MINOR,AI-proposed thresholds should be flagged in Abstract; submission placeholders remain,open,,review_C3R07.md
