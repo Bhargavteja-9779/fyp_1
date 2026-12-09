@@ -1,0 +1,9 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+C3R12-01,C3R12,MAJOR,"'Within sampling uncertainty' conclusion is non sequitur (57% of changes <=0.25pp; overlapping isolates; yardstick swapped post hoc in D24)",open,,review_C3R12.md
+C3R12-02,C3R12,MAJOR,"Pre-specified vs post hoc labels wrong both ways (subgroups were in protocol; model-vs-persistence unlabelled post hoc; region and correlates-model deviations; 'set by the authors')",open,,review_C3R12.md
+C3R12-03,C3R12,MAJOR,"Archive integrity checked only for the 2018 release; title claims 'published' estimates; extend crosscheck or retitle",open,,review_C3R12.md
+C3R12-04,C3R12,MODERATE,"Pre-registration provenance overstated: data downloaded before protocol, thresholds AI-set, amendment after null result, locked sets re-read unlogged, no external timestamp",open,,review_C3R12.md
+C3R12-05,C3R12,MODERATE,"'Numbers checked by script' overstated (allowlist accepts any number present anywhere); 0.96 vs 0.959, Table 4 'replication' wording, 58 vs 60 late cells",open,,review_C3R12.md
+C3R12-06,C3R12,MODERATE,"AI disclosure/authorship/ethics placeholders; no authors; model not named; circular AI review-and-verify not stated",open,,review_C3R12.md
+C3R12-07,C3R12,MODERATE,"CC BY licence unverified; raw/interim data gitignored so reproduction depends on live Atlas; DOI placeholder",open,,review_C3R12.md
+C3R12-08,C3R12,MODERATE,"Novelty/absence claims rest on abstract-level checks labelled SUPPORTS; screening counts not recorded",open,,review_C3R12.md
