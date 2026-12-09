@@ -35,3 +35,4 @@
 - 2026-12-04T03:33:13Z Cycle 2 verification: 80/91 closed or justified; reopened/partial items addressed (positive-control simulation D23, wording, claim re-check fixes). Cycle 2 not minor-only (counter 0). Next: E.6 gate, cycle 3.
 - 2026-12-04T15:26:39Z cycle 3 batch 1 fixed and rebuilt (93aff22); batch 2 reviewers launched
 - 2026-12-04T16:14:29Z batch 2 reviewers stopped by weekly usage limit (resets 2026-12-10 02:00 UTC); relaunch after reset
+- 2026-12-09T12:19:35Z resumed; batch 2 reviewers relaunched
