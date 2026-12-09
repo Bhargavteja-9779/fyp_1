@@ -36,3 +36,4 @@
 - 2026-12-04T15:26:39Z cycle 3 batch 1 fixed and rebuilt (93aff22); batch 2 reviewers launched
 - 2026-12-04T16:14:29Z batch 2 reviewers stopped by weekly usage limit (resets 2026-12-10 02:00 UTC); relaunch after reset
 - 2026-12-09T12:19:35Z resumed; batch 2 reviewers relaunched
+- 2026-12-09T12:22:27Z USER OVERRIDE: skip minor fixes, focus on novelty, then package for submission
