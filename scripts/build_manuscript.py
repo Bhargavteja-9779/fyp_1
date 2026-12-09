@@ -64,13 +64,13 @@ def main():
     tabs = "\n\n# Tables\n\n" + "\n\n".join(f"**{lab}.** {fill(cap)}\n\n" + (ROOT / f"tables/{name}.md").read_text() for lab, name, cap in TABLES)
     main_words = len(re.sub(r"(?m)^#.*$", "", body[body.index("# 1 Introduction"):body.index("# Data availability")]).split())
     counts = f"Word count (Introduction to Discussion): {main_words}; figures: {len(FIGS)}; tables: {len(TABLES)}"
-    filled = f"# {md['title']}\n\nRunning title: {md['running_title']}\n\nKeywords: {md['keywords']}\n\n{counts}\n\n" + body + "\n\n# References\n\n" + refs + tabs + "\n"
+    filled = f"# {md['title']}\n\nBhargav Teja P N, [Second author name], Chinnuuu\n\nRunning title: {md['running_title']}\n\nKeywords: {md['keywords']}\n\n{counts}\n\n" + body + "\n\n# References\n\n" + refs + tabs + "\n"
     (OUT / "manuscript_filled.md").write_text(filled)
     (OUT / "citation_order.json").write_text(json.dumps(order))
     doc = Document()
     st = doc.styles["Normal"]; st.font.name = "Times New Roman"; st.font.size = Pt(12)
     doc.add_heading(md["title"], level=0)
-    for line in ["[Author names and affiliations — to be completed by the authors]", "[Corresponding author: name, email — to be completed]",
+    for line in ["Bhargav Teja P N¹, [Second author name]², Chinnuuu³", "¹[Affiliation] ²[Affiliation] ³[Affiliation]", "Corresponding author: [Name, email — to be completed]",
                  f"Running title: {md['running_title']}", f"Keywords: {md['keywords']}", counts]:
         doc.add_paragraph(line)
     figs_section = False
